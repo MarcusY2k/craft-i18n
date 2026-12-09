@@ -543,3 +543,8 @@ existing row is unchanged; the rows by Hagai Baram (@hrb9) and the other contrib
 their wording. AI assistance is not stated for these rows, and no native-speaker review of them is recorded.
 2,372 of them are listed in `drafts/he/vectorcraft.tsv`; the other 16 are strings that other locales hold in
 their `common.tsv`, and a draft list cannot name an override of a shared string.
+## Hindi shared catalog additions
+
+Nine rows were added to `locales/hi/common.tsv` from the plain meaning of their English source text.
+They are AI-assisted, clean-room drafts, have not been reviewed by a native speaker, and are listed
+in `drafts/hi/common.tsv`.

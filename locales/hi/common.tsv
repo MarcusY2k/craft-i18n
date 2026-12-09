@@ -18,9 +18,9 @@
 	1 file	1 फ़ाइल
 	16 bit	16 बिट
 #	24 bit	
-#	24 bits/pixel	
+	24 bits/pixel	24 बिट/पिक्सेल
 #	32 bit	
-#	32 bits/pixel	
+	32 bits/pixel	32 बिट/पिक्सेल
 	8 bit	8 बिट
 	About	के बारे में
 #	Absolute	
@@ -29,7 +29,7 @@
 	Accessibility	ऐक्सेसिबिलिटी
 #	Accurate	
 	Actions	एक्शन्स
-#	Activate Panel	
+	Activate Panel	पैनल सक्रिय करें
 	Active	सक्रिय
 	Actual Size	वास्तविक आकार
 #	Adaptive	
@@ -38,7 +38,7 @@
 #	Add Guide	
 #	Add to Dictionary	
 #	Add to favorites	
-#	Add to Swatches	
+	Add to Swatches	स्वॉचेस में जोड़ें
 #	Adjust	
 	Adjustments	समायोजन
 	Advanced	उन्नत
@@ -58,19 +58,19 @@
 	All files	सभी फ़ाइलें
 	All Layers	सभी लेयर्स
 	All pages	सभी पृष्ठ
-#	All Slices	
+	All Slices	सभी स्लाइस
 #	Alpha	
 #	Alt	
 	Always	हमेशा
 	Amount	मात्रा
-#	Amount:	
+	Amount:	मात्रा:
 	Angle	कोण
 	Angle:	एंगल:
-#	Angular	
+	Angular	कोणीय
 #	Animation	
 	Animation effects	एनिमेशन प्रभाव
-#	Anti-Alias	
-#	Anti-alias	
+	Anti-Alias	एंटी-अलियास
+	Anti-alias	एंटी-अलियास
 	Any	कोई भी
 	Appearance	स्वरूप
 theme	Appearance	स्वरूप
