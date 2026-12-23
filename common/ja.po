@@ -1049,7 +1049,7 @@ msgid "Double-click"
 msgstr "ダブルクリック"
 
 msgid "Down"
-msgstr "下"
+msgstr "下へ"
 
 msgid "Download"
 msgstr "ダウンロード"
