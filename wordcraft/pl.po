@@ -1138,6 +1138,9 @@ msgstr "Blask ze środka"
 msgid "Centered as Group"
 msgstr "Wyśrodkowane jako grupa"
 
+msgid "ch"
+msgstr ""
+
 msgid "Change Chart Type"
 msgstr "Zmień typ wykresu"
 

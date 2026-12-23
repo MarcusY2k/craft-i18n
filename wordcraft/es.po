@@ -1138,6 +1138,9 @@ msgstr "Brillo central"
 msgid "Centered as Group"
 msgstr "Centrado como grupo"
 
+msgid "ch"
+msgstr ""
+
 msgid "Change Chart Type"
 msgstr "Cambiar tipo de gráfico"
 

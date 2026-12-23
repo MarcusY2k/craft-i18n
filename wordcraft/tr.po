@@ -1138,6 +1138,9 @@ msgstr "Merkez parıltısı"
 msgid "Centered as Group"
 msgstr "Grup Olarak Ortalanmış"
 
+msgid "ch"
+msgstr ""
+
 msgid "Change Chart Type"
 msgstr "Grafik Türünü Değiştir"
 

@@ -1138,6 +1138,9 @@ msgstr "Mirdzums centrā"
 msgid "Centered as Group"
 msgstr "Centrēts kā grupa"
 
+msgid "ch"
+msgstr ""
+
 msgid "Change Chart Type"
 msgstr "Mainīt diagrammas veidu"
 

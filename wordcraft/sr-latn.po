@@ -1138,6 +1138,9 @@ msgstr "Sjaj iz sredine"
 msgid "Centered as Group"
 msgstr ""
 
+msgid "ch"
+msgstr ""
+
 msgid "Change Chart Type"
 msgstr "Promeni tip grafikona"
 

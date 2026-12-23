@@ -1138,6 +1138,9 @@ msgstr "Bagliore centrale"
 msgid "Centered as Group"
 msgstr "Centrato come gruppo"
 
+msgid "ch"
+msgstr ""
+
 msgid "Change Chart Type"
 msgstr "Cambia tipo di grafico"
 

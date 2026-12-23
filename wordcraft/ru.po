@@ -1138,6 +1138,9 @@ msgstr "Свечение из центра"
 msgid "Centered as Group"
 msgstr "По центру как группа"
 
+msgid "ch"
+msgstr ""
+
 msgid "Change Chart Type"
 msgstr "Изменить тип диаграммы"
 

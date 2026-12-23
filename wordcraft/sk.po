@@ -1183,6 +1183,9 @@ msgstr "Žiara zo stredu"
 msgid "Centered as Group"
 msgstr "Na stred ako skupina"
 
+msgid "ch"
+msgstr ""
+
 msgid "Change Chart Type"
 msgstr "Zmeniť typ grafu"
 

@@ -1138,6 +1138,9 @@ msgstr "中央光暈"
 msgid "Centered as Group"
 msgstr ""
 
+msgid "ch"
+msgstr "字元"
+
 msgid "Change Chart Type"
 msgstr "變更圖表類型"
 

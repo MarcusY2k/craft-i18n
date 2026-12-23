@@ -1138,6 +1138,9 @@ msgstr "Halo central"
 msgid "Centered as Group"
 msgstr "Centré en groupe"
 
+msgid "ch"
+msgstr ""
+
 msgid "Change Chart Type"
 msgstr "Modifier le type de graphique"
 
