@@ -974,3 +974,6 @@ Three original Hebrew rows by @nocturney with ChatGPT assistance, independently 
 ## PhotoCraft: Hebrew Character panel menu (2026-12-12)
 
 Eight original clean-room Hebrew translations by @nocturney with ChatGPT assistance, from the English command labels in the official PhotoCraft source at `b6fb933bda10fc95f1cb6a070247ee5380bcfd17` ([photocraft#20369](https://github.com/storytold/photocraft/pull/20369)), `crates/ui-egui/src/tools/type_tool/character_menu_ui.rs`. Existing translations are unchanged. Independent native-speaker review and live RTL validation are pending; new rows eligible for the Draft list are listed there.
+## FilmCraft: Hebrew transcript export (2026-12-12)
+
+Ten original clean-room Hebrew rows by @nocturney (AI-assisted, ChatGPT), from official English source at filmcraft@7fb9700f4e04fdb334c4006a14fac9f21000737a; previously proposed in filmcraft#5062 (comment 7632872651). No third-party product localization consulted. Independent native-speaker and rendered RTL review pending; rows listed as drafts.
