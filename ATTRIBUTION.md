@@ -977,3 +977,6 @@ Eight original clean-room Hebrew translations by @nocturney with ChatGPT assista
 ## FilmCraft: Hebrew transcript export (2026-12-12)
 
 Ten original clean-room Hebrew rows by @nocturney (AI-assisted, ChatGPT), from official English source at filmcraft@7fb9700f4e04fdb334c4006a14fac9f21000737a; previously proposed in filmcraft#5062 (comment 7632872651). No third-party product localization consulted. Independent native-speaker and rendered RTL review pending; rows listed as drafts.
+## FilmCraft: Hebrew transition controls
+
+Six Hebrew FilmCraft transition-control rows in `locales/he/filmcraft.tsv` were drafted by nocturney with ChatGPT assistance directly from the official English source and context in `storytold/filmcraft@f348f0f09769d7fba1c21ae7e20db03ce4260c08`, following the prior coordinated proposal in filmcraft #5062 (comment 7629793854). No third-party translation was copied. Independent native-speaker and rendered RTL review remain pending; the keys are listed in `drafts/he/filmcraft.tsv`.
