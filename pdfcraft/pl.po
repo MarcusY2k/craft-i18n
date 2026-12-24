@@ -5529,6 +5529,9 @@ msgstr "Obraz (PNG)"
 msgid "Image field"
 msgstr "Pole obrazu"
 
+msgid "Image optimization"
+msgstr ""
+
 msgid "Image pasted"
 msgstr "Wklejono obraz"
 
@@ -6313,6 +6316,9 @@ msgstr "Logo"
 
 msgid "Logo and name"
 msgstr "Logo i nazwa"
+
+msgid "Long edge"
+msgstr ""
 
 msgid "Longitude"
 msgstr ""
@@ -7510,6 +7516,9 @@ msgstr "Jedno słowo lub fraza w wierszu"
 msgid "One {f} file per page, named after the document."
 msgstr "Jeden plik {f} na stronę, z nazwą utworzoną od nazwy dokumentu."
 
+msgid "One-sided"
+msgstr ""
+
 msgid "One-time code (OTP)"
 msgstr "Kod jednorazowy (OTP)"
 
@@ -8617,6 +8626,9 @@ msgstr "Drukuj obszar…"
 msgid "Print as image"
 msgstr "Drukuj jako obraz"
 
+msgid "Print colours as black"
+msgstr ""
+
 msgid "Print in grayscale"
 msgstr "Drukuj w skali szarości"
 
@@ -8678,6 +8690,9 @@ msgid "Printing condition:"
 msgstr "Warunki druku:"
 
 msgid "Prints only the area you dragged on the page, fitted to the sheet without stretching."
+msgstr ""
+
+msgid "Prints the pages as pure black and white pictures: everything that isn't white comes out solid black, with no grey screen."
 msgstr ""
 
 msgid "Privacy"
@@ -10558,6 +10573,9 @@ msgstr "Klikaj z wciśniętym Shift, aby zaznaczyć kilka obiektów. Przeciągni
 
 msgid "ships in milestone {m}"
 msgstr "będzie dostępne w etapie {m}"
+
+msgid "Short edge"
+msgstr ""
 
 msgid "Show a basic title bar for the window buttons instead of the tab strip. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme."
 msgstr "Pokazuj prosty pasek tytułu z przyciskami okna zamiast paska kart. GNOME nie rysuje pasków tytułu dla aplikacji, więc ten nie pasuje do jego motywu."
@@ -13288,6 +13306,9 @@ msgstr "dwie kopie miałyby nazwę {name}"
 
 msgid "Two-page view"
 msgstr "Widok dwóch stron"
+
+msgid "Two-sided"
+msgstr ""
 
 msgid "Two-sided:"
 msgstr "Druk dwustronny:"

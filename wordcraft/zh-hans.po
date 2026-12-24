@@ -10212,6 +10212,11 @@ msgstr[0] ""
 msgid "{n} entries marked."
 msgstr "已标记 {n} 个条目。"
 
+msgctxt "@plural"
+msgid "{n} font not installed"
+msgid_plural "{n} fonts not installed"
+msgstr[0] ""
+
 msgid "{n} ft"
 msgstr ""
 
@@ -10362,6 +10367,11 @@ msgstr "“{text}”（{row}，{series}）不是数字。"
 
 msgid "…and {n} more"
 msgstr ""
+
+msgctxt "@plural"
+msgid "…and {n} more"
+msgid_plural "…and {n} more"
+msgstr[0] ""
 
 msgid "−LOC"
 msgstr ""

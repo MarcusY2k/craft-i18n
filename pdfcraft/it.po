@@ -5525,6 +5525,9 @@ msgstr "Immagine (PNG)"
 msgid "Image field"
 msgstr "Campo immagine"
 
+msgid "Image optimization"
+msgstr ""
+
 msgid "Image pasted"
 msgstr "Immagine incollata"
 
@@ -6309,6 +6312,9 @@ msgstr "Logo"
 
 msgid "Logo and name"
 msgstr "Logo e nome"
+
+msgid "Long edge"
+msgstr ""
 
 msgid "Longitude"
 msgstr "Longitudine"
@@ -7506,6 +7512,9 @@ msgstr "Una parola o frase per riga"
 msgid "One {f} file per page, named after the document."
 msgstr "Un file {f} per pagina, con il nome del documento."
 
+msgid "One-sided"
+msgstr ""
+
 msgid "One-time code (OTP)"
 msgstr "Codice monouso (OTP)"
 
@@ -8613,6 +8622,9 @@ msgstr "Stampa area…"
 msgid "Print as image"
 msgstr "Stampa come immagine"
 
+msgid "Print colours as black"
+msgstr ""
+
 msgid "Print in grayscale"
 msgstr "Stampa in scala di grigi"
 
@@ -8674,6 +8686,9 @@ msgid "Printing condition:"
 msgstr "Condizione di stampa:"
 
 msgid "Prints only the area you dragged on the page, fitted to the sheet without stretching."
+msgstr ""
+
+msgid "Prints the pages as pure black and white pictures: everything that isn't white comes out solid black, with no grey screen."
 msgstr ""
 
 msgid "Privacy"
@@ -10554,6 +10569,9 @@ msgstr "Fai clic con Maiusc per selezionare più oggetti. Trascina in uno spazio
 
 msgid "ships in milestone {m}"
 msgstr "arriva nel traguardo {m}"
+
+msgid "Short edge"
+msgstr ""
 
 msgid "Show a basic title bar for the window buttons instead of the tab strip. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme."
 msgstr "Mostra una barra del titolo semplice per i pulsanti della finestra invece della barra delle schede. GNOME non disegna le barre del titolo per le app, quindi questa non segue il suo tema."
@@ -13283,6 +13301,9 @@ msgstr ""
 
 msgid "Two-page view"
 msgstr "Visualizzazione doppia"
+
+msgid "Two-sided"
+msgstr ""
 
 msgid "Two-sided:"
 msgstr "Fronte-retro:"

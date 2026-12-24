@@ -5529,6 +5529,9 @@ msgstr "Attēls (PNG)"
 msgid "Image field"
 msgstr "Attēla lauks"
 
+msgid "Image optimization"
+msgstr ""
+
 msgid "Image pasted"
 msgstr "Attēls ielīmēts"
 
@@ -6313,6 +6316,9 @@ msgstr "Logotips"
 
 msgid "Logo and name"
 msgstr "Logotips un nosaukums"
+
+msgid "Long edge"
+msgstr ""
 
 msgid "Longitude"
 msgstr "Garums"
@@ -7510,6 +7516,9 @@ msgstr "Viens vārds vai frāze rindā"
 msgid "One {f} file per page, named after the document."
 msgstr "Viens {f} fails katrai lapai, nosaukts pēc dokumenta."
 
+msgid "One-sided"
+msgstr ""
+
 msgid "One-time code (OTP)"
 msgstr "Vienreizējais kods (OTP)"
 
@@ -8617,6 +8626,9 @@ msgstr "Drukas apgabals…"
 msgid "Print as image"
 msgstr "Drukāt kā attēlu"
 
+msgid "Print colours as black"
+msgstr ""
+
 msgid "Print in grayscale"
 msgstr "Drukāt pelēktoņos"
 
@@ -8679,6 +8691,9 @@ msgstr "Drukas nosacījums:"
 
 msgid "Prints only the area you dragged on the page, fitted to the sheet without stretching."
 msgstr "Drukā tikai lapā ievilkto apgabalu, ietilpinot to loksnē bez izstiepšanas."
+
+msgid "Prints the pages as pure black and white pictures: everything that isn't white comes out solid black, with no grey screen."
+msgstr ""
 
 msgid "Privacy"
 msgstr "Privātums"
@@ -10558,6 +10573,9 @@ msgstr "Noklikšķiniet ar Shift, lai atlasītu vairākus objektus. Velciet tuk�
 
 msgid "ships in milestone {m}"
 msgstr "būs pieejams {m}. atskaites punktā"
+
+msgid "Short edge"
+msgstr ""
 
 msgid "Show a basic title bar for the window buttons instead of the tab strip. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme."
 msgstr "Rādīt vienkāršu virsraksta joslu ar loga pogām cilņu joslas vietā. GNOME lietotnēm nezīmē virsraksta joslas, tāpēc šī neseko tā motīvam."
@@ -13288,6 +13306,9 @@ msgstr ""
 
 msgid "Two-page view"
 msgstr "Divu lapu skats"
+
+msgid "Two-sided"
+msgstr ""
 
 msgid "Two-sided:"
 msgstr "Abpusēji:"

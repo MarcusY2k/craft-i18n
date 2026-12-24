@@ -5529,6 +5529,9 @@ msgstr "Imagine (PNG)"
 msgid "Image field"
 msgstr "Câmp imagine"
 
+msgid "Image optimization"
+msgstr ""
+
 msgid "Image pasted"
 msgstr "Imagine lipită"
 
@@ -6313,6 +6316,9 @@ msgstr "Logo"
 
 msgid "Logo and name"
 msgstr "Logo și nume"
+
+msgid "Long edge"
+msgstr ""
 
 msgid "Longitude"
 msgstr ""
@@ -7510,6 +7516,9 @@ msgstr "Un cuvânt sau o expresie pe rând"
 msgid "One {f} file per page, named after the document."
 msgstr "Un fișier {f} pe pagină, denumit după document."
 
+msgid "One-sided"
+msgstr ""
+
 msgid "One-time code (OTP)"
 msgstr "Cod de unică folosință (OTP)"
 
@@ -8617,6 +8626,9 @@ msgstr "Zonă de imprimare…"
 msgid "Print as image"
 msgstr "Imprimare ca imagine"
 
+msgid "Print colours as black"
+msgstr ""
+
 msgid "Print in grayscale"
 msgstr "Imprimare în tonuri de gri"
 
@@ -8678,6 +8690,9 @@ msgid "Printing condition:"
 msgstr "Condiție de imprimare:"
 
 msgid "Prints only the area you dragged on the page, fitted to the sheet without stretching."
+msgstr ""
+
+msgid "Prints the pages as pure black and white pictures: everything that isn't white comes out solid black, with no grey screen."
 msgstr ""
 
 msgid "Privacy"
@@ -10558,6 +10573,9 @@ msgstr "Shift-clic pentru a selecta mai multe obiecte. Trageți pe un spațiu go
 
 msgid "ships in milestone {m}"
 msgstr "vine în etapa {m}"
+
+msgid "Short edge"
+msgstr ""
 
 msgid "Show a basic title bar for the window buttons instead of the tab strip. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme."
 msgstr "Afișează o bară de titlu simplă pentru butoanele ferestrei în locul barei de file. GNOME nu desenează bare de titlu pentru aplicații, așa că aceasta nu urmează tema sa."
@@ -13288,6 +13306,9 @@ msgstr ""
 
 msgid "Two-page view"
 msgstr "Vizualizare două pagini"
+
+msgid "Two-sided"
+msgstr ""
 
 msgid "Two-sided:"
 msgstr "Față-verso:"

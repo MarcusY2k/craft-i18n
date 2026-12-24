@@ -5533,6 +5533,9 @@ msgstr "Slika (PNG)"
 msgid "Image field"
 msgstr "Polje za sliko"
 
+msgid "Image optimization"
+msgstr ""
+
 msgid "Image pasted"
 msgstr "Slika prilepljena"
 
@@ -6317,6 +6320,9 @@ msgstr "Logotip"
 
 msgid "Logo and name"
 msgstr "Logotip in ime"
+
+msgid "Long edge"
+msgstr ""
 
 msgid "Longitude"
 msgstr ""
@@ -7514,6 +7520,9 @@ msgstr "Ena beseda ali besedna zveza na vrstico"
 msgid "One {f} file per page, named after the document."
 msgstr "Ena datoteka {f} na stran, poimenovana po dokumentu."
 
+msgid "One-sided"
+msgstr ""
+
 msgid "One-time code (OTP)"
 msgstr "Enkratna koda (OTP)"
 
@@ -8621,6 +8630,9 @@ msgstr "Natisni območje…"
 msgid "Print as image"
 msgstr "Natisni kot sliko"
 
+msgid "Print colours as black"
+msgstr ""
+
 msgid "Print in grayscale"
 msgstr "Natisni v sivinah"
 
@@ -8682,6 +8694,9 @@ msgid "Printing condition:"
 msgstr "Pogoj tiskanja:"
 
 msgid "Prints only the area you dragged on the page, fitted to the sheet without stretching."
+msgstr ""
+
+msgid "Prints the pages as pure black and white pictures: everything that isn't white comes out solid black, with no grey screen."
 msgstr ""
 
 msgid "Privacy"
@@ -10562,6 +10577,9 @@ msgstr "S Shift in klikom izberete več objektov. Povlecite po praznem prostoru,
 
 msgid "ships in milestone {m}"
 msgstr "izide v mejniku {m}"
+
+msgid "Short edge"
+msgstr ""
 
 msgid "Show a basic title bar for the window buttons instead of the tab strip. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme."
 msgstr "Prikaži preprosto naslovno vrstico za gumbe okna namesto vrstice zavihkov. GNOME aplikacijam ne riše naslovnih vrstic, zato ta ne sledi njegovi temi."
@@ -13293,6 +13311,9 @@ msgstr ""
 
 msgid "Two-page view"
 msgstr "Dvostranski pogled"
+
+msgid "Two-sided"
+msgstr ""
 
 msgid "Two-sided:"
 msgstr "Obojestransko:"

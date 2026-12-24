@@ -5525,6 +5525,9 @@ msgstr "Imazh (PNG)"
 msgid "Image field"
 msgstr "Fushë imazhi"
 
+msgid "Image optimization"
+msgstr ""
+
 msgid "Image pasted"
 msgstr "Imazhi u ngjit"
 
@@ -6309,6 +6312,9 @@ msgstr "Logo"
 
 msgid "Logo and name"
 msgstr "Logo dhe emri"
+
+msgid "Long edge"
+msgstr ""
 
 msgid "Longitude"
 msgstr ""
@@ -7506,6 +7512,9 @@ msgstr "Një fjalë ose frazë për rresht"
 msgid "One {f} file per page, named after the document."
 msgstr "Një skedar {f} për faqe, me emrin e dokumentit."
 
+msgid "One-sided"
+msgstr ""
+
 msgid "One-time code (OTP)"
 msgstr "Kod njëpërdorimësh (OTP)"
 
@@ -8613,6 +8622,9 @@ msgstr "Zona e printimit…"
 msgid "Print as image"
 msgstr "Print as image"
 
+msgid "Print colours as black"
+msgstr ""
+
 msgid "Print in grayscale"
 msgstr "Printo me tonet e grisë"
 
@@ -8674,6 +8686,9 @@ msgid "Printing condition:"
 msgstr "Kushti i shtypjes:"
 
 msgid "Prints only the area you dragged on the page, fitted to the sheet without stretching."
+msgstr ""
+
+msgid "Prints the pages as pure black and white pictures: everything that isn't white comes out solid black, with no grey screen."
 msgstr ""
 
 msgid "Privacy"
@@ -10554,6 +10569,9 @@ msgstr "Shift-klikoni për të zgjedhur disa objekte. Zvarrisni mbi hapësirë t
 
 msgid "ships in milestone {m}"
 msgstr "vjen në fazën {m}"
+
+msgid "Short edge"
+msgstr ""
 
 msgid "Show a basic title bar for the window buttons instead of the tab strip. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme."
 msgstr "Shfaq një shirit bazë titulli për butonat e dritares në vend të shiritit të skedave. GNOME nuk vizaton shirita titulli për aplikacionet, prandaj ky nuk e ndjek temën e tij."
@@ -13283,6 +13301,9 @@ msgstr ""
 
 msgid "Two-page view"
 msgstr "Pamja me dy faqe"
+
+msgid "Two-sided"
+msgstr ""
 
 msgid "Two-sided:"
 msgstr "Dyanëshe:"

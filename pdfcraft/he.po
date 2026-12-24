@@ -5529,6 +5529,10 @@ msgstr "תמונה (PNG)"
 msgid "Image field"
 msgstr "שדה תמונה"
 
+#, fuzzy
+msgid "Image optimization"
+msgstr "מיטוב תמונות"
+
 msgid "Image pasted"
 msgstr "התמונה הודבקה"
 
@@ -6315,6 +6319,10 @@ msgstr ""
 
 msgid "Logo and name"
 msgstr ""
+
+#, fuzzy
+msgid "Long edge"
+msgstr "היפוך לאורך הצלע הארוכה"
 
 msgid "Longitude"
 msgstr ""
@@ -7512,6 +7520,10 @@ msgstr "מילה או ביטוי אחד בכל שורה"
 msgid "One {f} file per page, named after the document."
 msgstr "קובץ {f} אחד לכל עמוד, בשם המסמך."
 
+#, fuzzy
+msgid "One-sided"
+msgstr "הדפסה חד-צדדית"
+
 msgid "One-time code (OTP)"
 msgstr ""
 
@@ -8622,6 +8634,10 @@ msgstr ""
 msgid "Print as image"
 msgstr "הדפסה כתמונה"
 
+#, fuzzy
+msgid "Print colours as black"
+msgstr "הדפסת צבעים בשחור"
+
 msgid "Print in grayscale"
 msgstr "הדפסה בגווני אפור"
 
@@ -8684,6 +8700,10 @@ msgstr ""
 
 msgid "Prints only the area you dragged on the page, fitted to the sheet without stretching."
 msgstr ""
+
+#, fuzzy
+msgid "Prints the pages as pure black and white pictures: everything that isn't white comes out solid black, with no grey screen."
+msgstr "העמודים מודפסים כתמונות בשחור ולבן בלבד: כל מה שאינו לבן מודפס בשחור מלא, ללא רשת הדפסה בגווני אפור."
 
 msgid "Privacy"
 msgstr "פרטיות"
@@ -10563,6 +10583,10 @@ msgstr "יש ללחוץ תוך החזקת Shift כדי לבחור כמה אוב�
 
 msgid "ships in milestone {m}"
 msgstr "ייכלל באבן הדרך {m}"
+
+#, fuzzy
+msgid "Short edge"
+msgstr "היפוך לאורך הצלע הקצרה"
 
 msgid "Show a basic title bar for the window buttons instead of the tab strip. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme."
 msgstr "הצגת שורת כותרת בסיסית עבור כפתורי החלון במקום שורת הלשוניות. GNOME אינו מצייר שורות כותרת ליישומים ולכן שורה זו אינה תואמת לערכת הנושא שלו."
@@ -13294,6 +13318,10 @@ msgstr ""
 
 msgid "Two-page view"
 msgstr "תצוגת שני עמודים"
+
+#, fuzzy
+msgid "Two-sided"
+msgstr "הדפסה דו-צדדית"
 
 msgid "Two-sided:"
 msgstr "הדפסה דו־צדדית:"

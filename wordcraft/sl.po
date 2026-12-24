@@ -10215,6 +10215,14 @@ msgstr[3] ""
 msgid "{n} entries marked."
 msgstr "Označeni vnosi: {n}."
 
+msgctxt "@plural"
+msgid "{n} font not installed"
+msgid_plural "{n} fonts not installed"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+
 msgid "{n} ft"
 msgstr ""
 
@@ -10386,6 +10394,14 @@ msgstr "»{text}« ({row}, {series}) ni število."
 
 msgid "…and {n} more"
 msgstr ""
+
+msgctxt "@plural"
+msgid "…and {n} more"
+msgid_plural "…and {n} more"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
 
 msgid "−LOC"
 msgstr ""

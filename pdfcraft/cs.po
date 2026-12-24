@@ -5529,6 +5529,9 @@ msgstr "Obrázek (PNG)"
 msgid "Image field"
 msgstr "Pole obrázku"
 
+msgid "Image optimization"
+msgstr ""
+
 msgid "Image pasted"
 msgstr "Obrázek vložen"
 
@@ -6313,6 +6316,9 @@ msgstr "Logo"
 
 msgid "Logo and name"
 msgstr "Logo a název"
+
+msgid "Long edge"
+msgstr ""
 
 msgid "Longitude"
 msgstr ""
@@ -7510,6 +7516,9 @@ msgstr "Jedno slovo nebo fráze na řádek"
 msgid "One {f} file per page, named after the document."
 msgstr "Jeden soubor {f} na stránku, pojmenovaný podle dokumentu."
 
+msgid "One-sided"
+msgstr ""
+
 msgid "One-time code (OTP)"
 msgstr "Jednorázový kód (OTP)"
 
@@ -8617,6 +8626,9 @@ msgstr "Tisk oblasti…"
 msgid "Print as image"
 msgstr "Tisknout jako obrázek"
 
+msgid "Print colours as black"
+msgstr ""
+
 msgid "Print in grayscale"
 msgstr "Tisknout ve stupních šedi"
 
@@ -8678,6 +8690,9 @@ msgid "Printing condition:"
 msgstr "Tiskové podmínky:"
 
 msgid "Prints only the area you dragged on the page, fitted to the sheet without stretching."
+msgstr ""
+
+msgid "Prints the pages as pure black and white pictures: everything that isn't white comes out solid black, with no grey screen."
 msgstr ""
 
 msgid "Privacy"
@@ -10558,6 +10573,9 @@ msgstr "Kliknutím se Shiftem vyberete více objektů. Tažením v prázdném m�
 
 msgid "ships in milestone {m}"
 msgstr "přijde v milníku {m}"
+
+msgid "Short edge"
+msgstr ""
 
 msgid "Show a basic title bar for the window buttons instead of the tab strip. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme."
 msgstr "Zobrazit jednoduché záhlaví s tlačítky okna místo pruhu karet. GNOME aplikacím záhlaví nekreslí, proto toto záhlaví nesleduje jeho motiv."
@@ -13288,6 +13306,9 @@ msgstr ""
 
 msgid "Two-page view"
 msgstr "Dvoustránkové zobrazení"
+
+msgid "Two-sided"
+msgstr ""
 
 msgid "Two-sided:"
 msgstr "Oboustranně:"

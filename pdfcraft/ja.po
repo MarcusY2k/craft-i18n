@@ -5521,6 +5521,9 @@ msgstr "画像（PNG）"
 msgid "Image field"
 msgstr "画像フィールド"
 
+msgid "Image optimization"
+msgstr ""
+
 msgid "Image pasted"
 msgstr "画像を貼り付けました"
 
@@ -6305,6 +6308,9 @@ msgstr "ロゴ"
 
 msgid "Logo and name"
 msgstr "ロゴと名前"
+
+msgid "Long edge"
+msgstr ""
 
 msgid "Longitude"
 msgstr "経度"
@@ -7502,6 +7508,9 @@ msgstr "1 行に 1 つの単語または語句"
 msgid "One {f} file per page, named after the document."
 msgstr "ページごとに文書名を付けた {f} ファイルを作成します。"
 
+msgid "One-sided"
+msgstr ""
+
 msgid "One-time code (OTP)"
 msgstr "ワンタイムコード (OTP)"
 
@@ -8609,6 +8618,9 @@ msgstr "範囲を印刷…"
 msgid "Print as image"
 msgstr "画像として印刷"
 
+msgid "Print colours as black"
+msgstr ""
+
 msgid "Print in grayscale"
 msgstr "グレースケールで印刷"
 
@@ -8671,6 +8683,9 @@ msgstr "印刷条件:"
 
 msgid "Prints only the area you dragged on the page, fitted to the sheet without stretching."
 msgstr "ページ上でドラッグした範囲のみを、引き伸ばさずに用紙に合わせて印刷します。"
+
+msgid "Prints the pages as pure black and white pictures: everything that isn't white comes out solid black, with no grey screen."
+msgstr ""
 
 msgid "Privacy"
 msgstr "プライバシー"
@@ -10550,6 +10565,9 @@ msgstr "Shiftを押しながらクリックすると複数のオブジェクト�
 
 msgid "ships in milestone {m}"
 msgstr "マイルストーン {m} で対応予定"
+
+msgid "Short edge"
+msgstr ""
 
 msgid "Show a basic title bar for the window buttons instead of the tab strip. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme."
 msgstr "タブバーの代わりに、ウィンドウボタン用のシンプルなタイトルバーを表示します。GNOME はアプリのタイトルバーを描画しないため、このタイトルバーは GNOME のテーマに従いません。"
@@ -13278,6 +13296,9 @@ msgstr ""
 
 msgid "Two-page view"
 msgstr "見開き表示"
+
+msgid "Two-sided"
+msgstr ""
 
 msgid "Two-sided:"
 msgstr "両面印刷:"

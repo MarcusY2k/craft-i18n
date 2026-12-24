@@ -10214,6 +10214,12 @@ msgstr[1] "há {n} dias"
 msgid "{n} entries marked."
 msgstr "Entradas marcadas: {n}."
 
+msgctxt "@plural"
+msgid "{n} font not installed"
+msgid_plural "{n} fonts not installed"
+msgstr[0] ""
+msgstr[1] ""
+
 msgid "{n} ft"
 msgstr ""
 
@@ -10376,6 +10382,12 @@ msgstr "“{text}” ({row}, {series}) não é um número."
 
 msgid "…and {n} more"
 msgstr ""
+
+msgctxt "@plural"
+msgid "…and {n} more"
+msgid_plural "…and {n} more"
+msgstr[0] ""
+msgstr[1] ""
 
 msgid "−LOC"
 msgstr ""

@@ -10213,6 +10213,12 @@ msgstr[1] ""
 msgid "{n} entries marked."
 msgstr "Voci segnate: {n}."
 
+msgctxt "@plural"
+msgid "{n} font not installed"
+msgid_plural "{n} fonts not installed"
+msgstr[0] ""
+msgstr[1] ""
+
 msgid "{n} ft"
 msgstr ""
 
@@ -10370,6 +10376,12 @@ msgstr "“{text}” ({row}, {series}) non è un numero."
 
 msgid "…and {n} more"
 msgstr ""
+
+msgctxt "@plural"
+msgid "…and {n} more"
+msgid_plural "…and {n} more"
+msgstr[0] ""
+msgstr[1] ""
 
 msgid "−LOC"
 msgstr ""

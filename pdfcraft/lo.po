@@ -5521,6 +5521,9 @@ msgstr "ຮູບພາບ (PNG)"
 msgid "Image field"
 msgstr "ຊ່ອງຮູບພາບ"
 
+msgid "Image optimization"
+msgstr ""
+
 msgid "Image pasted"
 msgstr "ວາງຮູບແລ້ວ"
 
@@ -6305,6 +6308,9 @@ msgstr "ໂລໂກ້"
 
 msgid "Logo and name"
 msgstr "ໂລໂກ້ ແລະ ຊື່"
+
+msgid "Long edge"
+msgstr ""
 
 msgid "Longitude"
 msgstr ""
@@ -7502,6 +7508,9 @@ msgstr "ໜຶ່ງຄຳ ຫຼື ໜຶ່ງວະລີຕໍ່ແຖວ"
 msgid "One {f} file per page, named after the document."
 msgstr "ໜຶ່ງໄຟລ໌ {f} ຕໍ່ໜ້າ, ຕັ້ງຊື່ຕາມເອກະສານ."
 
+msgid "One-sided"
+msgstr ""
+
 msgid "One-time code (OTP)"
 msgstr ""
 
@@ -8609,6 +8618,9 @@ msgstr ""
 msgid "Print as image"
 msgstr "ພິມເປັນຮູບພາບ"
 
+msgid "Print colours as black"
+msgstr ""
+
 msgid "Print in grayscale"
 msgstr "ພິມເປັນລະດັບສີເທົາ"
 
@@ -8670,6 +8682,9 @@ msgid "Printing condition:"
 msgstr ""
 
 msgid "Prints only the area you dragged on the page, fitted to the sheet without stretching."
+msgstr ""
+
+msgid "Prints the pages as pure black and white pictures: everything that isn't white comes out solid black, with no grey screen."
 msgstr ""
 
 msgid "Privacy"
@@ -10550,6 +10565,9 @@ msgstr "Shift-click ເພື່ອເລືອກຫຼາຍວັດຖຸ. �
 
 msgid "ships in milestone {m}"
 msgstr "ຈະປ່ອຍໃຫ້ໃຊ້ງານໃນເປົ້າໝາຍ {m}"
+
+msgid "Short edge"
+msgstr ""
 
 msgid "Show a basic title bar for the window buttons instead of the tab strip. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme."
 msgstr "ສະແດງແຖບຫົວຂໍ້ແບບພື້ນຖານສຳລັບປຸ່ມປ່ອງຢ້ຽມແທນແຖບແທັບ. GNOME ບໍ່ແຕ້ມແຖບຫົວຂໍ້ສຳລັບແອັບ, ດັ່ງນັ້ນອັນນີ້ຈຶ່ງບໍ່ເປັນໄປຕາມຮູບແບບຂອງມັນ."
@@ -13278,6 +13296,9 @@ msgstr ""
 
 msgid "Two-page view"
 msgstr "ມຸມມອງສອງໜ້າ"
+
+msgid "Two-sided"
+msgstr ""
 
 msgid "Two-sided:"
 msgstr "ພິມສອງໜ້າ:"

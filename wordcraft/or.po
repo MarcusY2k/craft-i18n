@@ -13414,6 +13414,12 @@ msgstr[1] "{n} ଦିନ ପୂର୍ବେ"
 msgid "{n} entries marked."
 msgstr "{n} ଟି ଏଣ୍ଟ୍ରି ଚିହ୍ନିତ ହେଲା।"
 
+msgctxt "@plural"
+msgid "{n} font not installed"
+msgid_plural "{n} fonts not installed"
+msgstr[0] ""
+msgstr[1] ""
+
 #, fuzzy
 msgid "{n} ft"
 msgstr "{n} ଫୁଟ"
@@ -13603,6 +13609,12 @@ msgstr "“{text}” ({row}, {series}) ଏକ ସଂଖ୍ୟା ନୁହେଁ
 #, fuzzy
 msgid "…and {n} more"
 msgstr "…ଓ ଆଉ {n} ଟି"
+
+msgctxt "@plural"
+msgid "…and {n} more"
+msgid_plural "…and {n} more"
+msgstr[0] ""
+msgstr[1] ""
 
 msgid "−LOC"
 msgstr ""

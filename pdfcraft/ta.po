@@ -5525,6 +5525,9 @@ msgstr "படம் (PNG)"
 msgid "Image field"
 msgstr "படப் புலம்"
 
+msgid "Image optimization"
+msgstr ""
+
 msgid "Image pasted"
 msgstr "படம் ஒட்டப்பட்டது"
 
@@ -6308,6 +6311,9 @@ msgid "Logo"
 msgstr ""
 
 msgid "Logo and name"
+msgstr ""
+
+msgid "Long edge"
 msgstr ""
 
 msgid "Longitude"
@@ -7506,6 +7512,9 @@ msgstr "ஒரு வரிக்கு ஒரு சொல் அல்லத�
 msgid "One {f} file per page, named after the document."
 msgstr "ஒரு பக்கத்துக்கு ஒரு {f} கோப்பு, ஆவணத்தின் பெயரில்."
 
+msgid "One-sided"
+msgstr ""
+
 msgid "One-time code (OTP)"
 msgstr ""
 
@@ -8613,6 +8622,9 @@ msgstr ""
 msgid "Print as image"
 msgstr "படமாக அச்சிடு"
 
+msgid "Print colours as black"
+msgstr ""
+
 msgid "Print in grayscale"
 msgstr "சாம்பல் நிறத்தில் அச்சிடு"
 
@@ -8674,6 +8686,9 @@ msgid "Printing condition:"
 msgstr ""
 
 msgid "Prints only the area you dragged on the page, fitted to the sheet without stretching."
+msgstr ""
+
+msgid "Prints the pages as pure black and white pictures: everything that isn't white comes out solid black, with no grey screen."
 msgstr ""
 
 msgid "Privacy"
@@ -10554,6 +10569,9 @@ msgstr "பல பொருட்களைத் தேர்ந்தெடு�
 
 msgid "ships in milestone {m}"
 msgstr "மைல்கல் {m} இல் வெளியாகும்"
+
+msgid "Short edge"
+msgstr ""
 
 msgid "Show a basic title bar for the window buttons instead of the tab strip. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme."
 msgstr "தாவல் பட்டைக்குப் பதிலாகச் சாளரப் பொத்தான்களுக்கு அடிப்படைத் தலைப்புப் பட்டையைக் காட்டு. GNOME பயன்பாடுகளுக்குத் தலைப்புப் பட்டைகளை வரைவதில்லை, எனவே இது அதன் தீமைப் பின்பற்றாது."
@@ -13283,6 +13301,9 @@ msgstr ""
 
 msgid "Two-page view"
 msgstr "இரு-பக்கக் காட்சி"
+
+msgid "Two-sided"
+msgstr ""
 
 msgid "Two-sided:"
 msgstr "இருபக்கம்:"

@@ -5529,6 +5529,9 @@ msgstr "Paveikslėlis (PNG)"
 msgid "Image field"
 msgstr "Paveikslėlio laukas"
 
+msgid "Image optimization"
+msgstr ""
+
 msgid "Image pasted"
 msgstr "Paveikslėlis įklijuotas"
 
@@ -6313,6 +6316,9 @@ msgstr "Logotipas"
 
 msgid "Logo and name"
 msgstr "Logotipas ir pavadinimas"
+
+msgid "Long edge"
+msgstr ""
 
 msgid "Longitude"
 msgstr ""
@@ -7510,6 +7516,9 @@ msgstr "Po vieną žodį ar frazę eilutėje"
 msgid "One {f} file per page, named after the document."
 msgstr "Po vieną {f} failą kiekvienam puslapiui, pavadintą pagal dokumentą."
 
+msgid "One-sided"
+msgstr ""
+
 msgid "One-time code (OTP)"
 msgstr "Vienkartinis kodas (OTP)"
 
@@ -8617,6 +8626,9 @@ msgstr "Spausdinti sritį…"
 msgid "Print as image"
 msgstr "Spausdinti kaip vaizdą"
 
+msgid "Print colours as black"
+msgstr ""
+
 msgid "Print in grayscale"
 msgstr "Spausdinti pilkais atspalviais"
 
@@ -8678,6 +8690,9 @@ msgid "Printing condition:"
 msgstr "Spausdinimo sąlyga:"
 
 msgid "Prints only the area you dragged on the page, fitted to the sheet without stretching."
+msgstr ""
+
+msgid "Prints the pages as pure black and white pictures: everything that isn't white comes out solid black, with no grey screen."
 msgstr ""
 
 msgid "Privacy"
@@ -10558,6 +10573,9 @@ msgstr "Norėdami pasirinkti kelis objektus, spustelėkite laikydami „Shift“
 
 msgid "ships in milestone {m}"
 msgstr "planuojama {m} etape"
+
+msgid "Short edge"
+msgstr ""
 
 msgid "Show a basic title bar for the window buttons instead of the tab strip. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme."
 msgstr "Rodyti paprastą pavadinimo juostą su lango mygtukais vietoj kortelių juostos. GNOME nepiešia programoms pavadinimo juostų, todėl ši neatitinka jo temos."
@@ -13288,6 +13306,9 @@ msgstr ""
 
 msgid "Two-page view"
 msgstr "Dviejų puslapių rodinys"
+
+msgid "Two-sided"
+msgstr ""
 
 msgid "Two-sided:"
 msgstr "Dvipusis spausdinimas:"

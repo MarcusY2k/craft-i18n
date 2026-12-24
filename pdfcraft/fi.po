@@ -5525,6 +5525,9 @@ msgstr "Kuva (PNG)"
 msgid "Image field"
 msgstr "Kuvakenttä"
 
+msgid "Image optimization"
+msgstr ""
+
 msgid "Image pasted"
 msgstr "Kuva liitetty"
 
@@ -6309,6 +6312,9 @@ msgstr "Logo"
 
 msgid "Logo and name"
 msgstr "Logo ja nimi"
+
+msgid "Long edge"
+msgstr ""
 
 msgid "Longitude"
 msgstr ""
@@ -7506,6 +7512,9 @@ msgstr "Yksi sana tai lause riviä kohden"
 msgid "One {f} file per page, named after the document."
 msgstr "Yksi {f}-tiedosto sivua kohden, nimettynä asiakirjan mukaan."
 
+msgid "One-sided"
+msgstr ""
+
 msgid "One-time code (OTP)"
 msgstr "Kertakäyttökoodi (OTP)"
 
@@ -8613,6 +8622,9 @@ msgstr "Tulostusalue…"
 msgid "Print as image"
 msgstr "Tulosta kuvana"
 
+msgid "Print colours as black"
+msgstr ""
+
 msgid "Print in grayscale"
 msgstr "Tulosta harmaasävyinä"
 
@@ -8675,6 +8687,9 @@ msgstr "Painoehto:"
 
 msgid "Prints only the area you dragged on the page, fitted to the sheet without stretching."
 msgstr "Tulostaa vain sivulta rajaamasi alueen sovitettuna arkille venyttämättä."
+
+msgid "Prints the pages as pure black and white pictures: everything that isn't white comes out solid black, with no grey screen."
+msgstr ""
 
 msgid "Privacy"
 msgstr "Tietosuoja"
@@ -10554,6 +10569,9 @@ msgstr "Valitse useita objekteja Vaihto-napsautuksella. Valitse alue vetämäll�
 
 msgid "ships in milestone {m}"
 msgstr "tulee versiossa {m}"
+
+msgid "Short edge"
+msgstr ""
 
 msgid "Show a basic title bar for the window buttons instead of the tab strip. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme."
 msgstr "Näytä ikkunan painikkeille yksinkertainen otsikkorivi välilehtirivin sijaan. GNOME ei piirrä sovelluksille otsikkorivejä, joten tämä ei noudata sen teemaa."
@@ -13283,6 +13301,9 @@ msgstr ""
 
 msgid "Two-page view"
 msgstr "Kahden sivun näkymä"
+
+msgid "Two-sided"
+msgstr ""
 
 msgid "Two-sided:"
 msgstr "Kaksipuolinen:"

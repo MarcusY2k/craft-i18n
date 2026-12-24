@@ -5521,6 +5521,9 @@ msgstr "Hình ảnh (PNG)"
 msgid "Image field"
 msgstr "Trường hình ảnh"
 
+msgid "Image optimization"
+msgstr ""
+
 msgid "Image pasted"
 msgstr "Đã dán hình ảnh"
 
@@ -6305,6 +6308,9 @@ msgstr "Logo"
 
 msgid "Logo and name"
 msgstr "Logo và tên"
+
+msgid "Long edge"
+msgstr ""
 
 msgid "Longitude"
 msgstr ""
@@ -7502,6 +7508,9 @@ msgstr "Mỗi dòng một từ hoặc cụm từ"
 msgid "One {f} file per page, named after the document."
 msgstr "Mỗi trang một tệp {f}, đặt tên theo tài liệu."
 
+msgid "One-sided"
+msgstr ""
+
 msgid "One-time code (OTP)"
 msgstr "Mã dùng một lần (OTP)"
 
@@ -8609,6 +8618,9 @@ msgstr "In vùng…"
 msgid "Print as image"
 msgstr "In dưới dạng hình ảnh"
 
+msgid "Print colours as black"
+msgstr ""
+
 msgid "Print in grayscale"
 msgstr "In thang xám"
 
@@ -8670,6 +8682,9 @@ msgid "Printing condition:"
 msgstr "Điều kiện in:"
 
 msgid "Prints only the area you dragged on the page, fitted to the sheet without stretching."
+msgstr ""
+
+msgid "Prints the pages as pure black and white pictures: everything that isn't white comes out solid black, with no grey screen."
 msgstr ""
 
 msgid "Privacy"
@@ -10550,6 +10565,9 @@ msgstr "Nhấn Shift khi bấm để chọn nhiều đối tượng. Kéo vùng 
 
 msgid "ships in milestone {m}"
 msgstr "sẽ phát hành ở cột mốc {m}"
+
+msgid "Short edge"
+msgstr ""
 
 msgid "Show a basic title bar for the window buttons instead of the tab strip. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme."
 msgstr "Hiện thanh tiêu đề đơn giản cho các nút cửa sổ thay vì dải tab. GNOME không vẽ thanh tiêu đề cho ứng dụng, nên thanh này không theo chủ đề của nó."
@@ -13278,6 +13296,9 @@ msgstr ""
 
 msgid "Two-page view"
 msgstr "Chế độ hai trang"
+
+msgid "Two-sided"
+msgstr ""
 
 msgid "Two-sided:"
 msgstr "Hai mặt:"

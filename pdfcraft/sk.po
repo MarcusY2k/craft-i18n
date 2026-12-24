@@ -7279,6 +7279,9 @@ msgstr "Obrázok (PNG)"
 msgid "Image field"
 msgstr "Pole obrázka"
 
+msgid "Image optimization"
+msgstr ""
+
 #, fuzzy
 msgid "Image pasted"
 msgstr "Obrázok bol vložený"
@@ -8309,6 +8312,9 @@ msgstr "Logo"
 #, fuzzy
 msgid "Logo and name"
 msgstr "Logo a názov"
+
+msgid "Long edge"
+msgstr ""
 
 #, fuzzy
 msgid "Longitude"
@@ -9888,6 +9894,9 @@ msgstr "Jedno slovo alebo fráza na riadok"
 msgid "One {f} file per page, named after the document."
 msgstr "Jeden súbor {f} na stranu, pomenovaný podľa dokumentu."
 
+msgid "One-sided"
+msgstr ""
+
 #, fuzzy
 msgid "One-time code (OTP)"
 msgstr "Jednorazový kód (OTP)"
@@ -11340,6 +11349,9 @@ msgstr "Tlačiť oblasť…"
 msgid "Print as image"
 msgstr "Tlačiť ako obrázok"
 
+msgid "Print colours as black"
+msgstr ""
+
 #, fuzzy
 msgid "Print in grayscale"
 msgstr "Tlačiť v odtieňoch sivej"
@@ -11423,6 +11435,9 @@ msgstr "Tlačové podmienky:"
 #, fuzzy
 msgid "Prints only the area you dragged on the page, fitted to the sheet without stretching."
 msgstr "Vytlačí iba oblasť vyznačenú potiahnutím na strane a prispôsobí ju hárku bez deformácie."
+
+msgid "Prints the pages as pure black and white pictures: everything that isn't white comes out solid black, with no grey screen."
+msgstr ""
 
 #, fuzzy
 msgid "Privacy"
@@ -13907,6 +13922,9 @@ msgstr "Viac objektov vyberiete kliknutím so stlačeným klávesom Shift. Potia
 #, fuzzy
 msgid "ships in milestone {m}"
 msgstr "bude dostupné v míľniku {m}"
+
+msgid "Short edge"
+msgstr ""
 
 #, fuzzy
 msgid "Show a basic title bar for the window buttons instead of the tab strip. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme."
@@ -17498,6 +17516,9 @@ msgstr ""
 #, fuzzy
 msgid "Two-page view"
 msgstr "Dvojstranové zobrazenie"
+
+msgid "Two-sided"
+msgstr ""
 
 #, fuzzy
 msgid "Two-sided:"

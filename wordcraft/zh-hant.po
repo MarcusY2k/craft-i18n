@@ -5267,8 +5267,9 @@ msgstr "左右對稱"
 msgid "Missing Fonts"
 msgstr ""
 
+#, fuzzy
 msgid "Missing fonts"
-msgstr ""
+msgstr "遺失的字型"
 
 msgid "MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors."
 msgstr "MIT OR Apache-2.0。著作權所有 (c) 2026 ArtCraft 團隊及 WordCraft 貢獻者。"
@@ -5813,8 +5814,9 @@ msgstr ""
 msgid "Not installed"
 msgstr ""
 
+#, fuzzy
 msgid "Not installed — shown as"
-msgstr ""
+msgstr "未安裝 — 顯示為"
 
 msgid "Not linked: click a text box"
 msgstr "未連結：請按一下文字方塊"
@@ -8109,8 +8111,9 @@ msgstr "僅顯示前 {count} 個項目。"
 msgid "Shown as {fonts} · {publisher}"
 msgstr ""
 
+#, fuzzy
 msgid "Shown in substitute fonts. Click for details."
-msgstr ""
+msgstr "以替代字型顯示。按一下查看詳細資訊。"
 
 msgid "Shows a tree: each item below the item it belongs to."
 msgstr "顯示樹狀結構：每個項目位於其所屬項目的下方。"
@@ -10204,13 +10207,20 @@ msgstr ""
 msgid "{n} col"
 msgstr ""
 
+#, fuzzy
 msgctxt "@plural"
 msgid "{n} day ago"
 msgid_plural "{n} days ago"
-msgstr[0] ""
+msgstr[0] "{n} 天前"
 
 msgid "{n} entries marked."
 msgstr "已標記 {n} 個項目。"
+
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} font not installed"
+msgid_plural "{n} fonts not installed"
+msgstr[0] "{n} 個字型未安裝"
 
 msgid "{n} ft"
 msgstr ""
@@ -10221,10 +10231,11 @@ msgid "{n} h ago"
 msgid_plural "{n} h ago"
 msgstr[0] "{n} 小時前"
 
+#, fuzzy
 msgctxt "@plural"
 msgid "{n} hour ago"
 msgid_plural "{n} hours ago"
-msgstr[0] ""
+msgstr[0] "{n} 小時前"
 
 msgid "{n} hyphens"
 msgstr ""
@@ -10259,18 +10270,20 @@ msgid "{n} min ago"
 msgid_plural "{n} min ago"
 msgstr[0] "{n} 分鐘前"
 
+#, fuzzy
 msgctxt "@plural"
 msgid "{n} minute ago"
 msgid_plural "{n} minutes ago"
-msgstr[0] ""
+msgstr[0] "{n} 分鐘前"
 
 msgid "{n} mm"
 msgstr ""
 
+#, fuzzy
 msgctxt "@plural"
 msgid "{n} month ago"
 msgid_plural "{n} months ago"
-msgstr[0] ""
+msgstr[0] "{n} 個月前"
 
 msgid "{n} ms"
 msgstr ""
@@ -10284,18 +10297,20 @@ msgstr ""
 msgid "{n} pt"
 msgstr "{n} 點"
 
+#, fuzzy
 msgctxt "@plural"
 msgid "{n} reply"
 msgid_plural "{n} replies"
-msgstr[0] ""
+msgstr[0] "{n} 則回覆"
 
 msgid "{n} yd"
 msgstr ""
 
+#, fuzzy
 msgctxt "@plural"
 msgid "{n} year ago"
 msgid_plural "{n} years ago"
-msgstr[0] ""
+msgstr[0] "{n} 年前"
 
 msgid "{n}/in"
 msgstr ""
@@ -10362,6 +10377,12 @@ msgstr "「{text}」（{row}，{series}）不是數字。"
 
 msgid "…and {n} more"
 msgstr ""
+
+#, fuzzy
+msgctxt "@plural"
+msgid "…and {n} more"
+msgid_plural "…and {n} more"
+msgstr[0] "…還有 {n} 個"
 
 msgid "−LOC"
 msgstr ""

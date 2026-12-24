@@ -5529,6 +5529,9 @@ msgstr ""
 msgid "Image field"
 msgstr ""
 
+msgid "Image optimization"
+msgstr ""
+
 msgid "Image pasted"
 msgstr ""
 
@@ -6312,6 +6315,9 @@ msgid "Logo"
 msgstr ""
 
 msgid "Logo and name"
+msgstr ""
+
+msgid "Long edge"
 msgstr ""
 
 msgid "Longitude"
@@ -7510,6 +7516,9 @@ msgstr ""
 msgid "One {f} file per page, named after the document."
 msgstr ""
 
+msgid "One-sided"
+msgstr ""
+
 msgid "One-time code (OTP)"
 msgstr ""
 
@@ -8617,6 +8626,9 @@ msgstr ""
 msgid "Print as image"
 msgstr ""
 
+msgid "Print colours as black"
+msgstr ""
+
 msgid "Print in grayscale"
 msgstr ""
 
@@ -8678,6 +8690,9 @@ msgid "Printing condition:"
 msgstr ""
 
 msgid "Prints only the area you dragged on the page, fitted to the sheet without stretching."
+msgstr ""
+
+msgid "Prints the pages as pure black and white pictures: everything that isn't white comes out solid black, with no grey screen."
 msgstr ""
 
 msgid "Privacy"
@@ -10557,6 +10572,9 @@ msgid "Shift-click to select several objects. Drag empty space to select an area
 msgstr ""
 
 msgid "ships in milestone {m}"
+msgstr ""
+
+msgid "Short edge"
 msgstr ""
 
 msgid "Show a basic title bar for the window buttons instead of the tab strip. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme."
@@ -13287,6 +13305,9 @@ msgid "two copies would be named {name}"
 msgstr ""
 
 msgid "Two-page view"
+msgstr ""
+
+msgid "Two-sided"
 msgstr ""
 
 msgid "Two-sided:"

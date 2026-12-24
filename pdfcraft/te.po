@@ -5525,6 +5525,9 @@ msgstr "చిత్రం (PNG)"
 msgid "Image field"
 msgstr "చిత్ర ఫీల్డ్"
 
+msgid "Image optimization"
+msgstr ""
+
 msgid "Image pasted"
 msgstr "చిత్రం అతికించబడింది"
 
@@ -6309,6 +6312,9 @@ msgstr "లోగో"
 
 msgid "Logo and name"
 msgstr "లోగో మరియు పేరు"
+
+msgid "Long edge"
+msgstr ""
 
 msgid "Longitude"
 msgstr ""
@@ -7506,6 +7512,9 @@ msgstr "ఒక్కో పంక్తికి ఒక పదం లేదా �
 msgid "One {f} file per page, named after the document."
 msgstr "ప్రతి పేజీకి ఒక {f} ఫైల్, పత్రం పేరుతో."
 
+msgid "One-sided"
+msgstr ""
+
 msgid "One-time code (OTP)"
 msgstr ""
 
@@ -8613,6 +8622,9 @@ msgstr "భాగాన్ని ముద్రించు…"
 msgid "Print as image"
 msgstr "చిత్రంగా ముద్రించు"
 
+msgid "Print colours as black"
+msgstr ""
+
 msgid "Print in grayscale"
 msgstr "గ్రేస్కేల్‌లో ముద్రించు"
 
@@ -8674,6 +8686,9 @@ msgid "Printing condition:"
 msgstr "ముద్రణ పరిస్థితి:"
 
 msgid "Prints only the area you dragged on the page, fitted to the sheet without stretching."
+msgstr ""
+
+msgid "Prints the pages as pure black and white pictures: everything that isn't white comes out solid black, with no grey screen."
 msgstr ""
 
 msgid "Privacy"
@@ -10554,6 +10569,9 @@ msgstr "అనేక వస్తువులను ఎంచుకోవడా�
 
 msgid "ships in milestone {m}"
 msgstr "మైల్‌స్టోన్ {m}లో వస్తుంది"
+
+msgid "Short edge"
+msgstr ""
 
 msgid "Show a basic title bar for the window buttons instead of the tab strip. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme."
 msgstr "ట్యాబ్ పట్టీకి బదులుగా విండో బటన్‌ల కోసం సాధారణ శీర్షిక పట్టీని చూపించు. GNOME యాప్‌లకు శీర్షిక పట్టీలను గీయదు, కాబట్టి ఇది దాని థీమ్‌ను అనుసరించదు."
@@ -13283,6 +13301,9 @@ msgstr ""
 
 msgid "Two-page view"
 msgstr "రెండు పేజీల వీక్షణ"
+
+msgid "Two-sided"
+msgstr ""
 
 msgid "Two-sided:"
 msgstr "రెండు వైపులా ముద్రణ:"

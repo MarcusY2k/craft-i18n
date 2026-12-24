@@ -10261,6 +10261,16 @@ msgstr[5] ""
 msgid "{n} entries marked."
 msgstr "وُضعت علامة على {n} من الإدخالات."
 
+msgctxt "@plural"
+msgid "{n} font not installed"
+msgid_plural "{n} fonts not installed"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
+
 msgid "{n} ft"
 msgstr ""
 
@@ -10449,6 +10459,16 @@ msgstr "«{text}» ({row}، {series}) ليس رقمًا."
 
 msgid "…and {n} more"
 msgstr ""
+
+msgctxt "@plural"
+msgid "…and {n} more"
+msgid_plural "…and {n} more"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
 
 msgid "−LOC"
 msgstr ""

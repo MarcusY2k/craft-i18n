@@ -5525,6 +5525,9 @@ msgstr "Resim (PNG)"
 msgid "Image field"
 msgstr "Resim alanı"
 
+msgid "Image optimization"
+msgstr ""
+
 msgid "Image pasted"
 msgstr "Görüntü yapıştırıldı"
 
@@ -6309,6 +6312,9 @@ msgstr "Logo"
 
 msgid "Logo and name"
 msgstr "Logo ve ad"
+
+msgid "Long edge"
+msgstr ""
 
 msgid "Longitude"
 msgstr ""
@@ -7506,6 +7512,9 @@ msgstr "Her satıra bir sözcük veya ifade"
 msgid "One {f} file per page, named after the document."
 msgstr "Belgenin adını taşıyan sayfa başına bir {f} dosyası."
 
+msgid "One-sided"
+msgstr ""
+
 msgid "One-time code (OTP)"
 msgstr "Tek kullanımlık kod (OTP)"
 
@@ -8613,6 +8622,9 @@ msgstr "Alanı yazdır…"
 msgid "Print as image"
 msgstr "Resim olarak yazdır"
 
+msgid "Print colours as black"
+msgstr ""
+
 msgid "Print in grayscale"
 msgstr "Gri tonlamalı yazdır"
 
@@ -8674,6 +8686,9 @@ msgid "Printing condition:"
 msgstr "Baskı koşulu:"
 
 msgid "Prints only the area you dragged on the page, fitted to the sheet without stretching."
+msgstr ""
+
+msgid "Prints the pages as pure black and white pictures: everything that isn't white comes out solid black, with no grey screen."
 msgstr ""
 
 msgid "Privacy"
@@ -10554,6 +10569,9 @@ msgstr "Birden çok nesne seçmek için Shift tuşuna basarak tıklayın. Bir al
 
 msgid "ships in milestone {m}"
 msgstr "{m} kilometre taşında çıkacak"
+
+msgid "Short edge"
+msgstr ""
 
 msgid "Show a basic title bar for the window buttons instead of the tab strip. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme."
 msgstr "Sekme çubuğu yerine pencere düğmeleri için basit bir başlık çubuğu göster. GNOME uygulamalar için başlık çubuğu çizmez, bu yüzden bu çubuk onun temasına uymaz."
@@ -13283,6 +13301,9 @@ msgstr ""
 
 msgid "Two-page view"
 msgstr "İki sayfa görünümü"
+
+msgid "Two-sided"
+msgstr ""
 
 msgid "Two-sided:"
 msgstr "Çift taraflı:"

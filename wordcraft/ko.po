@@ -5267,8 +5267,9 @@ msgstr "좌우 대칭"
 msgid "Missing Fonts"
 msgstr ""
 
+#, fuzzy
 msgid "Missing fonts"
-msgstr ""
+msgstr "없는 글꼴"
 
 msgid "MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors."
 msgstr "MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors."
@@ -5813,8 +5814,9 @@ msgstr ""
 msgid "Not installed"
 msgstr ""
 
+#, fuzzy
 msgid "Not installed — shown as"
-msgstr ""
+msgstr "설치되지 않음 — 대신 보이는 글꼴"
 
 msgid "Not linked: click a text box"
 msgstr "연결되지 않음: 텍스트 상자를 클릭하세요"
@@ -8109,8 +8111,9 @@ msgstr "처음 {count}개 항목 표시 중"
 msgid "Shown as {fonts} · {publisher}"
 msgstr ""
 
+#, fuzzy
 msgid "Shown in substitute fonts. Click for details."
-msgstr ""
+msgstr "대신하는 글꼴로 보입니다. 누르면 자세히 봅니다."
 
 msgid "Shows a tree: each item below the item it belongs to."
 msgstr "항목 아래에 해당 항목의 하위 항목을 배치해 트리 구조로 표시합니다."
@@ -10204,13 +10207,20 @@ msgstr ""
 msgid "{n} col"
 msgstr ""
 
+#, fuzzy
 msgctxt "@plural"
 msgid "{n} day ago"
 msgid_plural "{n} days ago"
-msgstr[0] ""
+msgstr[0] "{n}일 전"
 
 msgid "{n} entries marked."
 msgstr "항목 {n}개를 표시했습니다."
+
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} font not installed"
+msgid_plural "{n} fonts not installed"
+msgstr[0] "설치되지 않은 글꼴 {n}개"
 
 msgid "{n} ft"
 msgstr ""
@@ -10221,10 +10231,11 @@ msgid "{n} h ago"
 msgid_plural "{n} h ago"
 msgstr[0] "{n}시간 전"
 
+#, fuzzy
 msgctxt "@plural"
 msgid "{n} hour ago"
 msgid_plural "{n} hours ago"
-msgstr[0] ""
+msgstr[0] "{n}시간 전"
 
 msgid "{n} hyphens"
 msgstr ""
@@ -10259,18 +10270,20 @@ msgid "{n} min ago"
 msgid_plural "{n} min ago"
 msgstr[0] "{n}분 전"
 
+#, fuzzy
 msgctxt "@plural"
 msgid "{n} minute ago"
 msgid_plural "{n} minutes ago"
-msgstr[0] ""
+msgstr[0] "{n}분 전"
 
 msgid "{n} mm"
 msgstr ""
 
+#, fuzzy
 msgctxt "@plural"
 msgid "{n} month ago"
 msgid_plural "{n} months ago"
-msgstr[0] ""
+msgstr[0] "{n}개월 전"
 
 msgid "{n} ms"
 msgstr ""
@@ -10284,18 +10297,20 @@ msgstr ""
 msgid "{n} pt"
 msgstr "{n} pt"
 
+#, fuzzy
 msgctxt "@plural"
 msgid "{n} reply"
 msgid_plural "{n} replies"
-msgstr[0] ""
+msgstr[0] "답글 {n}개"
 
 msgid "{n} yd"
 msgstr ""
 
+#, fuzzy
 msgctxt "@plural"
 msgid "{n} year ago"
 msgid_plural "{n} years ago"
-msgstr[0] ""
+msgstr[0] "{n}년 전"
 
 msgid "{n}/in"
 msgstr ""
@@ -10362,6 +10377,12 @@ msgstr "“{text}”({row}, {series})은(는) 숫자가 아닙니다."
 
 msgid "…and {n} more"
 msgstr ""
+
+#, fuzzy
+msgctxt "@plural"
+msgid "…and {n} more"
+msgid_plural "…and {n} more"
+msgstr[0] "…그 밖에 {n}개"
 
 msgid "−LOC"
 msgstr ""

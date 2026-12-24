@@ -5521,6 +5521,9 @@ msgstr "Gambar (PNG)"
 msgid "Image field"
 msgstr "Kolom gambar"
 
+msgid "Image optimization"
+msgstr ""
+
 msgid "Image pasted"
 msgstr "Gambar ditempel"
 
@@ -6305,6 +6308,9 @@ msgstr "Logo"
 
 msgid "Logo and name"
 msgstr "Logo dan nama"
+
+msgid "Long edge"
+msgstr ""
 
 msgid "Longitude"
 msgstr ""
@@ -7502,6 +7508,9 @@ msgstr "Satu kata atau frasa per baris"
 msgid "One {f} file per page, named after the document."
 msgstr "Satu file {f} per halaman, diberi nama sesuai dokumen."
 
+msgid "One-sided"
+msgstr ""
+
 msgid "One-time code (OTP)"
 msgstr "Kode sekali pakai (OTP)"
 
@@ -8609,6 +8618,9 @@ msgstr "Area cetak…"
 msgid "Print as image"
 msgstr "Cetak sebagai gambar"
 
+msgid "Print colours as black"
+msgstr ""
+
 msgid "Print in grayscale"
 msgstr "Cetak dalam skala abu-abu"
 
@@ -8670,6 +8682,9 @@ msgid "Printing condition:"
 msgstr "Kondisi cetak:"
 
 msgid "Prints only the area you dragged on the page, fitted to the sheet without stretching."
+msgstr ""
+
+msgid "Prints the pages as pure black and white pictures: everything that isn't white comes out solid black, with no grey screen."
 msgstr ""
 
 msgid "Privacy"
@@ -10550,6 +10565,9 @@ msgstr "Klik Shift untuk memilih beberapa objek. Seret ruang kosong untuk memili
 
 msgid "ships in milestone {m}"
 msgstr "rilis di milestone {m}"
+
+msgid "Short edge"
+msgstr ""
 
 msgid "Show a basic title bar for the window buttons instead of the tab strip. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme."
 msgstr "Tampilkan bilah judul sederhana untuk tombol jendela alih-alih strip tab. GNOME tidak menggambar bilah judul untuk aplikasi, jadi yang ini tidak mengikuti temanya."
@@ -13278,6 +13296,9 @@ msgstr ""
 
 msgid "Two-page view"
 msgstr "Tampilan dua halaman"
+
+msgid "Two-sided"
+msgstr ""
 
 msgid "Two-sided:"
 msgstr "Dua sisi:"

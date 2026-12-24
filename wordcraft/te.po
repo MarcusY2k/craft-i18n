@@ -13416,6 +13416,12 @@ msgstr[1] "{n} రోజుల క్రితం"
 msgid "{n} entries marked."
 msgstr "గుర్తించిన నమోదులు: {n}."
 
+msgctxt "@plural"
+msgid "{n} font not installed"
+msgid_plural "{n} fonts not installed"
+msgstr[0] ""
+msgstr[1] ""
+
 #, fuzzy
 msgid "{n} ft"
 msgstr "{n} అడుగులు"
@@ -13607,6 +13613,12 @@ msgstr "“{text}” ({row}, {series}) సంఖ్య కాదు."
 #, fuzzy
 msgid "…and {n} more"
 msgstr "…మరియు మరో {n}"
+
+msgctxt "@plural"
+msgid "…and {n} more"
+msgid_plural "…and {n} more"
+msgstr[0] ""
+msgstr[1] ""
 
 #, fuzzy
 msgid "−LOC"

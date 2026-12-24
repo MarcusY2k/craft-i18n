@@ -5521,6 +5521,9 @@ msgstr "รูปภาพ (PNG)"
 msgid "Image field"
 msgstr "ช่องรูปภาพ"
 
+msgid "Image optimization"
+msgstr ""
+
 msgid "Image pasted"
 msgstr "วางรูปภาพแล้ว"
 
@@ -6305,6 +6308,9 @@ msgstr "โลโก้"
 
 msgid "Logo and name"
 msgstr "โลโก้และชื่อ"
+
+msgid "Long edge"
+msgstr ""
 
 msgid "Longitude"
 msgstr ""
@@ -7502,6 +7508,9 @@ msgstr "หนึ่งคำหรือวลีต่อบรรทัด"
 msgid "One {f} file per page, named after the document."
 msgstr "ไฟล์ {f} หนึ่งไฟล์ต่อหน้า ตั้งชื่อตามเอกสาร"
 
+msgid "One-sided"
+msgstr ""
+
 msgid "One-time code (OTP)"
 msgstr ""
 
@@ -8609,6 +8618,9 @@ msgstr ""
 msgid "Print as image"
 msgstr "พิมพ์เป็นรูปภาพ"
 
+msgid "Print colours as black"
+msgstr ""
+
 msgid "Print in grayscale"
 msgstr "พิมพ์เป็นระดับสีเทา"
 
@@ -8670,6 +8682,9 @@ msgid "Printing condition:"
 msgstr ""
 
 msgid "Prints only the area you dragged on the page, fitted to the sheet without stretching."
+msgstr ""
+
+msgid "Prints the pages as pure black and white pictures: everything that isn't white comes out solid black, with no grey screen."
 msgstr ""
 
 msgid "Privacy"
@@ -10550,6 +10565,9 @@ msgstr "กด Shift แล้วคลิกเพื่อเลือกห�
 
 msgid "ships in milestone {m}"
 msgstr "จะมาในไมล์สโตน {m}"
+
+msgid "Short edge"
+msgstr ""
 
 msgid "Show a basic title bar for the window buttons instead of the tab strip. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme."
 msgstr "แสดงแถบชื่อเรื่องแบบพื้นฐานสำหรับปุ่มหน้าต่างแทนแถบแท็บ GNOME ไม่วาดแถบชื่อเรื่องให้แอป แถบนี้จึงไม่ใช้ธีมของ GNOME"
@@ -13278,6 +13296,9 @@ msgstr ""
 
 msgid "Two-page view"
 msgstr "มุมมองสองหน้า"
+
+msgid "Two-sided"
+msgstr ""
 
 msgid "Two-sided:"
 msgstr "สองด้าน:"

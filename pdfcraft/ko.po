@@ -5521,6 +5521,9 @@ msgstr "이미지 (PNG)"
 msgid "Image field"
 msgstr "이미지 필드"
 
+msgid "Image optimization"
+msgstr ""
+
 msgid "Image pasted"
 msgstr "이미지를 붙여넣었습니다"
 
@@ -6305,6 +6308,9 @@ msgstr "로고"
 
 msgid "Logo and name"
 msgstr "로고와 이름"
+
+msgid "Long edge"
+msgstr ""
 
 msgid "Longitude"
 msgstr ""
@@ -7502,6 +7508,9 @@ msgstr "한 줄에 단어 또는 구문 하나"
 msgid "One {f} file per page, named after the document."
 msgstr "페이지당 하나의 {f} 파일이 문서 이름으로 저장됩니다."
 
+msgid "One-sided"
+msgstr ""
+
 msgid "One-time code (OTP)"
 msgstr "일회용 코드(OTP)"
 
@@ -8609,6 +8618,9 @@ msgstr "인쇄 영역…"
 msgid "Print as image"
 msgstr "이미지로 인쇄"
 
+msgid "Print colours as black"
+msgstr ""
+
 msgid "Print in grayscale"
 msgstr "회색조로 인쇄"
 
@@ -8670,6 +8682,9 @@ msgid "Printing condition:"
 msgstr "인쇄 조건:"
 
 msgid "Prints only the area you dragged on the page, fitted to the sheet without stretching."
+msgstr ""
+
+msgid "Prints the pages as pure black and white pictures: everything that isn't white comes out solid black, with no grey screen."
 msgstr ""
 
 msgid "Privacy"
@@ -10550,6 +10565,9 @@ msgstr "Shift 키를 누른 채 클릭하면 여러 개체를 선택할 수 있�
 
 msgid "ships in milestone {m}"
 msgstr "마일스톤 {m}에 제공됩니다"
+
+msgid "Short edge"
+msgstr ""
 
 msgid "Show a basic title bar for the window buttons instead of the tab strip. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme."
 msgstr "탭 스트립 대신 창 버튼이 있는 기본 제목 표시줄을 표시합니다. GNOME은 앱에 제목 표시줄을 그리지 않으므로 이 표시줄은 해당 테마를 따르지 않습니다."
@@ -13278,6 +13296,9 @@ msgstr ""
 
 msgid "Two-page view"
 msgstr "두 페이지 보기"
+
+msgid "Two-sided"
+msgstr ""
 
 msgid "Two-sided:"
 msgstr "양면:"
