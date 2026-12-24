@@ -929,3 +929,6 @@ reviewed these rows during the port. All 650 rows are listed as Drafts in
 (storytold/craft-i18n#730), drafted with AI assistance from the English labels
 in `craft-libs@823197fc` and the existing French terminology. Native-speaker
 review is not recorded.
+## Hebrew PhotoCraft built-in brush presets (2026-12-10)
+
+37 original Hebrew rows (34 preset names and three group names) from `photocraft@892970771c8b07b26d0aac62b40eadcff07bed2e`, following photocraft#21158. Existing catalog entries and credits are unchanged. Written by @nocturney with ChatGPT (OpenAI) AI assistance from the English source and existing Craft Hebrew terminology; no other product localization was consulted. Independent native-speaker review and installed Hebrew RTL UI verification are pending; the new rows are listed in `drafts/he/photocraft.tsv`.
