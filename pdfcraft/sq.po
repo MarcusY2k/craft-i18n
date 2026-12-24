@@ -37,6 +37,9 @@ msgstr " në faqen {p}"
 msgid " · password-protected"
 msgstr " · e mbrojtur me fjalëkalim"
 
+msgid "(default)"
+msgstr ""
+
 msgid "(page {p})"
 msgstr ""
 
@@ -4764,6 +4767,9 @@ msgstr "Po gjenden shkronjat e dokumentit…"
 msgid "Finding fields… page {d} of {t}"
 msgstr ""
 
+msgid "Finding printers…"
+msgstr ""
+
 msgid "Finish composing text before applying this action."
 msgstr ""
 
@@ -8634,8 +8640,14 @@ msgstr "Printo kornizën e faqes"
 msgid "Print pages"
 msgstr ""
 
+msgid "Print preview image"
+msgstr ""
+
 msgid "Print production"
 msgstr "Prodhimi për shtyp"
+
+msgid "Print settings"
+msgstr ""
 
 msgid "Print single-sided. Keep the sheets in order, cut at the marks, then stack the piles left to right, top to bottom."
 msgstr "Printo vetëm nga njëra anë. Mbaji fletët në radhë, pri te shenjat, pastaj vendosi grumbujt nga e majta në të djathtë, nga lart poshtë."
@@ -10228,6 +10240,9 @@ msgstr "Zgjidhni fillimisht një skedar të mbrojtur me fjalëkalim"
 msgid "Select a placed signature first"
 msgstr "Së pari zgjidh një nënshkrim të vendosur"
 
+msgid "Select a printer"
+msgstr ""
+
 msgid "Select a text box or an image first"
 msgstr "Zgjidhni fillimisht një kuti teksti ose një imazh"
 
@@ -10535,6 +10550,9 @@ msgstr "Hijëzimet"
 
 msgid "Shared Field Properties"
 msgstr "Vetitë e përbashkëta të fushës"
+
+msgid "Sheet {p} of {n}"
+msgstr ""
 
 msgid "Sheet {s} of {n}"
 msgstr "Fleta {s} nga {n}"

@@ -37,6 +37,9 @@ msgstr " பக்கம் {p} இல்"
 msgid " · password-protected"
 msgstr " · கடவுச்சொல் பாதுகாக்கப்பட்டது"
 
+msgid "(default)"
+msgstr ""
+
 msgid "(page {p})"
 msgstr ""
 
@@ -4764,6 +4767,9 @@ msgstr "ஆவண எழுத்துருக்களைத் தேடு�
 msgid "Finding fields… page {d} of {t}"
 msgstr ""
 
+msgid "Finding printers…"
+msgstr ""
+
 msgid "Finish composing text before applying this action."
 msgstr ""
 
@@ -8634,8 +8640,14 @@ msgstr "பக்க எல்லையை அச்சிடு"
 msgid "Print pages"
 msgstr ""
 
+msgid "Print preview image"
+msgstr ""
+
 msgid "Print production"
 msgstr "அச்சு உற்பத்தி"
+
+msgid "Print settings"
+msgstr ""
 
 msgid "Print single-sided. Keep the sheets in order, cut at the marks, then stack the piles left to right, top to bottom."
 msgstr "ஒரு பக்க அச்சில் அச்சிடவும். தாள்களை வரிசையில் வைத்து, குறிகளில் வெட்டி, பின்னர் அடுக்குகளை இடமிருந்து வலமாக, மேலிருந்து கீழாக அடுக்கவும்."
@@ -10228,6 +10240,9 @@ msgstr "முதலில் கடவுச்சொல் பாதுகா�
 msgid "Select a placed signature first"
 msgstr ""
 
+msgid "Select a printer"
+msgstr ""
+
 msgid "Select a text box or an image first"
 msgstr ""
 
@@ -10535,6 +10550,9 @@ msgstr "நிழலிடல்கள்"
 
 msgid "Shared Field Properties"
 msgstr "பகிரப்பட்ட புலப் பண்புகள்"
+
+msgid "Sheet {p} of {n}"
+msgstr ""
 
 msgid "Sheet {s} of {n}"
 msgstr "{n} இல் தாள் {s}"

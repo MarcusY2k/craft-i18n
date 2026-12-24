@@ -446,6 +446,9 @@ msgstr "Adresa:"
 msgid "Address\nBlock"
 msgstr "Adresný\nblok"
 
+msgid "Adjust right indent for document grid"
+msgstr ""
+
 msgid "Adjust spaces when pasting after punctuation"
 msgstr ""
 
@@ -887,6 +890,12 @@ msgstr "Automatický výber nasleduje jazyk systému. Ponuky a príkazy sa zmeni
 msgid "Automatic numbered lists"
 msgstr "Automatické číslované zoznamy"
 
+msgid "Automatic space after"
+msgstr ""
+
+msgid "Automatic space before"
+msgstr ""
+
 msgid "Automatic Table 1 (3 levels)"
 msgstr "Automatický obsah 1 (3 úrovne)"
 
@@ -1191,6 +1200,9 @@ msgstr "Zátvorky s oddeľovačmi"
 
 msgid "Brazil"
 msgstr "Brazília"
+
+msgid "Break Latin words at line end"
+msgstr ""
 
 msgid "Breaks"
 msgstr "Zlomy"
@@ -1498,6 +1510,9 @@ msgstr "Kapitoly začínajú na:"
 msgid "Character Border"
 msgstr "Orámovanie znaku"
 
+msgid "Character border"
+msgstr ""
+
 msgid "Character code:"
 msgstr "Kód znaku:"
 
@@ -1596,6 +1611,9 @@ msgstr "Kontrolovať pravopis počas písania"
 msgid "Check spelling as you type"
 msgstr "Kontrolovať pravopis počas písania"
 
+msgid "Check your browser for the font download page."
+msgstr ""
+
 msgid "Check\nAccessibility"
 msgstr "Skontrolovať\nprístupnosť"
 
@@ -1645,6 +1663,9 @@ msgstr "Vybrať klávesovú skratku"
 msgid "Choose a workspace"
 msgstr ""
 
+msgid "Choose an app to open the file with."
+msgstr ""
+
 #, fuzzy
 msgid "Choose date"
 msgstr "Vybrať dátum"
@@ -1658,6 +1679,9 @@ msgstr "Vybrať položku zoznamu"
 
 msgid "Choose the sheet that holds the recipients."
 msgstr "Vyberte hárok s príjemcami."
+
+msgid "Circle above"
+msgstr ""
 
 msgid "Circle area from its radius"
 msgstr "Obsah kruhu z polomeru"
@@ -1857,6 +1881,9 @@ msgstr "Spojiť dokumenty"
 msgid "Combo Box Content Control"
 msgstr "Ovládací prvok obsahu kombinovaného zoznamu"
 
+msgid "Comma above"
+msgstr ""
+
 msgid "Commands"
 msgstr "Príkazy"
 
@@ -1930,8 +1957,17 @@ msgstr "Nastavenia porovnávania"
 msgid "Completed"
 msgstr ""
 
+msgid "Complex script"
+msgstr ""
+
+msgid "Complex-script language"
+msgstr ""
+
 msgid "Compress Pictures"
 msgstr "Komprimovať obrázky"
+
+msgid "Compress punctuation at line start"
+msgstr ""
 
 msgid "Compress punctuation at the start of a line"
 msgstr "Zúžiť interpunkciu na začiatku riadka"
@@ -1981,6 +2017,9 @@ msgstr "Podľa okolitého textu"
 #, fuzzy
 msgid "Context Menu"
 msgstr "Kontextová ponuka"
+
+msgid "Contextual"
+msgstr ""
 
 #, fuzzy
 msgid "Contextual Tabs"
@@ -2129,6 +2168,9 @@ msgstr "Inštalácia zlyhala: {error}"
 msgid "Couldn't listen on 127.0.0.1:{port}: {error}"
 msgstr ""
 
+msgid "Couldn't make a copy to open: {error}"
+msgstr ""
+
 msgid "Couldn't make WordCraft the default: {error}"
 msgstr "Nepodarilo sa nastaviť WordCraft ako predvolenú aplikáciu: {error}"
 
@@ -2147,6 +2189,9 @@ msgstr ""
 
 msgid "Couldn't save {name}, so it is still open and nothing was lost: {error}"
 msgstr "Dokument {name} sa nepodarilo uložiť, preto zostal otvorený a nič sa nestratilo: {error}"
+
+msgid "Couldn't show the app chooser ({error}). Use Save As instead."
+msgstr ""
 
 #, fuzzy
 msgid "Couldn't turn on downloading: {error}"
@@ -2631,6 +2676,9 @@ msgstr "Zahodiť…"
 msgid "Discord community"
 msgstr "Komunita na Discorde"
 
+msgid "Discretionary"
+msgstr ""
+
 msgid "Display for Review"
 msgstr "Zobrazenie revízií"
 
@@ -2754,6 +2802,9 @@ msgstr "Nepridávať medzeru medzi odseky s rovnakým štýlom"
 msgid "Don't capitalize after:"
 msgstr "Nepísať veľké začiatočné písmeno po:"
 
+msgid "Don't check spelling or grammar"
+msgstr ""
+
 msgid "Don't hyphenate"
 msgstr "Nedeliť slová"
 
@@ -2773,6 +2824,12 @@ msgstr "Tento tip už nezobrazovať"
 #, fuzzy
 msgid "Don't show this again"
 msgstr "Viac nezobrazovať"
+
+msgid "Dot above"
+msgstr ""
+
+msgid "Dot below"
+msgstr ""
 
 msgid "Dot dash"
 msgstr "Bodka a pomlčka"
@@ -2864,6 +2921,9 @@ msgstr "Sťahovanie je vypnuté. Kliknutím na „Pridať jazyk…“ alebo „N
 msgid "Downloading the {language} dictionary…"
 msgstr "Sťahuje sa slovník pre jazyk {language}…"
 
+msgid "Downloading {name}"
+msgstr ""
+
 #, fuzzy
 msgid "Downloading…"
 msgstr "Sťahuje sa…"
@@ -2939,6 +2999,15 @@ msgid "East"
 msgstr "Východ"
 
 msgid "East Asian"
+msgstr ""
+
+msgid "East Asian language"
+msgstr ""
+
+msgid "East Asian theme font"
+msgstr ""
+
+msgid "East Asian typography"
 msgstr ""
 
 msgid "Ecuador"
@@ -3029,12 +3098,18 @@ msgstr "Zalomená spojovacia šípka"
 msgid "Elbow Connector"
 msgstr "Zalomená spojovacia čiara"
 
+msgid "Embedded file"
+msgstr ""
+
 msgid "Emphasis"
 msgstr "Zvýraznenie"
 
 #, fuzzy
 msgid "Emphasis Mark"
 msgstr "Značka zvýraznenia"
+
+msgid "Emphasis mark"
+msgstr ""
 
 msgid "Empty Matrices"
 msgstr "Prázdne matice"
@@ -3298,8 +3373,14 @@ msgstr "Exponenciálny rad"
 msgid "Export a copy to share (PDF, Word document)"
 msgstr "Exportovať kópiu na zdieľanie (PDF, dokument Word)"
 
+msgid "Export copy"
+msgstr ""
+
 msgid "Export Page as PNG"
 msgstr "Exportovať stranu ako PNG"
+
+msgid "Export radio choices"
+msgstr ""
 
 msgid "Extend Selection"
 msgstr "Rozšíriť výber"
@@ -3480,6 +3561,9 @@ msgstr "Prvý stĺpec"
 
 msgid "First line"
 msgstr "Prvý riadok"
+
+msgid "First line (characters)"
+msgstr ""
 
 msgid "First line:"
 msgstr "Prvý riadok:"
@@ -3920,6 +4004,9 @@ msgstr ""
 msgid "Hanging Indent"
 msgstr "Predsadenie"
 
+msgid "Hanging punctuation"
+msgstr ""
+
 msgid "Hardness:"
 msgstr ""
 
@@ -3990,6 +4077,9 @@ msgstr "Ahoj! Som Nib, váš pomocník pri písaní. Ponúkam tipy, skratky a ob
 msgid "Hidden bookmarks"
 msgstr "Skryté záložky"
 
+msgid "Hidden in web view"
+msgstr ""
+
 #, fuzzy
 msgid "Hidden text is not shown unless you display it."
 msgstr "Skrytý text uvidíte až po zapnutí jeho zobrazovania."
@@ -4042,9 +4132,18 @@ msgstr "Zvýrazniť\nzlučovacie polia"
 msgid "Highlighter"
 msgstr "Zvýrazňovač"
 
+msgid "Highlighter off"
+msgstr ""
+
+msgid "Highlighter off: {error}"
+msgstr ""
+
 msgctxt "numerals"
 msgid "Hindi"
 msgstr "Východoarabské číslice"
+
+msgid "Historical"
+msgstr ""
 
 msgid "History Brush Source"
 msgstr ""
@@ -4725,6 +4824,9 @@ msgstr "Zviazať s nasledujúcim"
 msgid "Keeps the fonts and formatting of the copied text."
 msgstr "Zachová písma a formátovanie skopírovaného textu."
 
+msgid "Kerning for fonts"
+msgstr ""
+
 msgid "Kerning for fonts:"
 msgstr "Vyrovnávanie párov znakov:"
 
@@ -4733,6 +4835,9 @@ msgstr "Klávesové skratky:"
 
 msgid "Keys for this command:"
 msgstr "Klávesy pre tento príkaz:"
+
+msgid "Kinsoku line breaking"
+msgstr ""
 
 msgid "Kuwait"
 msgstr "Kuvajt"
@@ -4874,6 +4979,9 @@ msgstr "Dvojitá ľavá zátvorka"
 msgid "Left indent"
 msgstr "Odsadenie zľava"
 
+msgid "Left indent (characters)"
+msgstr ""
+
 msgid "Left Margin"
 msgstr "Ľavý okraj"
 
@@ -4984,6 +5092,9 @@ msgstr ""
 
 msgid "Liechtenstein"
 msgstr "Lichtenštajnsko"
+
+msgid "Ligatures"
+msgstr ""
 
 msgid "Light Variations"
 msgstr "Svetlé varianty"
@@ -5114,6 +5225,9 @@ msgstr "Prepojiť s predchádzajúcim"
 msgid "Link to:"
 msgstr "Prepojiť s:"
 
+msgid "Linked style"
+msgstr ""
+
 msgid "Linked style (paragraph and character)"
 msgstr "Prepojený štýl (odsek a znak)"
 
@@ -5132,6 +5246,9 @@ msgstr "Definícia zoznamu"
 
 msgid "List entries"
 msgstr "Položky zoznamu"
+
+msgid "List item level"
+msgstr ""
 
 msgid "List Paragraph"
 msgstr "Odsek zoznamu"
@@ -5872,6 +5989,9 @@ msgstr ""
 msgid "No model credits were built into this copy."
 msgstr "Táto kópia neobsahuje údaje o použitých modeloch."
 
+msgid "no name on the session bus"
+msgstr ""
+
 msgid "No new sources in that file"
 msgstr "V tomto súbore sa nenašli žiadne nové zdroje"
 
@@ -6310,6 +6430,12 @@ msgstr "Keď sa nezobrazí systémové okno na výber súboru, otvorte súbor vo
 msgid "Open path"
 msgstr ""
 
+msgid "Open With shows your system's list of apps to choose from. Save As saves a copy."
+msgstr ""
+
+msgid "Open With…"
+msgstr ""
+
 msgid "Open {app}"
 msgstr ""
 
@@ -6322,6 +6448,12 @@ msgstr "Text OpenDocument (*.odt)"
 #, fuzzy
 msgid "OpenDocument Text Template (*.ott)"
 msgstr "Šablóna textu OpenDocument (*.ott)"
+
+msgid "Opening embedded files isn't available on this system yet. Save a copy instead."
+msgstr ""
+
+msgid "Opening embedded files isn't available on this system yet. You can save a copy."
+msgstr ""
 
 msgid "Opening print dialog…"
 msgstr "Otvára sa okno tlače…"
@@ -6840,6 +6972,10 @@ msgstr "Plus rovná sa"
 msgid "Points and above"
 msgstr "Bodov a viac"
 
+msgctxt "kerningThreshold"
+msgid "Points and above"
+msgstr ""
+
 msgid "Polish"
 msgstr "Poľština"
 
@@ -7096,6 +7232,12 @@ msgstr "Odmocnina so stupňom"
 msgid "Radicals"
 msgstr "Odmocniny"
 
+msgid "Radio choice"
+msgstr ""
+
+msgid "Radio choices will become locked labels in the Word copy."
+msgstr ""
+
 msgid "Raised/lowered"
 msgstr "Zvýšené/znížené"
 
@@ -7172,6 +7314,15 @@ msgstr "Príjemcovia"
 
 msgid "Recipients: {count}"
 msgstr "Príjemcovia: {count}"
+
+msgid "Reclaim"
+msgstr ""
+
+msgid "Reclaim temporary save backups"
+msgstr ""
+
+msgid "Reclaim temporary save backups?"
+msgstr ""
 
 msgid "Recolor a one-color picture, such as an icon"
 msgstr "Zmeniť farbu jednofarebného obrázka, napríklad ikony"
@@ -7606,6 +7757,9 @@ msgstr "Dvojitá pravá hranatá zátvorka"
 msgid "Right indent"
 msgstr "Odsadenie sprava"
 
+msgid "Right indent (characters)"
+msgstr ""
+
 msgid "Right Margin"
 msgstr "Pravý okraj"
 
@@ -7620,6 +7774,9 @@ msgstr "Oddiel sprava doľava"
 
 msgid "Right-to-Left Table"
 msgstr "Tabuľka sprava doľava"
+
+msgid "Right-to-left text"
+msgstr ""
 
 msgid "Right-to-Left Text Direction"
 msgstr "Smer textu sprava doľava"
@@ -7713,6 +7870,9 @@ msgstr "Uložte kópiu v inom formáte. Tlačí sa cez PDF, ktoré môžete vytl
 msgid "Save and Update"
 msgstr ""
 
+msgid "Save as ODT to keep the radio groups editable."
+msgstr ""
+
 msgid "Save as Word Template…"
 msgstr "Uložiť ako šablónu Wordu…"
 
@@ -7730,6 +7890,9 @@ msgstr "Ak chcete zapnúť automatické ukladanie, uložte dokument (súbor, kto
 
 msgid "Save these pages as PDF…"
 msgstr "Uložiť tieto strany ako PDF…"
+
+msgid "Saved {path}"
+msgstr ""
 
 #, fuzzy
 msgid "Saved. Edits in the formatted view meant writing the Markdown out again, so its own layout wasn't kept."
@@ -8574,6 +8737,9 @@ msgstr "Štýly SmartArt"
 msgid "Smooth scrolling and zooming, and menus and buttons that fade in. Off shows every change at once."
 msgstr "Plynulé posúvanie a približovanie a ponuky a tlačidlá, ktoré sa postupne zobrazujú. Po vypnutí sa každá zmena zobrazí naraz."
 
+msgid "Snap to grid"
+msgstr ""
+
 msgid "Soft Edge"
 msgstr "Mäkké okraje"
 
@@ -8642,17 +8808,29 @@ msgstr "Medzera"
 msgid "Space after"
 msgstr "Medzera za"
 
+msgid "Space after (lines)"
+msgstr ""
+
 msgid "Space after: {pt} pt"
 msgstr "Medzera za: {pt} b"
 
 msgid "Space before"
 msgstr "Medzera pred"
 
+msgid "Space before (lines)"
+msgstr ""
+
 msgid "Space before/after:"
 msgstr "Medzera pred/za:"
 
 msgid "Space before: {pt} pt"
 msgstr "Medzera pred: {pt} b"
+
+msgid "Space between East Asian and Latin text"
+msgstr ""
+
+msgid "Space between East Asian text and numbers"
+msgstr ""
 
 msgid "Spacing (pt):"
 msgstr "Rozostupy (b):"
@@ -8850,6 +9028,10 @@ msgstr "Obal štúdia"
 msgid "Studio handbook"
 msgstr "Príručka štúdia"
 
+msgctxt "template"
+msgid "Studio handbook"
+msgstr ""
+
 msgid "Studio handbook (sample)"
 msgstr ""
 
@@ -9002,6 +9184,9 @@ msgstr "Prepnúť\nokná"
 
 msgid "Switzerland"
 msgstr "Švajčiarsko"
+
+msgid "Symbol font"
+msgstr ""
 
 #, fuzzy
 msgid "Symbol…"
@@ -9173,6 +9358,9 @@ msgstr "Šablóny a doplnky"
 msgid "Templates you save in your templates folder show up here."
 msgstr "Šablóny, ktoré uložíte do priečinka so šablónami, sa zobrazia tu."
 
+msgid "Text alignment"
+msgstr ""
+
 msgid "Text Box"
 msgstr "Textové pole"
 
@@ -9199,6 +9387,9 @@ msgstr "Smer textu"
 
 msgid "Text Effects"
 msgstr "Efekty textu"
+
+msgid "Text effects"
+msgstr ""
 
 msgid "Text Effects and Typography"
 msgstr "Efekty textu a typografia"
@@ -9275,6 +9466,9 @@ msgstr "thajčina"
 msgid "That format doesn't keep everything, so the document is still open. Save it as a Word document (.docx) to go on."
 msgstr "Tento formát nezachová všetko, preto dokument zostáva otvorený. Ak chcete pokračovať, uložte ho ako dokument Wordu (.docx)."
 
+msgid "That is an open document. Choose another name for the embedded file."
+msgstr ""
+
 msgid "That password isn't right. Check it (passwords are case-sensitive) and try again."
 msgstr "Heslo je nesprávne. Skontrolujte ho (rozlišujú sa veľké a malé písmená) a skúste to znova."
 
@@ -9283,6 +9477,12 @@ msgid "That place is no longer in the document."
 msgstr "Toto miesto už v dokumente nie je."
 
 msgid "The app"
+msgstr ""
+
+msgid "the app chooser reported an error"
+msgstr ""
+
+msgid "the app chooser's service stopped"
 msgstr ""
 
 msgid "The clipboard is empty."
@@ -9300,6 +9500,9 @@ msgstr "kurzor nie je v tabuľke"
 
 msgid "The date it is today"
 msgstr "Dnešný dátum"
+
+msgid "The document changed. Choose Export again to confirm the current document."
+msgstr ""
 
 msgid "The document has no bookmarks yet."
 msgstr "Dokument zatiaľ nemá záložky."
@@ -9378,6 +9581,9 @@ msgstr ""
 msgid "The picture on the clipboard couldn't be read: {error}"
 msgstr "Obrázok zo schránky sa nepodarilo prečítať: {error}"
 
+msgid "the portal closed without answering"
+msgstr ""
+
 msgid "The preferences file held values {app} can't read for {paths}. Those settings are back to their defaults; the rest of your preferences loaded."
 msgstr ""
 
@@ -9390,6 +9596,9 @@ msgstr "V tomto dialógovom okne sa vyberá tlačiareň, obojstranná tlač a po
 
 msgid "The recipient-list field that fills each part of an address block and greeting line."
 msgstr "Pole zoznamu príjemcov, ktorým sa vypĺňajú jednotlivé časti bloku adresy a riadka s oslovením."
+
+msgid "The selection changed before the embedded file could be saved. Select the object and try again."
+msgstr ""
 
 msgid "The spelling and grammar check is complete."
 msgstr "Kontrola pravopisu a gramatiky sa dokončila."
@@ -9545,6 +9754,15 @@ msgstr ""
 
 msgid "this item is already at the top level"
 msgstr "táto položka je už na najvyššej úrovni"
+
+msgid "This kind of file can only be saved, not opened from the document."
+msgstr ""
+
+msgid "This link is not a valid web or email address"
+msgstr ""
+
+msgid "This object holds {name}."
+msgstr ""
 
 msgid "This page"
 msgstr "Táto strana"
@@ -10425,6 +10643,9 @@ msgstr "Počet strán na tlač: {count} z {total}"
 msgid "{count} of {total} recipients will be merged."
 msgstr "Príjemcovia na zlúčenie: {count} z {total}."
 
+msgid "{count} previous versions kept beside your documents will be deleted permanently. The saved documents themselves are not touched."
+msgstr ""
+
 msgid "{c} of {n}{more}"
 msgstr ""
 
@@ -10542,6 +10763,9 @@ msgstr "{name}   {height} × {width} mm"
 msgid "{name}  {size} all"
 msgstr ""
 
+msgid "{name} (embedded)"
+msgstr ""
+
 msgid "{name} (missing)"
 msgstr ""
 
@@ -10568,6 +10792,9 @@ msgstr ""
 
 msgid "{name} wasn't found."
 msgstr "{name} sa nenašiel."
+
+msgid "{n} characters"
+msgstr ""
 
 msgid "{n} cm"
 msgstr ""
@@ -10675,6 +10902,9 @@ msgstr ""
 
 msgid "{n} pt"
 msgstr "{n} b"
+
+msgid "{n} pt and above"
+msgstr ""
 
 msgctxt "@plural"
 msgid "{n} reply"

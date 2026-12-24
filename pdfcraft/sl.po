@@ -37,6 +37,9 @@ msgstr " na strani {p}"
 msgid " · password-protected"
 msgstr " · zaščiteno z geslom"
 
+msgid "(default)"
+msgstr ""
+
 msgid "(page {p})"
 msgstr ""
 
@@ -4772,6 +4775,9 @@ msgstr "Iskanje pisav dokumenta…"
 msgid "Finding fields… page {d} of {t}"
 msgstr "Iskanje polj… stran {d} od {t}"
 
+msgid "Finding printers…"
+msgstr ""
+
 msgid "Finish composing text before applying this action."
 msgstr ""
 
@@ -8642,8 +8648,14 @@ msgstr "Natisni rob strani"
 msgid "Print pages"
 msgstr ""
 
+msgid "Print preview image"
+msgstr ""
+
 msgid "Print production"
 msgstr "Priprava za tisk"
+
+msgid "Print settings"
+msgstr ""
 
 msgid "Print single-sided. Keep the sheets in order, cut at the marks, then stack the piles left to right, top to bottom."
 msgstr "Natisnite enostransko. Liste ohranite v vrstnem redu, razrežite po oznakah, nato zložite kupčke od leve proti desni, od zgoraj navzdol."
@@ -10236,6 +10248,9 @@ msgstr "Najprej izberite z geslom zaščiteno datoteko"
 msgid "Select a placed signature first"
 msgstr "Najprej izberi postavljen podpis"
 
+msgid "Select a printer"
+msgstr ""
+
 msgid "Select a text box or an image first"
 msgstr "Najprej izberite besedilni okvir ali sliko"
 
@@ -10543,6 +10558,9 @@ msgstr "Senčenja"
 
 msgid "Shared Field Properties"
 msgstr "Skupne lastnosti polj"
+
+msgid "Sheet {p} of {n}"
+msgstr ""
 
 msgid "Sheet {s} of {n}"
 msgstr "List {s} od {n}"

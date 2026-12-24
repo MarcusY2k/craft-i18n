@@ -37,6 +37,9 @@ msgstr " sivulla {p}"
 msgid " · password-protected"
 msgstr " · salasanasuojattu"
 
+msgid "(default)"
+msgstr ""
+
 msgid "(page {p})"
 msgstr ""
 
@@ -4764,6 +4767,9 @@ msgstr "Etsitään asiakirjan fontteja…"
 msgid "Finding fields… page {d} of {t}"
 msgstr ""
 
+msgid "Finding printers…"
+msgstr ""
+
 msgid "Finish composing text before applying this action."
 msgstr ""
 
@@ -8634,8 +8640,14 @@ msgstr "Tulosta sivun reunus"
 msgid "Print pages"
 msgstr ""
 
+msgid "Print preview image"
+msgstr ""
+
 msgid "Print production"
 msgstr "Painotuotanto"
+
+msgid "Print settings"
+msgstr ""
 
 msgid "Print single-sided. Keep the sheets in order, cut at the marks, then stack the piles left to right, top to bottom."
 msgstr "Tulosta yksipuolisena. Pidä arkit järjestyksessä, leikkaa merkkien kohdalta ja pinoa sitten pinot vasemmalta oikealle, ylhäältä alas."
@@ -10228,6 +10240,9 @@ msgstr "Valitse ensin salasanalla suojattu tiedosto"
 msgid "Select a placed signature first"
 msgstr "Valitse ensin sivulle sijoitettu allekirjoitus"
 
+msgid "Select a printer"
+msgstr ""
+
 msgid "Select a text box or an image first"
 msgstr "Valitse ensin tekstiruutu tai kuva"
 
@@ -10535,6 +10550,9 @@ msgstr "Varjostukset"
 
 msgid "Shared Field Properties"
 msgstr "Yhteiset kenttäominaisuudet"
+
+msgid "Sheet {p} of {n}"
+msgstr ""
 
 msgid "Sheet {s} of {n}"
 msgstr "Arkki {s}/{n}"

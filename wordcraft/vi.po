@@ -432,6 +432,9 @@ msgstr "Địa chỉ:"
 msgid "Address\nBlock"
 msgstr "Khối\nđịa chỉ"
 
+msgid "Adjust right indent for document grid"
+msgstr ""
+
 msgid "Adjust spaces when pasting after punctuation"
 msgstr ""
 
@@ -856,6 +859,12 @@ msgstr "Chế độ tự động dùng ngôn ngữ của hệ thống. Menu và 
 msgid "Automatic numbered lists"
 msgstr "Tự động tạo danh sách đánh số"
 
+msgid "Automatic space after"
+msgstr ""
+
+msgid "Automatic space before"
+msgstr ""
+
 msgid "Automatic Table 1 (3 levels)"
 msgstr "Mục lục tự động 1 (3 cấp độ)"
 
@@ -1156,6 +1165,9 @@ msgstr "Các dấu ngoặc có dấu phân cách"
 msgid "Brazil"
 msgstr "Brazil"
 
+msgid "Break Latin words at line end"
+msgstr ""
+
 msgid "Breaks"
 msgstr "Ngắt"
 
@@ -1450,6 +1462,9 @@ msgstr "Các chương bắt đầu từ:"
 msgid "Character Border"
 msgstr "Viền ký tự"
 
+msgid "Character border"
+msgstr ""
+
 msgid "Character code:"
 msgstr "Mã ký tự:"
 
@@ -1543,6 +1558,9 @@ msgstr "Kiểm tra chính tả khi gõ"
 msgid "Check spelling as you type"
 msgstr "Kiểm tra chính tả khi gõ"
 
+msgid "Check your browser for the font download page."
+msgstr ""
+
 msgid "Check\nAccessibility"
 msgstr "Kiểm tra\nkhả năng tiếp cận"
 
@@ -1591,6 +1609,9 @@ msgstr "Chọn phím tắt"
 msgid "Choose a workspace"
 msgstr ""
 
+msgid "Choose an app to open the file with."
+msgstr ""
+
 msgid "Choose date"
 msgstr ""
 
@@ -1602,6 +1623,9 @@ msgstr "Chọn mục danh sách"
 
 msgid "Choose the sheet that holds the recipients."
 msgstr "Chọn trang tính chứa danh sách người nhận."
+
+msgid "Circle above"
+msgstr ""
 
 msgid "Circle area from its radius"
 msgstr "Diện tích hình tròn theo bán kính"
@@ -1798,6 +1822,9 @@ msgstr "Kết hợp tài liệu"
 msgid "Combo Box Content Control"
 msgstr "Điều khiển nội dung hộp tổ hợp"
 
+msgid "Comma above"
+msgstr ""
+
 msgid "Commands"
 msgstr "Lệnh"
 
@@ -1870,8 +1897,17 @@ msgstr "Tùy chọn so sánh"
 msgid "Completed"
 msgstr ""
 
+msgid "Complex script"
+msgstr ""
+
+msgid "Complex-script language"
+msgstr ""
+
 msgid "Compress Pictures"
 msgstr "Nén ảnh"
+
+msgid "Compress punctuation at line start"
+msgstr ""
 
 msgid "Compress punctuation at the start of a line"
 msgstr "Thu gọn dấu câu ở đầu dòng"
@@ -1917,6 +1953,9 @@ msgid "Context"
 msgstr ""
 
 msgid "Context Menu"
+msgstr ""
+
+msgid "Contextual"
 msgstr ""
 
 msgid "Contextual Tabs"
@@ -2057,6 +2096,9 @@ msgstr ""
 msgid "Couldn't listen on 127.0.0.1:{port}: {error}"
 msgstr ""
 
+msgid "Couldn't make a copy to open: {error}"
+msgstr ""
+
 msgid "Couldn't make WordCraft the default: {error}"
 msgstr "Không thể đặt WordCraft làm ứng dụng mặc định: {error}"
 
@@ -2073,6 +2115,9 @@ msgid "Couldn't save preferences: {error}. Retrying…"
 msgstr ""
 
 msgid "Couldn't save {name}, so it is still open and nothing was lost: {error}"
+msgstr ""
+
+msgid "Couldn't show the app chooser ({error}). Use Save As instead."
 msgstr ""
 
 msgid "Couldn't turn on downloading: {error}"
@@ -2531,6 +2576,9 @@ msgstr ""
 msgid "Discord community"
 msgstr "Cộng đồng Discord"
 
+msgid "Discretionary"
+msgstr ""
+
 msgid "Display for Review"
 msgstr "Hiển thị để xem lại"
 
@@ -2651,6 +2699,9 @@ msgstr "Không thêm khoảng cách giữa các đoạn cùng kiểu"
 msgid "Don't capitalize after:"
 msgstr "Không viết hoa sau:"
 
+msgid "Don't check spelling or grammar"
+msgstr ""
+
 msgid "Don't hyphenate"
 msgstr "Không ngắt từ"
 
@@ -2667,6 +2718,12 @@ msgid "Don't show me this tip again"
 msgstr "Đừng hiện lại mẹo này"
 
 msgid "Don't show this again"
+msgstr ""
+
+msgid "Dot above"
+msgstr ""
+
+msgid "Dot below"
 msgstr ""
 
 msgid "Dot dash"
@@ -2756,6 +2813,9 @@ msgstr "Tính năng tải xuống đang tắt. Nhấp vào “Thêm ngôn ngữ�
 msgid "Downloading the {language} dictionary…"
 msgstr ""
 
+msgid "Downloading {name}"
+msgstr ""
+
 msgid "Downloading…"
 msgstr ""
 
@@ -2829,6 +2889,15 @@ msgid "East"
 msgstr ""
 
 msgid "East Asian"
+msgstr ""
+
+msgid "East Asian language"
+msgstr ""
+
+msgid "East Asian theme font"
+msgstr ""
+
+msgid "East Asian typography"
 msgstr ""
 
 msgid "Ecuador"
@@ -2918,10 +2987,16 @@ msgstr "Đường nối gấp khúc có mũi tên"
 msgid "Elbow Connector"
 msgstr "Đường nối gấp khúc"
 
+msgid "Embedded file"
+msgstr ""
+
 msgid "Emphasis"
 msgstr "Nhấn mạnh"
 
 msgid "Emphasis Mark"
+msgstr ""
+
+msgid "Emphasis mark"
 msgstr ""
 
 msgid "Empty Matrices"
@@ -3182,8 +3257,14 @@ msgstr "Chuỗi hàm mũ"
 msgid "Export a copy to share (PDF, Word document)"
 msgstr "Xuất bản sao để chia sẻ (PDF, tài liệu Word)"
 
+msgid "Export copy"
+msgstr ""
+
 msgid "Export Page as PNG"
 msgstr "Xuất trang dưới dạng PNG"
+
+msgid "Export radio choices"
+msgstr ""
 
 msgid "Extend Selection"
 msgstr "Mở rộng vùng chọn"
@@ -3358,6 +3439,9 @@ msgstr "Cột đầu tiên"
 
 msgid "First line"
 msgstr "Dòng đầu"
+
+msgid "First line (characters)"
+msgstr ""
 
 msgid "First line:"
 msgstr "Dòng đầu:"
@@ -3782,6 +3866,9 @@ msgstr ""
 msgid "Hanging Indent"
 msgstr "Thụt lề treo"
 
+msgid "Hanging punctuation"
+msgstr ""
+
 msgid "Hardness:"
 msgstr ""
 
@@ -3851,6 +3938,9 @@ msgstr "Xin chào! Tôi là Nib, trợ lý viết của bạn. Tôi đưa ra m�
 msgid "Hidden bookmarks"
 msgstr "Dấu trang ẩn"
 
+msgid "Hidden in web view"
+msgstr ""
+
 msgid "Hidden text is not shown unless you display it."
 msgstr ""
 
@@ -3902,8 +3992,17 @@ msgstr "Làm nổi bật\ntrường trộn"
 msgid "Highlighter"
 msgstr "Bút tô sáng"
 
+msgid "Highlighter off"
+msgstr ""
+
+msgid "Highlighter off: {error}"
+msgstr ""
+
 msgctxt "numerals"
 msgid "Hindi"
+msgstr ""
+
+msgid "Historical"
 msgstr ""
 
 msgid "History Brush Source"
@@ -4566,6 +4665,9 @@ msgstr "Giữ cùng đoạn kế tiếp"
 msgid "Keeps the fonts and formatting of the copied text."
 msgstr "Giữ nguyên phông chữ và định dạng của văn bản đã sao chép."
 
+msgid "Kerning for fonts"
+msgstr ""
+
 msgid "Kerning for fonts:"
 msgstr "Kerning cho phông chữ:"
 
@@ -4574,6 +4676,9 @@ msgstr "Phím tắt:"
 
 msgid "Keys for this command:"
 msgstr "Phím của lệnh này:"
+
+msgid "Kinsoku line breaking"
+msgstr ""
 
 msgid "Kuwait"
 msgstr "Kuwait"
@@ -4705,6 +4810,9 @@ msgstr "Ngoặc vuông trái kép"
 msgid "Left indent"
 msgstr "Thụt lề trái"
 
+msgid "Left indent (characters)"
+msgstr ""
+
 msgid "Left Margin"
 msgstr "Lề trái"
 
@@ -4813,6 +4921,9 @@ msgstr ""
 
 msgid "Liechtenstein"
 msgstr "Liechtenstein"
+
+msgid "Ligatures"
+msgstr ""
 
 msgid "Light Variations"
 msgstr "Biến thể sáng"
@@ -4943,6 +5054,9 @@ msgstr "Liên kết với phần trước"
 msgid "Link to:"
 msgstr "Liên kết tới:"
 
+msgid "Linked style"
+msgstr ""
+
 msgid "Linked style (paragraph and character)"
 msgstr "Kiểu liên kết (đoạn và ký tự)"
 
@@ -4960,6 +5074,9 @@ msgstr "Định nghĩa danh sách"
 
 msgid "List entries"
 msgstr "Các mục danh sách"
+
+msgid "List item level"
+msgstr ""
 
 msgid "List Paragraph"
 msgstr "Đoạn danh sách"
@@ -5684,6 +5801,9 @@ msgstr ""
 msgid "No model credits were built into this copy."
 msgstr "Bản sao này không tích hợp sẵn thông tin ghi công mô hình."
 
+msgid "no name on the session bus"
+msgstr ""
+
 msgid "No new sources in that file"
 msgstr ""
 
@@ -6108,6 +6228,12 @@ msgstr "Mở tệp bằng trình duyệt tệp của WordCraft khi hộp thoại
 msgid "Open path"
 msgstr ""
 
+msgid "Open With shows your system's list of apps to choose from. Save As saves a copy."
+msgstr ""
+
+msgid "Open With…"
+msgstr ""
+
 msgid "Open {app}"
 msgstr ""
 
@@ -6118,6 +6244,12 @@ msgid "OpenDocument Text (*.odt)"
 msgstr "Tệp văn bản OpenDocument (*.odt)"
 
 msgid "OpenDocument Text Template (*.ott)"
+msgstr ""
+
+msgid "Opening embedded files isn't available on this system yet. Save a copy instead."
+msgstr ""
+
+msgid "Opening embedded files isn't available on this system yet. You can save a copy."
 msgstr ""
 
 msgid "Opening print dialog…"
@@ -6621,6 +6753,10 @@ msgstr "Cộng bằng"
 msgid "Points and above"
 msgstr "điểm trở lên"
 
+msgctxt "kerningThreshold"
+msgid "Points and above"
+msgstr ""
+
 msgid "Polish"
 msgstr "Tiếng Ba Lan"
 
@@ -6870,6 +7006,12 @@ msgstr "Căn thức có bậc"
 msgid "Radicals"
 msgstr "Các căn thức"
 
+msgid "Radio choice"
+msgstr ""
+
+msgid "Radio choices will become locked labels in the Word copy."
+msgstr ""
+
 msgid "Raised/lowered"
 msgstr "Nâng lên/hạ xuống"
 
@@ -6944,6 +7086,15 @@ msgstr ""
 
 msgid "Recipients: {count}"
 msgstr "Người nhận: {count}"
+
+msgid "Reclaim"
+msgstr ""
+
+msgid "Reclaim temporary save backups"
+msgstr ""
+
+msgid "Reclaim temporary save backups?"
+msgstr ""
 
 msgid "Recolor a one-color picture, such as an icon"
 msgstr "Tô màu lại ảnh đơn sắc, ví dụ như biểu tượng"
@@ -7362,6 +7513,9 @@ msgstr "Ngoặc vuông phải kép"
 msgid "Right indent"
 msgstr "Thụt lề phải"
 
+msgid "Right indent (characters)"
+msgstr ""
+
 msgid "Right Margin"
 msgstr "Lề phải"
 
@@ -7376,6 +7530,9 @@ msgstr "Phần từ phải sang trái"
 
 msgid "Right-to-Left Table"
 msgstr "Bảng từ phải sang trái"
+
+msgid "Right-to-left text"
+msgstr ""
 
 msgid "Right-to-Left Text Direction"
 msgstr "Hướng chữ từ phải sang trái"
@@ -7467,6 +7624,9 @@ msgstr "Lưu một bản sao ở định dạng khác. Việc in sử dụng t�
 msgid "Save and Update"
 msgstr ""
 
+msgid "Save as ODT to keep the radio groups editable."
+msgstr ""
+
 msgid "Save as Word Template…"
 msgstr "Lưu dưới dạng mẫu Word…"
 
@@ -7484,6 +7644,9 @@ msgstr "Lưu tài liệu để bật Tự động lưu (tệp bạn chỉ mới 
 
 msgid "Save these pages as PDF…"
 msgstr "Lưu các trang này thành PDF…"
+
+msgid "Saved {path}"
+msgstr ""
 
 msgid "Saved. Edits in the formatted view meant writing the Markdown out again, so its own layout wasn't kept."
 msgstr ""
@@ -8295,6 +8458,9 @@ msgstr "Kiểu SmartArt"
 msgid "Smooth scrolling and zooming, and menus and buttons that fade in. Off shows every change at once."
 msgstr "Cuộn và thu phóng mượt mà; menu và nút hiện dần. Khi tắt, mọi thay đổi hiện ra ngay lập tức."
 
+msgid "Snap to grid"
+msgstr ""
+
 msgid "Soft Edge"
 msgstr ""
 
@@ -8361,17 +8527,29 @@ msgstr "Dấu cách"
 msgid "Space after"
 msgstr "Khoảng cách sau"
 
+msgid "Space after (lines)"
+msgstr ""
+
 msgid "Space after: {pt} pt"
 msgstr "Khoảng cách sau: {pt} pt"
 
 msgid "Space before"
 msgstr "Khoảng cách trước"
 
+msgid "Space before (lines)"
+msgstr ""
+
 msgid "Space before/after:"
 msgstr "Khoảng cách trước/sau:"
 
 msgid "Space before: {pt} pt"
 msgstr "Khoảng cách trước: {pt} pt"
+
+msgid "Space between East Asian and Latin text"
+msgstr ""
+
+msgid "Space between East Asian text and numbers"
+msgstr ""
 
 msgid "Spacing (pt):"
 msgstr "Khoảng cách (pt):"
@@ -8556,6 +8734,10 @@ msgstr "Bìa Studio"
 msgid "Studio handbook"
 msgstr "Sổ tay Studio"
 
+msgctxt "template"
+msgid "Studio handbook"
+msgstr ""
+
 msgid "Studio handbook (sample)"
 msgstr ""
 
@@ -8702,6 +8884,9 @@ msgstr "Chuyển\ncửa sổ"
 
 msgid "Switzerland"
 msgstr "Thụy Sĩ"
+
+msgid "Symbol font"
+msgstr ""
 
 msgid "Symbol…"
 msgstr ""
@@ -8863,6 +9048,9 @@ msgstr "Mẫu và phần bổ trợ"
 msgid "Templates you save in your templates folder show up here."
 msgstr "Các mẫu bạn lưu vào thư mục mẫu sẽ xuất hiện ở đây."
 
+msgid "Text alignment"
+msgstr ""
+
 msgid "Text Box"
 msgstr "Hộp văn bản"
 
@@ -8886,6 +9074,9 @@ msgstr ""
 
 msgid "Text Effects"
 msgstr "Hiệu ứng chữ"
+
+msgid "Text effects"
+msgstr ""
 
 msgid "Text Effects and Typography"
 msgstr "Hiệu ứng chữ và kiểu chữ"
@@ -8959,6 +9150,9 @@ msgstr "Tiếng Thái"
 msgid "That format doesn't keep everything, so the document is still open. Save it as a Word document (.docx) to go on."
 msgstr "Định dạng đó không giữ được toàn bộ thông tin của tài liệu, nên tài liệu vẫn mở. Hãy lưu dưới dạng tài liệu Word (.docx) để tiếp tục."
 
+msgid "That is an open document. Choose another name for the embedded file."
+msgstr ""
+
 msgid "That password isn't right. Check it (passwords are case-sensitive) and try again."
 msgstr "Mật khẩu chưa đúng. Hãy kiểm tra lại (mật khẩu phân biệt chữ hoa, chữ thường) rồi thử lại."
 
@@ -8966,6 +9160,12 @@ msgid "That place is no longer in the document."
 msgstr ""
 
 msgid "The app"
+msgstr ""
+
+msgid "the app chooser reported an error"
+msgstr ""
+
+msgid "the app chooser's service stopped"
 msgstr ""
 
 msgid "The clipboard is empty."
@@ -8982,6 +9182,9 @@ msgstr "con trỏ không nằm trong bảng"
 
 msgid "The date it is today"
 msgstr "Ngày hôm nay"
+
+msgid "The document changed. Choose Export again to confirm the current document."
+msgstr ""
 
 msgid "The document has no bookmarks yet."
 msgstr "Tài liệu chưa có dấu trang."
@@ -9058,6 +9261,9 @@ msgstr ""
 msgid "The picture on the clipboard couldn't be read: {error}"
 msgstr ""
 
+msgid "the portal closed without answering"
+msgstr ""
+
 msgid "The preferences file held values {app} can't read for {paths}. Those settings are back to their defaults; the rest of your preferences loaded."
 msgstr ""
 
@@ -9069,6 +9275,9 @@ msgstr "Máy in, in hai mặt và số trang trên mỗi tờ được chọn tr
 
 msgid "The recipient-list field that fills each part of an address block and greeting line."
 msgstr "Trường danh sách người nhận điền vào từng phần của khối địa chỉ và dòng chào hỏi."
+
+msgid "The selection changed before the embedded file could be saved. Select the object and try again."
+msgstr ""
 
 msgid "The spelling and grammar check is complete."
 msgstr "Đã soát xong chính tả và ngữ pháp."
@@ -9213,6 +9422,15 @@ msgstr ""
 
 msgid "this item is already at the top level"
 msgstr "mục này đã ở cấp cao nhất"
+
+msgid "This kind of file can only be saved, not opened from the document."
+msgstr ""
+
+msgid "This link is not a valid web or email address"
+msgstr ""
+
+msgid "This object holds {name}."
+msgstr ""
 
 msgid "This page"
 msgstr "Trang này"
@@ -10066,6 +10284,9 @@ msgstr "Sẽ in {count} trong số {total} trang"
 msgid "{count} of {total} recipients will be merged."
 msgstr "Sẽ phối {count} trên {total} người nhận."
 
+msgid "{count} previous versions kept beside your documents will be deleted permanently. The saved documents themselves are not touched."
+msgstr ""
+
 msgid "{c} of {n}{more}"
 msgstr ""
 
@@ -10171,6 +10392,9 @@ msgstr "{name}   {height} × {width} mm"
 msgid "{name}  {size} all"
 msgstr ""
 
+msgid "{name} (embedded)"
+msgstr ""
+
 msgid "{name} (missing)"
 msgstr ""
 
@@ -10197,6 +10421,9 @@ msgstr ""
 
 msgid "{name} wasn't found."
 msgstr "Không tìm thấy {name}."
+
+msgid "{n} characters"
+msgstr ""
 
 msgid "{n} cm"
 msgstr ""
@@ -10288,6 +10515,9 @@ msgstr ""
 
 msgid "{n} pt"
 msgstr "{n} pt"
+
+msgid "{n} pt and above"
+msgstr ""
 
 msgctxt "@plural"
 msgid "{n} reply"

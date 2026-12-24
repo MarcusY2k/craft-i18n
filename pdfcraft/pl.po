@@ -37,6 +37,9 @@ msgstr " na stronie {p}"
 msgid " · password-protected"
 msgstr " · chroniony hasłem"
 
+msgid "(default)"
+msgstr ""
+
 msgid "(page {p})"
 msgstr ""
 
@@ -238,8 +241,9 @@ msgstr ""
 msgid "A content stream is drawn with different resources in different places, so its colour can't be converted"
 msgstr ""
 
+#, fuzzy
 msgid "A cover on the scanner is open."
-msgstr "A cover on the scanner is open."
+msgstr "Pokrywa skanera jest otwarta."
 
 msgid "A diagonal CONFIDENTIAL watermark on every page."
 msgstr "Ukośny znak wodny POUFNE na każdej stronie."
@@ -2017,8 +2021,9 @@ msgstr "Opcje sprawdzania (włączone {on} z {all} we wszystkich kategoriach)"
 msgid "Checking pages…"
 msgstr "Sprawdzanie stron…"
 
+#, fuzzy
 msgid "Checking the scanner…"
-msgstr "Checking the scanner…"
+msgstr "Sprawdzanie skanera…"
 
 msgid "Checking the structure… {n} objects so far"
 msgstr "Sprawdzanie struktury… dotąd {n} obiektów"
@@ -4768,6 +4773,9 @@ msgstr "Wyszukiwanie czcionek dokumentu…"
 msgid "Finding fields… page {d} of {t}"
 msgstr ""
 
+msgid "Finding printers…"
+msgstr ""
+
 msgid "Finish composing text before applying this action."
 msgstr ""
 
@@ -7190,8 +7198,9 @@ msgstr "Nie oczyszczono żadnej zeskanowanej strony."
 msgid "No scanner found"
 msgstr ""
 
+#, fuzzy
 msgid "No scanner is connected."
-msgstr "No scanner is connected."
+msgstr "Nie podłączono skanera."
 
 msgid "No scanners were found. Check that the scanner is on and connected, or enter its network address."
 msgstr ""
@@ -8638,8 +8647,14 @@ msgstr "Drukuj obramowanie strony"
 msgid "Print pages"
 msgstr "Drukuj strony"
 
+msgid "Print preview image"
+msgstr ""
+
 msgid "Print production"
 msgstr "Przygotowanie do druku"
+
+msgid "Print settings"
+msgstr ""
 
 msgid "Print single-sided. Keep the sheets in order, cut at the marks, then stack the piles left to right, top to bottom."
 msgstr "Drukuj jednostronnie. Zachowaj kolejność arkuszy, przetnij w miejscach oznaczeń, a następnie ułóż stosy od lewej do prawej i od góry do dołu."
@@ -10232,6 +10247,9 @@ msgstr "Najpierw wybierz plik chroniony hasłem"
 msgid "Select a placed signature first"
 msgstr "Najpierw wybierz umieszczony podpis"
 
+msgid "Select a printer"
+msgstr ""
+
 msgid "Select a text box or an image first"
 msgstr "Najpierw zaznacz pole tekstowe lub obraz"
 
@@ -10539,6 +10557,9 @@ msgstr "Cieniowania"
 
 msgid "Shared Field Properties"
 msgstr "Wspólne właściwości pól"
+
+msgid "Sheet {p} of {n}"
+msgstr ""
 
 msgid "Sheet {s} of {n}"
 msgstr "Arkusz {s} z {n}"

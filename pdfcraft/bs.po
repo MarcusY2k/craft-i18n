@@ -37,6 +37,9 @@ msgstr " na stranici {p}"
 msgid " · password-protected"
 msgstr " · zaštićeno lozinkom"
 
+msgid "(default)"
+msgstr ""
+
 msgid "(page {p})"
 msgstr ""
 
@@ -4768,6 +4771,9 @@ msgstr "Traženje fontova dokumenta…"
 msgid "Finding fields… page {d} of {t}"
 msgstr ""
 
+msgid "Finding printers…"
+msgstr ""
+
 msgid "Finish composing text before applying this action."
 msgstr ""
 
@@ -8638,8 +8644,14 @@ msgstr "Štampaj okvir stranice"
 msgid "Print pages"
 msgstr ""
 
+msgid "Print preview image"
+msgstr ""
+
 msgid "Print production"
 msgstr "Štamparska produkcija"
+
+msgid "Print settings"
+msgstr ""
 
 msgid "Print single-sided. Keep the sheets in order, cut at the marks, then stack the piles left to right, top to bottom."
 msgstr "Štampajte jednostrano. Držite listove po redu, režite po oznakama, zatim složite hrpe s lijeva nadesno, odozgo prema dolje."
@@ -10232,6 +10244,9 @@ msgstr "Prvo odaberite datoteku zaštićenu lozinkom"
 msgid "Select a placed signature first"
 msgstr ""
 
+msgid "Select a printer"
+msgstr ""
+
 msgid "Select a text box or an image first"
 msgstr ""
 
@@ -10539,6 +10554,9 @@ msgstr "Sjenčenja"
 
 msgid "Shared Field Properties"
 msgstr "Zajednička svojstva polja"
+
+msgid "Sheet {p} of {n}"
+msgstr ""
 
 msgid "Sheet {s} of {n}"
 msgstr "List {s} od {n}"

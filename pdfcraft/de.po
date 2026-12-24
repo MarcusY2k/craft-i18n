@@ -37,6 +37,9 @@ msgstr " auf Seite {p}"
 msgid " · password-protected"
 msgstr " · passwortgeschützt"
 
+msgid "(default)"
+msgstr ""
+
 msgid "(page {p})"
 msgstr ""
 
@@ -4764,6 +4767,9 @@ msgstr "Dokumentschriftarten werden gesucht…"
 msgid "Finding fields… page {d} of {t}"
 msgstr "Felder werden gesucht… Seite {d} von {t}"
 
+msgid "Finding printers…"
+msgstr ""
+
 msgid "Finish composing text before applying this action."
 msgstr "Schließen Sie die Texteingabe ab, bevor Sie diese Aktion ausführen."
 
@@ -8634,8 +8640,14 @@ msgstr "Seitenrahmen drucken"
 msgid "Print pages"
 msgstr ""
 
+msgid "Print preview image"
+msgstr ""
+
 msgid "Print production"
 msgstr "Druckproduktion"
+
+msgid "Print settings"
+msgstr ""
 
 msgid "Print single-sided. Keep the sheets in order, cut at the marks, then stack the piles left to right, top to bottom."
 msgstr "Einseitig drucken. Halte die Blätter in Reihenfolge, schneide an den Marken und lege die Stapel dann von links nach rechts, von oben nach unten aufeinander."
@@ -10228,6 +10240,9 @@ msgstr "Wähle zuerst eine passwortgeschützte Datei aus"
 msgid "Select a placed signature first"
 msgstr "Zuerst eine platzierte Unterschrift auswählen"
 
+msgid "Select a printer"
+msgstr ""
+
 msgid "Select a text box or an image first"
 msgstr "Wähle zuerst eine Textbox oder ein Bild aus"
 
@@ -10535,6 +10550,9 @@ msgstr "Verläufe"
 
 msgid "Shared Field Properties"
 msgstr "Gemeinsame Feldeigenschaften"
+
+msgid "Sheet {p} of {n}"
+msgstr ""
 
 msgid "Sheet {s} of {n}"
 msgstr "Blatt {s} von {n}"

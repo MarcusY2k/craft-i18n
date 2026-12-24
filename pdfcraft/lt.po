@@ -37,6 +37,9 @@ msgstr " puslapyje {p}"
 msgid " · password-protected"
 msgstr " · apsaugotas slaptažodžiu"
 
+msgid "(default)"
+msgstr ""
+
 msgid "(page {p})"
 msgstr ""
 
@@ -4768,6 +4771,9 @@ msgstr "Ieškoma dokumento šriftų…"
 msgid "Finding fields… page {d} of {t}"
 msgstr "Ieškoma laukų… {d} puslapis iš {t}"
 
+msgid "Finding printers…"
+msgstr ""
+
 msgid "Finish composing text before applying this action."
 msgstr ""
 
@@ -8638,8 +8644,14 @@ msgstr "Spausdinti puslapio rėmelį"
 msgid "Print pages"
 msgstr ""
 
+msgid "Print preview image"
+msgstr ""
+
 msgid "Print production"
 msgstr "Spaudos paruošimas"
+
+msgid "Print settings"
+msgstr ""
 
 msgid "Print single-sided. Keep the sheets in order, cut at the marks, then stack the piles left to right, top to bottom."
 msgstr "Spausdinkite vienpusiškai. Išlaikykite lapų tvarką, pjaukite ties žymomis, tada sudėkite krūveles iš kairės į dešinę ir iš viršaus į apačią."
@@ -10232,6 +10244,9 @@ msgstr "Pirmiausia pasirinkite slaptažodžiu apsaugotą failą"
 msgid "Select a placed signature first"
 msgstr "Pirmiausia pasirinkite įterptą parašą"
 
+msgid "Select a printer"
+msgstr ""
+
 msgid "Select a text box or an image first"
 msgstr "Pirmiausia pasirinkite teksto laukelį arba paveikslėlį"
 
@@ -10539,6 +10554,9 @@ msgstr "Spalvų perėjimai"
 
 msgid "Shared Field Properties"
 msgstr "Bendrosios laukų savybės"
+
+msgid "Sheet {p} of {n}"
+msgstr ""
 
 msgid "Sheet {s} of {n}"
 msgstr "{s} lapas iš {n}"

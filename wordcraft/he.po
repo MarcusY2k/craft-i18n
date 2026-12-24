@@ -432,6 +432,9 @@ msgstr "כתובת:"
 msgid "Address\nBlock"
 msgstr "גוש\nכתובת"
 
+msgid "Adjust right indent for document grid"
+msgstr ""
+
 msgid "Adjust spaces when pasting after punctuation"
 msgstr ""
 
@@ -856,6 +859,12 @@ msgstr "המצב האוטומטי עוקב אחר שפת המערכת. התפר�
 msgid "Automatic numbered lists"
 msgstr "רשימות ממוספרות אוטומטיות"
 
+msgid "Automatic space after"
+msgstr ""
+
+msgid "Automatic space before"
+msgstr ""
+
 msgid "Automatic Table 1 (3 levels)"
 msgstr "טבלה אוטומטית 1 (3 רמות)"
 
@@ -1156,6 +1165,9 @@ msgstr "סוגריים עם מפרידים"
 msgid "Brazil"
 msgstr "ברזיל"
 
+msgid "Break Latin words at line end"
+msgstr ""
+
 msgid "Breaks"
 msgstr "מעברים"
 
@@ -1450,6 +1462,9 @@ msgstr "הפרקים מתחילים ב:"
 msgid "Character Border"
 msgstr "גבול תווים"
 
+msgid "Character border"
+msgstr ""
+
 msgid "Character code:"
 msgstr "קוד תו:"
 
@@ -1543,6 +1558,9 @@ msgstr "בדיקת איות תוך כדי הקלדה"
 msgid "Check spelling as you type"
 msgstr "בדיקת איות תוך כדי הקלדה"
 
+msgid "Check your browser for the font download page."
+msgstr ""
+
 msgid "Check\nAccessibility"
 msgstr "בדיקת\nנגישות"
 
@@ -1591,6 +1609,9 @@ msgstr "בחירת קיצור דרך"
 msgid "Choose a workspace"
 msgstr ""
 
+msgid "Choose an app to open the file with."
+msgstr ""
+
 msgid "Choose date"
 msgstr ""
 
@@ -1602,6 +1623,9 @@ msgstr "בחירת פריט ברשימה"
 
 msgid "Choose the sheet that holds the recipients."
 msgstr "יש לבחור את הגיליון שמכיל את הנמענים."
+
+msgid "Circle above"
+msgstr ""
 
 msgid "Circle area from its radius"
 msgstr "שטח עיגול לפי הרדיוס"
@@ -1798,6 +1822,9 @@ msgstr "שילוב מסמכים"
 msgid "Combo Box Content Control"
 msgstr "פקד תוכן של תיבה משולבת"
 
+msgid "Comma above"
+msgstr ""
+
 msgid "Commands"
 msgstr "פקודות"
 
@@ -1870,8 +1897,17 @@ msgstr "הגדרות השוואה"
 msgid "Completed"
 msgstr ""
 
+msgid "Complex script"
+msgstr ""
+
+msgid "Complex-script language"
+msgstr ""
+
 msgid "Compress Pictures"
 msgstr "דחיסת תמונות"
+
+msgid "Compress punctuation at line start"
+msgstr ""
 
 msgid "Compress punctuation at the start of a line"
 msgstr "דחיסת פיסוק בתחילת שורה"
@@ -1917,6 +1953,9 @@ msgid "Context"
 msgstr "לפי ההקשר"
 
 msgid "Context Menu"
+msgstr ""
+
+msgid "Contextual"
 msgstr ""
 
 msgid "Contextual Tabs"
@@ -2057,6 +2096,9 @@ msgstr ""
 msgid "Couldn't listen on 127.0.0.1:{port}: {error}"
 msgstr ""
 
+msgid "Couldn't make a copy to open: {error}"
+msgstr ""
+
 msgid "Couldn't make WordCraft the default: {error}"
 msgstr "לא ניתן היה להגדיר את WordCraft כברירת מחדל: {error}"
 
@@ -2074,6 +2116,9 @@ msgstr ""
 
 msgid "Couldn't save {name}, so it is still open and nothing was lost: {error}"
 msgstr "לא ניתן היה לשמור את {name}, ולכן הוא עדיין פתוח ושום דבר לא אבד: {error}"
+
+msgid "Couldn't show the app chooser ({error}). Use Save As instead."
+msgstr ""
 
 msgid "Couldn't turn on downloading: {error}"
 msgstr ""
@@ -2531,6 +2576,9 @@ msgstr "מחיקה…"
 msgid "Discord community"
 msgstr "קהילת Discord"
 
+msgid "Discretionary"
+msgstr ""
+
 msgid "Display for Review"
 msgstr "תצוגה לסקירה"
 
@@ -2651,6 +2699,9 @@ msgstr "ללא הוספת רווח בין פסקאות באותו סגנון"
 msgid "Don't capitalize after:"
 msgstr "ללא אות רישית אחרי:"
 
+msgid "Don't check spelling or grammar"
+msgstr ""
+
 msgid "Don't hyphenate"
 msgstr "ללא מיקוף"
 
@@ -2667,6 +2718,12 @@ msgid "Don't show me this tip again"
 msgstr "לא להציג לי שוב את העצה הזו"
 
 msgid "Don't show this again"
+msgstr ""
+
+msgid "Dot above"
+msgstr ""
+
+msgid "Dot below"
 msgstr ""
 
 msgid "Dot dash"
@@ -2756,6 +2813,9 @@ msgstr "ההורדה כבויה. לחיצה על ״הוסף שפה…״ או ״�
 msgid "Downloading the {language} dictionary…"
 msgstr ""
 
+msgid "Downloading {name}"
+msgstr ""
+
 msgid "Downloading…"
 msgstr ""
 
@@ -2829,6 +2889,15 @@ msgid "East"
 msgstr ""
 
 msgid "East Asian"
+msgstr ""
+
+msgid "East Asian language"
+msgstr ""
+
+msgid "East Asian theme font"
+msgstr ""
+
+msgid "East Asian typography"
 msgstr ""
 
 msgid "Ecuador"
@@ -2918,10 +2987,16 @@ msgstr "מחבר חץ מרפקי"
 msgid "Elbow Connector"
 msgstr "מחבר מרפקי"
 
+msgid "Embedded file"
+msgstr ""
+
 msgid "Emphasis"
 msgstr "הדגשה"
 
 msgid "Emphasis Mark"
+msgstr ""
+
+msgid "Emphasis mark"
 msgstr ""
 
 msgid "Empty Matrices"
@@ -3182,8 +3257,14 @@ msgstr "טור מעריכי"
 msgid "Export a copy to share (PDF, Word document)"
 msgstr "ייצוא עותק לשיתוף (PDF, מסמך Word)"
 
+msgid "Export copy"
+msgstr ""
+
 msgid "Export Page as PNG"
 msgstr "ייצוא עמוד כ-PNG"
+
+msgid "Export radio choices"
+msgstr ""
 
 msgid "Extend Selection"
 msgstr "הרחבת הבחירה"
@@ -3358,6 +3439,9 @@ msgstr "עמודה ראשונה"
 
 msgid "First line"
 msgstr "שורה ראשונה"
+
+msgid "First line (characters)"
+msgstr ""
 
 msgid "First line:"
 msgstr "שורה ראשונה:"
@@ -3782,6 +3866,9 @@ msgstr ""
 msgid "Hanging Indent"
 msgstr "כניסה תלויה"
 
+msgid "Hanging punctuation"
+msgstr ""
+
 msgid "Hardness:"
 msgstr ""
 
@@ -3851,6 +3938,9 @@ msgstr "היי! אני Nib, עוזר הכתיבה שלך. אני מציע עצו
 msgid "Hidden bookmarks"
 msgstr "סימניות מוסתרות"
 
+msgid "Hidden in web view"
+msgstr ""
+
 msgid "Hidden text is not shown unless you display it."
 msgstr ""
 
@@ -3902,9 +3992,18 @@ msgstr "סימון\nשדות מיזוג"
 msgid "Highlighter"
 msgstr "מרקר"
 
+msgid "Highlighter off"
+msgstr ""
+
+msgid "Highlighter off: {error}"
+msgstr ""
+
 msgctxt "numerals"
 msgid "Hindi"
 msgstr "הודיות"
+
+msgid "Historical"
+msgstr ""
 
 msgid "History Brush Source"
 msgstr ""
@@ -4566,6 +4665,9 @@ msgstr "שמירה עם הבא"
 msgid "Keeps the fonts and formatting of the copied text."
 msgstr "שומר על הגופנים והעיצוב של הטקסט שהועתק."
 
+msgid "Kerning for fonts"
+msgstr ""
+
 msgid "Kerning for fonts:"
 msgstr "קירוב אותיות בגופנים:"
 
@@ -4574,6 +4676,9 @@ msgstr "קיצורי מקשים:"
 
 msgid "Keys for this command:"
 msgstr "מקשים לפקודה זו:"
+
+msgid "Kinsoku line breaking"
+msgstr ""
 
 msgid "Kuwait"
 msgstr "כווית"
@@ -4705,6 +4810,9 @@ msgstr "סוגר שמאלי פעמיים"
 msgid "Left indent"
 msgstr "כניסה משמאל"
 
+msgid "Left indent (characters)"
+msgstr ""
+
 msgid "Left Margin"
 msgstr "שוליים שמאליים"
 
@@ -4813,6 +4921,9 @@ msgstr ""
 
 msgid "Liechtenstein"
 msgstr "ליכטנשטיין"
+
+msgid "Ligatures"
+msgstr ""
 
 msgid "Light Variations"
 msgstr "וריאציות בהירות"
@@ -4943,6 +5054,9 @@ msgstr "קישור לקודם"
 msgid "Link to:"
 msgstr "קישור אל:"
 
+msgid "Linked style"
+msgstr ""
+
 msgid "Linked style (paragraph and character)"
 msgstr "סגנון מקושר (פסקה ותו)"
 
@@ -4960,6 +5074,9 @@ msgstr "הגדרת רשימה"
 
 msgid "List entries"
 msgstr "ערכי רשימה"
+
+msgid "List item level"
+msgstr ""
 
 msgid "List Paragraph"
 msgstr "פסקת רשימה"
@@ -5684,6 +5801,9 @@ msgstr ""
 msgid "No model credits were built into this copy."
 msgstr "לא נכללו קרדיטים למודלים בעותק זה."
 
+msgid "no name on the session bus"
+msgstr ""
+
 msgid "No new sources in that file"
 msgstr "אין מקורות חדשים בקובץ הזה"
 
@@ -6108,6 +6228,12 @@ msgstr "פתיחת קובץ בדפדפן הקבצים של WordCraft כאשר ת
 msgid "Open path"
 msgstr ""
 
+msgid "Open With shows your system's list of apps to choose from. Save As saves a copy."
+msgstr ""
+
+msgid "Open With…"
+msgstr ""
+
 msgid "Open {app}"
 msgstr ""
 
@@ -6118,6 +6244,12 @@ msgid "OpenDocument Text (*.odt)"
 msgstr "OpenDocument Text (*.odt)"
 
 msgid "OpenDocument Text Template (*.ott)"
+msgstr ""
+
+msgid "Opening embedded files isn't available on this system yet. Save a copy instead."
+msgstr ""
+
+msgid "Opening embedded files isn't available on this system yet. You can save a copy."
 msgstr ""
 
 msgid "Opening print dialog…"
@@ -6621,6 +6753,10 @@ msgstr "פלוס שווה"
 msgid "Points and above"
 msgstr "נקודות ומעלה"
 
+msgctxt "kerningThreshold"
+msgid "Points and above"
+msgstr ""
+
 msgid "Polish"
 msgstr "פולנית"
 
@@ -6870,6 +7006,12 @@ msgstr "שורש עם מעלה"
 msgid "Radicals"
 msgstr "שורשים"
 
+msgid "Radio choice"
+msgstr ""
+
+msgid "Radio choices will become locked labels in the Word copy."
+msgstr ""
+
 msgid "Raised/lowered"
 msgstr "מוגבה/מונמך"
 
@@ -6944,6 +7086,15 @@ msgstr ""
 
 msgid "Recipients: {count}"
 msgstr "נמענים: {count}"
+
+msgid "Reclaim"
+msgstr ""
+
+msgid "Reclaim temporary save backups"
+msgstr ""
+
+msgid "Reclaim temporary save backups?"
+msgstr ""
 
 msgid "Recolor a one-color picture, such as an icon"
 msgstr "צביעה מחדש של תמונה חד-צבעית, כגון סמל"
@@ -7362,6 +7513,9 @@ msgstr "סוגר ימני כפול"
 msgid "Right indent"
 msgstr "כניסה מימין"
 
+msgid "Right indent (characters)"
+msgstr ""
+
 msgid "Right Margin"
 msgstr "שוליים ימניים"
 
@@ -7376,6 +7530,9 @@ msgstr "מקטע מימין לשמאל"
 
 msgid "Right-to-Left Table"
 msgstr "טבלה מימין לשמאל"
+
+msgid "Right-to-left text"
+msgstr ""
 
 msgid "Right-to-Left Text Direction"
 msgstr "כיוון טקסט מימין לשמאל"
@@ -7467,6 +7624,9 @@ msgstr "שמירת עותק בתבנית אחרת. ההדפסה מתבצעת ד�
 msgid "Save and Update"
 msgstr ""
 
+msgid "Save as ODT to keep the radio groups editable."
+msgstr ""
+
 msgid "Save as Word Template…"
 msgstr "שמירה כתבנית Word…"
 
@@ -7484,6 +7644,9 @@ msgstr "יש לשמור את המסמך כדי להפעיל שמירה אוטו�
 
 msgid "Save these pages as PDF…"
 msgstr "שמירת העמודים האלה כ-PDF…"
+
+msgid "Saved {path}"
+msgstr ""
 
 msgid "Saved. Edits in the formatted view meant writing the Markdown out again, so its own layout wasn't kept."
 msgstr ""
@@ -8295,6 +8458,9 @@ msgstr "סגנונות SmartArt"
 msgid "Smooth scrolling and zooming, and menus and buttons that fade in. Off shows every change at once."
 msgstr "גלילה והגדלה חלקות, ותפריטים ולחצנים שמופיעים בהדרגה. כשהאפשרות כבויה, כל שינוי מוצג מיד."
 
+msgid "Snap to grid"
+msgstr ""
+
 msgid "Soft Edge"
 msgstr "קצה רך"
 
@@ -8361,17 +8527,29 @@ msgstr "רווח"
 msgid "Space after"
 msgstr "ריווח אחרי"
 
+msgid "Space after (lines)"
+msgstr ""
+
 msgid "Space after: {pt} pt"
 msgstr "ריווח אחרי: {pt} נק'"
 
 msgid "Space before"
 msgstr "ריווח לפני"
 
+msgid "Space before (lines)"
+msgstr ""
+
 msgid "Space before/after:"
 msgstr "ריווח לפני/אחרי:"
 
 msgid "Space before: {pt} pt"
 msgstr "ריווח לפני: {pt} נק'"
+
+msgid "Space between East Asian and Latin text"
+msgstr ""
+
+msgid "Space between East Asian text and numbers"
+msgstr ""
 
 msgid "Spacing (pt):"
 msgstr "ריווח (נק'):"
@@ -8556,6 +8734,10 @@ msgstr "כריכת סטודיו"
 msgid "Studio handbook"
 msgstr "מדריך הסטודיו"
 
+msgctxt "template"
+msgid "Studio handbook"
+msgstr ""
+
 msgid "Studio handbook (sample)"
 msgstr ""
 
@@ -8702,6 +8884,9 @@ msgstr ""
 
 msgid "Switzerland"
 msgstr "שווייץ"
+
+msgid "Symbol font"
+msgstr ""
 
 msgid "Symbol…"
 msgstr ""
@@ -8863,6 +9048,9 @@ msgstr "תבניות ותוספות"
 msgid "Templates you save in your templates folder show up here."
 msgstr "תבניות שנשמרות בתיקיית התבניות מופיעות כאן."
 
+msgid "Text alignment"
+msgstr ""
+
 msgid "Text Box"
 msgstr "תיבת טקסט"
 
@@ -8886,6 +9074,9 @@ msgstr ""
 
 msgid "Text Effects"
 msgstr "אפקטים של טקסט"
+
+msgid "Text effects"
+msgstr ""
 
 msgid "Text Effects and Typography"
 msgstr "אפקטים של טקסט וטיפוגרפיה"
@@ -8959,6 +9150,9 @@ msgstr "תאית"
 msgid "That format doesn't keep everything, so the document is still open. Save it as a Word document (.docx) to go on."
 msgstr "תבנית זו אינה שומרת הכול, ולכן המסמך עדיין פתוח. כדי להמשיך, יש לשמור אותו כמסמך Word (.docx)."
 
+msgid "That is an open document. Choose another name for the embedded file."
+msgstr ""
+
 msgid "That password isn't right. Check it (passwords are case-sensitive) and try again."
 msgstr "הסיסמה שגויה. יש לבדוק אותה (בסיסמאות יש הבחנה בין אותיות רישיות לקטנות) ולנסות שוב."
 
@@ -8966,6 +9160,12 @@ msgid "That place is no longer in the document."
 msgstr ""
 
 msgid "The app"
+msgstr ""
+
+msgid "the app chooser reported an error"
+msgstr ""
+
+msgid "the app chooser's service stopped"
 msgstr ""
 
 msgid "The clipboard is empty."
@@ -8982,6 +9182,9 @@ msgstr "הסמן אינו נמצא בטבלה"
 
 msgid "The date it is today"
 msgstr "התאריך של היום"
+
+msgid "The document changed. Choose Export again to confirm the current document."
+msgstr ""
 
 msgid "The document has no bookmarks yet."
 msgstr "אין עדיין סימניות במסמך."
@@ -9058,6 +9261,9 @@ msgstr ""
 msgid "The picture on the clipboard couldn't be read: {error}"
 msgstr ""
 
+msgid "the portal closed without answering"
+msgstr ""
+
 msgid "The preferences file held values {app} can't read for {paths}. Those settings are back to their defaults; the rest of your preferences loaded."
 msgstr ""
 
@@ -9069,6 +9275,9 @@ msgstr "המדפסת, ההדפסה הדו-צדדית ומספר העמודים �
 
 msgid "The recipient-list field that fills each part of an address block and greeting line."
 msgstr "השדה ברשימת הנמענים שממלא כל חלק של בלוק כתובת ושל שורת פתיחה."
+
+msgid "The selection changed before the embedded file could be saved. Select the object and try again."
+msgstr ""
 
 msgid "The spelling and grammar check is complete."
 msgstr "בדיקת האיות והדקדוק הושלמה."
@@ -9213,6 +9422,15 @@ msgstr ""
 
 msgid "this item is already at the top level"
 msgstr "פריט זה כבר נמצא ברמה העליונה"
+
+msgid "This kind of file can only be saved, not opened from the document."
+msgstr ""
+
+msgid "This link is not a valid web or email address"
+msgstr ""
+
+msgid "This object holds {name}."
+msgstr ""
 
 msgid "This page"
 msgstr "עמוד זה"
@@ -10066,6 +10284,9 @@ msgstr "יודפסו {count} מתוך {total} עמודים"
 msgid "{count} of {total} recipients will be merged."
 msgstr "ימוזגו {count} מתוך {total} נמענים."
 
+msgid "{count} previous versions kept beside your documents will be deleted permanently. The saved documents themselves are not touched."
+msgstr ""
+
 msgid "{c} of {n}{more}"
 msgstr ""
 
@@ -10171,6 +10392,9 @@ msgstr "{name}   {height} × {width} מ\"מ"
 msgid "{name}  {size} all"
 msgstr ""
 
+msgid "{name} (embedded)"
+msgstr ""
+
 msgid "{name} (missing)"
 msgstr ""
 
@@ -10197,6 +10421,9 @@ msgstr ""
 
 msgid "{name} wasn't found."
 msgstr "{name} לא נמצא."
+
+msgid "{n} characters"
+msgstr ""
 
 msgid "{n} cm"
 msgstr ""
@@ -10302,6 +10529,9 @@ msgstr ""
 
 msgid "{n} pt"
 msgstr "{n} נק'"
+
+msgid "{n} pt and above"
+msgstr ""
 
 msgctxt "@plural"
 msgid "{n} reply"

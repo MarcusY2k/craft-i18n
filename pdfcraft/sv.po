@@ -37,6 +37,9 @@ msgstr " på sidan {p}"
 msgid " · password-protected"
 msgstr " · lösenordsskyddat"
 
+msgid "(default)"
+msgstr ""
+
 msgid "(page {p})"
 msgstr ""
 
@@ -4764,6 +4767,9 @@ msgstr "Söker efter dokumentets teckensnitt…"
 msgid "Finding fields… page {d} of {t}"
 msgstr ""
 
+msgid "Finding printers…"
+msgstr ""
+
 msgid "Finish composing text before applying this action."
 msgstr ""
 
@@ -8634,8 +8640,14 @@ msgstr "Skriv ut sidkant"
 msgid "Print pages"
 msgstr ""
 
+msgid "Print preview image"
+msgstr ""
+
 msgid "Print production"
 msgstr "Tryckförberedelse"
+
+msgid "Print settings"
+msgstr ""
 
 msgid "Print single-sided. Keep the sheets in order, cut at the marks, then stack the piles left to right, top to bottom."
 msgstr "Skriv ut enkelsidigt. Behåll arken i ordning, klipp vid märkena och stapla sedan högarna från vänster till höger, uppifrån och ner."
@@ -10228,6 +10240,9 @@ msgstr "Välj en lösenordsskyddad fil först"
 msgid "Select a placed signature first"
 msgstr ""
 
+msgid "Select a printer"
+msgstr ""
+
 msgid "Select a text box or an image first"
 msgstr ""
 
@@ -10535,6 +10550,9 @@ msgstr "Skuggningar"
 
 msgid "Shared Field Properties"
 msgstr "Delade fältegenskaper"
+
+msgid "Sheet {p} of {n}"
+msgstr ""
 
 msgid "Sheet {s} of {n}"
 msgstr "Ark {s} av {n}"

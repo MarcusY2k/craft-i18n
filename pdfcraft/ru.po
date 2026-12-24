@@ -37,6 +37,9 @@ msgstr " на стр. {p}"
 msgid " · password-protected"
 msgstr "  · защищён паролем"
 
+msgid "(default)"
+msgstr ""
+
 msgid "(page {p})"
 msgstr ""
 
@@ -4768,6 +4771,9 @@ msgstr "Поиск шрифтов для документа…"
 msgid "Finding fields… page {d} of {t}"
 msgstr "Поиск полей… страница {d} из {t}"
 
+msgid "Finding printers…"
+msgstr ""
+
 msgid "Finish composing text before applying this action."
 msgstr ""
 
@@ -8638,8 +8644,14 @@ msgstr "Печатать границу страницы"
 msgid "Print pages"
 msgstr ""
 
+msgid "Print preview image"
+msgstr ""
+
 msgid "Print production"
 msgstr "Подготовка к печати"
+
+msgid "Print settings"
+msgstr ""
 
 msgid "Print single-sided. Keep the sheets in order, cut at the marks, then stack the piles left to right, top to bottom."
 msgstr "Печатайте на одной стороне. Сохраняйте порядок листов, разрежьте по меткам, затем сложите стопки слева направо и сверху вниз."
@@ -10232,6 +10244,9 @@ msgstr "Сначала выберите файл, защищённый паро�
 msgid "Select a placed signature first"
 msgstr "Сначала выберите размещённую подпись"
 
+msgid "Select a printer"
+msgstr ""
+
 msgid "Select a text box or an image first"
 msgstr "Сначала выберите текстовое поле или изображение"
 
@@ -10539,6 +10554,9 @@ msgstr "Теневые"
 
 msgid "Shared Field Properties"
 msgstr "Общие свойства полей"
+
+msgid "Sheet {p} of {n}"
+msgstr ""
 
 msgid "Sheet {s} of {n}"
 msgstr "Лист {s} из {n}"

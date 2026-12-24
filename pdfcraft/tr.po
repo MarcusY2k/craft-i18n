@@ -37,6 +37,9 @@ msgstr " sayfa {p} üzerinde"
 msgid " · password-protected"
 msgstr " · parola korumalı"
 
+msgid "(default)"
+msgstr ""
+
 msgid "(page {p})"
 msgstr ""
 
@@ -4764,6 +4767,9 @@ msgstr "Belge yazı tipleri aranıyor…"
 msgid "Finding fields… page {d} of {t}"
 msgstr "Alanlar bulunuyor… {t} sayfadan {d}. sayfa"
 
+msgid "Finding printers…"
+msgstr ""
+
 msgid "Finish composing text before applying this action."
 msgstr ""
 
@@ -8634,8 +8640,14 @@ msgstr "Sayfa kenarlığını yazdır"
 msgid "Print pages"
 msgstr ""
 
+msgid "Print preview image"
+msgstr ""
+
 msgid "Print production"
 msgstr "Baskı üretimi"
+
+msgid "Print settings"
+msgstr ""
 
 msgid "Print single-sided. Keep the sheets in order, cut at the marks, then stack the piles left to right, top to bottom."
 msgstr "Tek taraflı yazdırın. Sayfaları sırayla tutun, işaretlerden kesin, ardından desteleri soldan sağa, yukarıdan aşağıya istifleyin."
@@ -10228,6 +10240,9 @@ msgstr "Önce parola korumalı bir dosya seçin"
 msgid "Select a placed signature first"
 msgstr "Önce yerleştirilmiş bir imza seç"
 
+msgid "Select a printer"
+msgstr ""
+
 msgid "Select a text box or an image first"
 msgstr "Önce bir metin kutusu veya resim seçin"
 
@@ -10535,6 +10550,9 @@ msgstr "Gölgelendirmeler"
 
 msgid "Shared Field Properties"
 msgstr "Paylaşılan Alan Özellikleri"
+
+msgid "Sheet {p} of {n}"
+msgstr ""
 
 msgid "Sheet {s} of {n}"
 msgstr "Yaprak {s} / {n}"

@@ -37,6 +37,9 @@ msgstr " στη σελίδα {p}"
 msgid " · password-protected"
 msgstr " · προστατευμένο με κωδικό"
 
+msgid "(default)"
+msgstr ""
+
 msgid "(page {p})"
 msgstr ""
 
@@ -4764,6 +4767,9 @@ msgstr "Αναζήτηση γραμματοσειρών εγγράφου…"
 msgid "Finding fields… page {d} of {t}"
 msgstr ""
 
+msgid "Finding printers…"
+msgstr ""
+
 msgid "Finish composing text before applying this action."
 msgstr ""
 
@@ -8634,8 +8640,14 @@ msgstr "Εκτύπωση περιγράμματος σελίδας"
 msgid "Print pages"
 msgstr ""
 
+msgid "Print preview image"
+msgstr ""
+
 msgid "Print production"
 msgstr "Προεκτύπωση"
+
+msgid "Print settings"
+msgstr ""
 
 msgid "Print single-sided. Keep the sheets in order, cut at the marks, then stack the piles left to right, top to bottom."
 msgstr "Εκτυπώστε στη μία όψη. Κρατήστε τα φύλλα με τη σωστή σειρά, κόψτε στις ενδείξεις και στοιβάξτε τις ομάδες από αριστερά προς τα δεξιά και από πάνω προς τα κάτω."
@@ -10228,6 +10240,9 @@ msgstr "Επιλέξτε πρώτα αρχείο προστατευμένο με
 msgid "Select a placed signature first"
 msgstr "Επιλέξτε πρώτα μια τοποθετημένη υπογραφή"
 
+msgid "Select a printer"
+msgstr ""
+
 msgid "Select a text box or an image first"
 msgstr "Επιλέξτε πρώτα πλαίσιο κειμένου ή εικόνα"
 
@@ -10535,6 +10550,9 @@ msgstr "Σκιάσεις"
 
 msgid "Shared Field Properties"
 msgstr "Κοινές ιδιότητες πεδίων"
+
+msgid "Sheet {p} of {n}"
+msgstr ""
 
 msgid "Sheet {s} of {n}"
 msgstr "Φύλλο {s} από {n}"

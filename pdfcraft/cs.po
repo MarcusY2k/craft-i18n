@@ -37,6 +37,9 @@ msgstr " na stránce {p}"
 msgid " · password-protected"
 msgstr " · chráněno heslem"
 
+msgid "(default)"
+msgstr ""
+
 msgid "(page {p})"
 msgstr ""
 
@@ -4768,6 +4771,9 @@ msgstr "Hledání písem dokumentu…"
 msgid "Finding fields… page {d} of {t}"
 msgstr "Hledání polí… stránka {d} z {t}"
 
+msgid "Finding printers…"
+msgstr ""
+
 msgid "Finish composing text before applying this action."
 msgstr ""
 
@@ -8638,8 +8644,14 @@ msgstr "Tisknout okraj stránky"
 msgid "Print pages"
 msgstr ""
 
+msgid "Print preview image"
+msgstr ""
+
 msgid "Print production"
 msgstr "Příprava pro tisk"
+
+msgid "Print settings"
+msgstr ""
 
 msgid "Print single-sided. Keep the sheets in order, cut at the marks, then stack the piles left to right, top to bottom."
 msgstr "Tiskněte jednostranně. Listy udržujte v pořadí, rozřežte je podle značek a pak stohy skládejte zleva doprava a shora dolů."
@@ -10232,6 +10244,9 @@ msgstr "Nejdřív vyberte soubor chráněný heslem"
 msgid "Select a placed signature first"
 msgstr "Nejprve vyberte umístěný podpis"
 
+msgid "Select a printer"
+msgstr ""
+
 msgid "Select a text box or an image first"
 msgstr "Nejdřív vyberte textový rámeček nebo obrázek"
 
@@ -10539,6 +10554,9 @@ msgstr "Stínování"
 
 msgid "Shared Field Properties"
 msgstr "Společné vlastnosti polí"
+
+msgid "Sheet {p} of {n}"
+msgstr ""
 
 msgid "Sheet {s} of {n}"
 msgstr "List {s} z {n}"

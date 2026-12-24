@@ -37,6 +37,9 @@ msgstr " {p}. lapā"
 msgid " · password-protected"
 msgstr " · aizsargāts ar paroli"
 
+msgid "(default)"
+msgstr ""
+
 msgid "(page {p})"
 msgstr "({p}. lapa)"
 
@@ -4768,6 +4771,9 @@ msgstr "Meklē dokumenta fontus…"
 msgid "Finding fields… page {d} of {t}"
 msgstr "Meklē laukus… {d}. lapa no {t}"
 
+msgid "Finding printers…"
+msgstr ""
+
 msgid "Finish composing text before applying this action."
 msgstr "Pirms šīs darbības lietošanas pabeidziet teksta ievadi."
 
@@ -8638,8 +8644,14 @@ msgstr "Drukāt lapas apmali"
 msgid "Print pages"
 msgstr "Drukāt lapas"
 
+msgid "Print preview image"
+msgstr ""
+
 msgid "Print production"
 msgstr "Drukas ražošana"
+
+msgid "Print settings"
+msgstr ""
 
 msgid "Print single-sided. Keep the sheets in order, cut at the marks, then stack the piles left to right, top to bottom."
 msgstr "Drukājiet vienpusēji. Saglabājiet lokšņu secību, grieziet pa atzīmēm un pēc tam sakraujiet kaudzes no kreisās uz labo, no augšas uz leju."
@@ -10232,6 +10244,9 @@ msgstr "Vispirms atlasiet ar paroli aizsargātu failu"
 msgid "Select a placed signature first"
 msgstr "Vispirms atlasiet novietotu parakstu"
 
+msgid "Select a printer"
+msgstr ""
+
 msgid "Select a text box or an image first"
 msgstr "Vispirms atlasiet teksta lodziņu vai attēlu"
 
@@ -10539,6 +10554,9 @@ msgstr "Ēnojumi"
 
 msgid "Shared Field Properties"
 msgstr "Kopīgie lauku rekvizīti"
+
+msgid "Sheet {p} of {n}"
+msgstr ""
 
 msgid "Sheet {s} of {n}"
 msgstr "{s}. loksne no {n}"

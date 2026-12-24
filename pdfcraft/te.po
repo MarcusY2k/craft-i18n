@@ -37,6 +37,9 @@ msgstr " ({p}వ పేజీలో)"
 msgid " · password-protected"
 msgstr " · పాస్‌వర్డ్‌తో రక్షించబడింది"
 
+msgid "(default)"
+msgstr ""
+
 msgid "(page {p})"
 msgstr ""
 
@@ -4764,6 +4767,9 @@ msgstr "పత్రం ఫాంట్‌లను కనుగొంటోం�
 msgid "Finding fields… page {d} of {t}"
 msgstr ""
 
+msgid "Finding printers…"
+msgstr ""
+
 msgid "Finish composing text before applying this action."
 msgstr ""
 
@@ -8634,8 +8640,14 @@ msgstr "పేజీ అంచును ముద్రించు"
 msgid "Print pages"
 msgstr ""
 
+msgid "Print preview image"
+msgstr ""
+
 msgid "Print production"
 msgstr "ప్రింట్ ప్రొడక్షన్"
+
+msgid "Print settings"
+msgstr ""
 
 msgid "Print single-sided. Keep the sheets in order, cut at the marks, then stack the piles left to right, top to bottom."
 msgstr "ఒక వైపు మాత్రమే ముద్రించండి. షీట్‌ల క్రమం మారకుండా ఉంచి, గుర్తుల వద్ద కత్తిరించండి, ఆపై కుప్పలను ఎడమ నుండి కుడికి, పై నుండి కిందికి ఒకదానిపై ఒకటి పేర్చండి."
@@ -10228,6 +10240,9 @@ msgstr "ముందుగా పాస్‌వర్డ్‌తో రక్�
 msgid "Select a placed signature first"
 msgstr "ముందుగా ఉంచిన సంతకాన్ని ఎంచుకోండి"
 
+msgid "Select a printer"
+msgstr ""
+
 msgid "Select a text box or an image first"
 msgstr "ముందుగా ఒక టెక్స్ట్ బాక్స్ లేదా చిత్రాన్ని ఎంచుకోండి"
 
@@ -10535,6 +10550,9 @@ msgstr "షేడింగ్‌లు"
 
 msgid "Shared Field Properties"
 msgstr "ఉమ్మడి ఫీల్డ్ లక్షణాలు"
+
+msgid "Sheet {p} of {n}"
+msgstr ""
 
 msgid "Sheet {s} of {n}"
 msgstr "{n}లో {s}వ షీట్"

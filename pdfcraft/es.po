@@ -37,6 +37,9 @@ msgstr " en la página {p}"
 msgid " · password-protected"
 msgstr " · protegido con contraseña"
 
+msgid "(default)"
+msgstr "(predeterminada)"
+
 msgid "(page {p})"
 msgstr ""
 
@@ -269,7 +272,7 @@ msgid "A form field has additional actions"
 msgstr "Un campo de formulario tiene acciones adicionales"
 
 msgid "A form field has text that can't be kept yet."
-msgstr ""
+msgstr "Un campo de formulario tiene texto que aún no se puede conservar."
 
 msgid "A form XObject is a transparency group"
 msgstr "Un XObject de formulario es un grupo de transparencia"
@@ -2405,7 +2408,7 @@ msgid "Column {n}"
 msgstr "Columna {n}"
 
 msgid "Columns and rows must each be 1 to 99."
-msgstr ""
+msgstr "Las columnas y las filas deben estar entre 1 y 99."
 
 msgid "Comb characters:"
 msgstr ""
@@ -3071,7 +3074,7 @@ msgid "Credit Cards"
 msgstr "Tarjetas de crédito"
 
 msgid "Creep:"
-msgstr ""
+msgstr "Desplazamiento:"
 
 msgid "CRL Signing"
 msgstr "Firma de CRL"
@@ -3458,7 +3461,7 @@ msgid "Detected {n} form fields"
 msgstr "Se han detectado {n} campos de formulario"
 
 msgid "Detecting paper…"
-msgstr ""
+msgstr "Detectando el papel…"
 
 msgid "Detecting…"
 msgstr ""
@@ -4763,6 +4766,9 @@ msgstr "Buscando fuentes del documento…"
 
 msgid "Finding fields… page {d} of {t}"
 msgstr "Buscando campos… página {d} de {t}"
+
+msgid "Finding printers…"
+msgstr "Buscando impresoras…"
 
 msgid "Finish composing text before applying this action."
 msgstr ""
@@ -6314,7 +6320,7 @@ msgid "Logo and name"
 msgstr "Logotipo y nombre"
 
 msgid "Long edge"
-msgstr ""
+msgstr "Borde largo"
 
 msgid "Longitude"
 msgstr ""
@@ -6785,7 +6791,7 @@ msgid "Moved page"
 msgstr "Página movida"
 
 msgid "Moves each sheet's pages toward the fold by this much more than the sheet outside it, so the margins match once the booklet is folded and trimmed."
-msgstr ""
+msgstr "Acerca las páginas de cada hoja al pliegue esta cantidad más que las de la hoja que la envuelve, para que los márgenes coincidan una vez plegado y recortado el folleto."
 
 msgid "Moves only what must move"
 msgstr "Mueve solo lo que debe moverse"
@@ -7148,7 +7154,7 @@ msgid "No preview"
 msgstr "Sin vista previa"
 
 msgid "No printers match."
-msgstr ""
+msgstr "Ninguna impresora coincide."
 
 msgid "No printers were found. Check that the printer is installed and the print spooler is running, then open Print again."
 msgstr "No se encontró ninguna impresora. Compruebe que la impresora está instalada y que la cola de impresión está en marcha, y vuelva a abrir Imprimir."
@@ -7513,7 +7519,7 @@ msgid "One {f} file per page, named after the document."
 msgstr "Un archivo {f} por página, con el nombre del documento."
 
 msgid "One-sided"
-msgstr ""
+msgstr "Una cara"
 
 msgid "One-time code (OTP)"
 msgstr "Código de un solo uso (OTP)"
@@ -7960,10 +7966,10 @@ msgid "Page Range Options"
 msgstr "Opciones de intervalo de páginas"
 
 msgid "Page setup dialog is not available on this system."
-msgstr ""
+msgstr "El diálogo de configuración de página no está disponible en este sistema."
 
 msgid "Page Setup…"
-msgstr ""
+msgstr "Configurar página…"
 
 msgid "Page size"
 msgstr "Tamaño de página"
@@ -8623,7 +8629,7 @@ msgid "Print as image"
 msgstr "Imprimir como imagen"
 
 msgid "Print colours as black"
-msgstr ""
+msgstr "Imprimir los colores en negro"
 
 msgid "Print in grayscale"
 msgstr "Imprimir en escala de grises"
@@ -8634,8 +8640,14 @@ msgstr "Imprimir borde de página"
 msgid "Print pages"
 msgstr ""
 
+msgid "Print preview image"
+msgstr "Imagen de vista previa de impresión"
+
 msgid "Print production"
 msgstr "Producción de impresión"
+
+msgid "Print settings"
+msgstr "Ajustes de impresión"
 
 msgid "Print single-sided. Keep the sheets in order, cut at the marks, then stack the piles left to right, top to bottom."
 msgstr "Imprime a una cara. Mantén las hojas en orden, corta por las marcas y apila los montones de izquierda a derecha y de arriba abajo."
@@ -8689,7 +8701,7 @@ msgid "Prints only the area you dragged on the page, fitted to the sheet without
 msgstr ""
 
 msgid "Prints the pages as pure black and white pictures: everything that isn't white comes out solid black, with no grey screen."
-msgstr ""
+msgstr "Imprime las páginas como imágenes en blanco y negro puros: todo lo que no es blanco sale en negro sólido, sin trama de grises."
 
 msgid "Privacy"
 msgstr "Privacidad"
@@ -10151,7 +10163,7 @@ msgid "Search panel"
 msgstr "Panel de búsqueda"
 
 msgid "Search printers"
-msgstr ""
+msgstr "Buscar impresoras"
 
 msgid "Search results"
 msgstr "Resultados de la búsqueda"
@@ -10227,6 +10239,9 @@ msgstr "Selecciona primero un archivo protegido con contraseña"
 
 msgid "Select a placed signature first"
 msgstr "Selecciona primero una firma colocada"
+
+msgid "Select a printer"
+msgstr "Selecciona una impresora"
 
 msgid "Select a text box or an image first"
 msgstr "Selecciona primero un cuadro de texto o una imagen"
@@ -10328,7 +10343,7 @@ msgid "Selecting a result applies this query to the destination’s Find."
 msgstr "Seleccionar un resultado aplica esta consulta a Buscar en el documento de destino."
 
 msgid "Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…"
-msgstr ""
+msgstr "Selecciona el tamaño y la orientación del papel desde el controlador de la impresora. Para la bandeja, la calidad de impresión u otros valores predeterminados del controlador, usa Propiedades…"
 
 msgid "Self-signed"
 msgstr "Autofirmado"
@@ -10536,6 +10551,9 @@ msgstr "Sombreados"
 msgid "Shared Field Properties"
 msgstr "Propiedades comunes de los campos"
 
+msgid "Sheet {p} of {n}"
+msgstr "Hoja {p} de {n}"
+
 msgid "Sheet {s} of {n}"
 msgstr "Hoja {s} de {n}"
 
@@ -10571,7 +10589,7 @@ msgid "ships in milestone {m}"
 msgstr "llegará en el hito {m}"
 
 msgid "Short edge"
-msgstr ""
+msgstr "Borde corto"
 
 msgid "Show a basic title bar for the window buttons instead of the tab strip. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme."
 msgstr "Mostrar una barra de título básica para los botones de la ventana en lugar de la barra de pestañas. GNOME no dibuja barras de título para las aplicaciones, así que esta no sigue su tema."
@@ -11601,7 +11619,7 @@ msgid "The bookmarks have no language: the document sets none (Lang)"
 msgstr "Los marcadores no tienen idioma: el documento no indica ninguno (Lang)"
 
 msgid "The browser's print dialog decides copies, two-sided printing and colour."
-msgstr ""
+msgstr "Las copias, la impresión a doble cara y el color se deciden en el diálogo de impresión del navegador."
 
 msgid "The built-in engine (pure Rust)"
 msgstr "El motor integrado (Rust puro)"
@@ -11670,7 +11688,7 @@ msgid "the copy {name} would replace an original"
 msgstr ""
 
 msgid "The creep moves the innermost sheet's pages too far for this many pages. Reduce Creep."
-msgstr ""
+msgstr "Con tantas páginas, el desplazamiento mueve demasiado las de la hoja más interior. Reduce «Desplazamiento»."
 
 msgid "The date language can't be used."
 msgstr ""
@@ -12264,7 +12282,7 @@ msgid "The printer stopped the job"
 msgstr "La impresora detuvo el trabajo"
 
 msgid "The printer's paper sizes are still being read"
-msgstr ""
+msgstr "Todavía se están leyendo los tamaños de papel de la impresora"
 
 msgid "The printer's reply couldn't be understood"
 msgstr "No se entendió la respuesta de la impresora"
@@ -12732,7 +12750,7 @@ msgid "There is more than one PDF/X output intent"
 msgstr "Hay más de un propósito de salida PDF/X"
 
 msgid "There is no document to print."
-msgstr ""
+msgstr "No hay ningún documento para imprimir."
 
 msgid "There is no folder to save the digital ID in."
 msgstr "No hay ninguna carpeta donde guardar el ID digital."
@@ -13303,7 +13321,7 @@ msgid "Two-page view"
 msgstr "Vista de dos páginas"
 
 msgid "Two-sided"
-msgstr ""
+msgstr "A doble cara"
 
 msgid "Two-sided:"
 msgstr "A doble cara:"

@@ -432,6 +432,9 @@ msgstr "पता:"
 msgid "Address\nBlock"
 msgstr "पता\nब्लॉक"
 
+msgid "Adjust right indent for document grid"
+msgstr ""
+
 msgid "Adjust spaces when pasting after punctuation"
 msgstr ""
 
@@ -856,6 +859,12 @@ msgstr "स्वचालित आपके सिस्टम की भा�
 msgid "Automatic numbered lists"
 msgstr "स्वचालित क्रमांकित सूचियाँ"
 
+msgid "Automatic space after"
+msgstr ""
+
+msgid "Automatic space before"
+msgstr ""
+
 msgid "Automatic Table 1 (3 levels)"
 msgstr "स्वचालित तालिका 1 (3 स्तर)"
 
@@ -1156,6 +1165,9 @@ msgstr "विभाजकों के साथ कोष्ठक"
 msgid "Brazil"
 msgstr "ब्राज़ील"
 
+msgid "Break Latin words at line end"
+msgstr ""
+
 msgid "Breaks"
 msgstr "ब्रेक"
 
@@ -1450,6 +1462,9 @@ msgstr "अध्याय इस शैली से शुरू होते 
 msgid "Character Border"
 msgstr "वर्ण बॉर्डर"
 
+msgid "Character border"
+msgstr ""
+
 msgid "Character code:"
 msgstr "वर्ण कोड:"
 
@@ -1543,6 +1558,9 @@ msgstr "टाइप करते समय वर्तनी जाँचे�
 msgid "Check spelling as you type"
 msgstr "टाइप करते समय वर्तनी जाँचें"
 
+msgid "Check your browser for the font download page."
+msgstr ""
+
 msgid "Check\nAccessibility"
 msgstr "सुगम्यता\nजाँचें"
 
@@ -1591,6 +1609,9 @@ msgstr "शॉर्टकट चुनें"
 msgid "Choose a workspace"
 msgstr ""
 
+msgid "Choose an app to open the file with."
+msgstr ""
+
 msgid "Choose date"
 msgstr "तारीख़ चुनें"
 
@@ -1602,6 +1623,9 @@ msgstr "सूची आइटम चुनें"
 
 msgid "Choose the sheet that holds the recipients."
 msgstr "वह शीट चुनें जिसमें प्राप्तकर्ता हैं।"
+
+msgid "Circle above"
+msgstr ""
 
 msgid "Circle area from its radius"
 msgstr "त्रिज्या से वृत्त का क्षेत्रफल"
@@ -1798,6 +1822,9 @@ msgstr "दस्तावेज़ मिलाएँ"
 msgid "Combo Box Content Control"
 msgstr "कॉम्बो बॉक्स कंटेंट कंट्रोल"
 
+msgid "Comma above"
+msgstr ""
+
 msgid "Commands"
 msgstr "कमांड"
 
@@ -1870,8 +1897,17 @@ msgstr "तुलना सेटिंग्स"
 msgid "Completed"
 msgstr ""
 
+msgid "Complex script"
+msgstr ""
+
+msgid "Complex-script language"
+msgstr ""
+
 msgid "Compress Pictures"
 msgstr "चित्र कंप्रेस करें"
+
+msgid "Compress punctuation at line start"
+msgstr ""
 
 msgid "Compress punctuation at the start of a line"
 msgstr "पंक्ति की शुरुआत में विराम-चिह्न दबाएँ"
@@ -1918,6 +1954,9 @@ msgstr "संदर्भ"
 
 msgid "Context Menu"
 msgstr "संदर्भ मेनू"
+
+msgid "Contextual"
+msgstr ""
 
 msgid "Contextual Tabs"
 msgstr "संदर्भ टैब"
@@ -2057,6 +2096,9 @@ msgstr "इंस्टॉल नहीं हो सका: {error}"
 msgid "Couldn't listen on 127.0.0.1:{port}: {error}"
 msgstr ""
 
+msgid "Couldn't make a copy to open: {error}"
+msgstr ""
+
 msgid "Couldn't make WordCraft the default: {error}"
 msgstr "WordCraft को डिफ़ॉल्ट नहीं बनाया जा सका: {error}"
 
@@ -2074,6 +2116,9 @@ msgstr ""
 
 msgid "Couldn't save {name}, so it is still open and nothing was lost: {error}"
 msgstr "{name} सहेजा नहीं जा सका, इसलिए यह अभी भी खुला है और कुछ नहीं खोया: {error}"
+
+msgid "Couldn't show the app chooser ({error}). Use Save As instead."
+msgstr ""
 
 msgid "Couldn't turn on downloading: {error}"
 msgstr "डाउनलोड करना चालू नहीं हो सका: {error}"
@@ -2531,6 +2576,9 @@ msgstr "हटा दें…"
 msgid "Discord community"
 msgstr "Discord कम्युनिटी"
 
+msgid "Discretionary"
+msgstr ""
+
 msgid "Display for Review"
 msgstr "समीक्षा के लिए दिखाएँ"
 
@@ -2651,6 +2699,9 @@ msgstr "एक ही शैली के अनुच्छेदों के 
 msgid "Don't capitalize after:"
 msgstr "इनके बाद बड़ा अक्षर न करें:"
 
+msgid "Don't check spelling or grammar"
+msgstr ""
+
 msgid "Don't hyphenate"
 msgstr "हाइफ़नेशन न करें"
 
@@ -2668,6 +2719,12 @@ msgstr "यह टिप मुझे फिर न दिखाएँ"
 
 msgid "Don't show this again"
 msgstr "इसे फिर से न दिखाएँ"
+
+msgid "Dot above"
+msgstr ""
+
+msgid "Dot below"
+msgstr ""
 
 msgid "Dot dash"
 msgstr "बिंदु डैश"
@@ -2756,6 +2813,9 @@ msgstr "डाउनलोड करना बंद है। भाषा ज�
 msgid "Downloading the {language} dictionary…"
 msgstr ""
 
+msgid "Downloading {name}"
+msgstr ""
+
 msgid "Downloading…"
 msgstr ""
 
@@ -2829,6 +2889,15 @@ msgid "East"
 msgstr ""
 
 msgid "East Asian"
+msgstr ""
+
+msgid "East Asian language"
+msgstr ""
+
+msgid "East Asian theme font"
+msgstr ""
+
+msgid "East Asian typography"
 msgstr ""
 
 msgid "Ecuador"
@@ -2918,11 +2987,17 @@ msgstr "कोहनीदार तीर कनेक्टर"
 msgid "Elbow Connector"
 msgstr "कोहनीदार कनेक्टर"
 
+msgid "Embedded file"
+msgstr ""
+
 msgid "Emphasis"
 msgstr "ज़ोर"
 
 msgid "Emphasis Mark"
 msgstr "ज़ोर चिह्न"
+
+msgid "Emphasis mark"
+msgstr ""
 
 msgid "Empty Matrices"
 msgstr "खाली मैट्रिक्स"
@@ -3182,8 +3257,14 @@ msgstr "चरघातांकी श्रेणी"
 msgid "Export a copy to share (PDF, Word document)"
 msgstr "साझा करने के लिए कॉपी एक्सपोर्ट करें (PDF, Word दस्तावेज़)"
 
+msgid "Export copy"
+msgstr ""
+
 msgid "Export Page as PNG"
 msgstr "पृष्ठ को PNG के रूप में एक्सपोर्ट करें"
+
+msgid "Export radio choices"
+msgstr ""
 
 msgid "Extend Selection"
 msgstr "चयन बढ़ाएँ"
@@ -3358,6 +3439,9 @@ msgstr "पहला कॉलम"
 
 msgid "First line"
 msgstr "पहली पंक्ति"
+
+msgid "First line (characters)"
+msgstr ""
 
 msgid "First line:"
 msgstr "पहली पंक्ति:"
@@ -3782,6 +3866,9 @@ msgstr ""
 msgid "Hanging Indent"
 msgstr "हैंगिंग इंडेंट"
 
+msgid "Hanging punctuation"
+msgstr ""
+
 msgid "Hardness:"
 msgstr ""
 
@@ -3851,6 +3938,9 @@ msgstr "नमस्ते! मैं Nib हूँ, आपका लेखन �
 msgid "Hidden bookmarks"
 msgstr "छिपे बुकमार्क"
 
+msgid "Hidden in web view"
+msgstr ""
+
 msgid "Hidden text is not shown unless you display it."
 msgstr "छिपा हुआ टेक्स्ट तब तक नहीं दिखता जब तक आप उसे न दिखाएँ।"
 
@@ -3902,9 +3992,18 @@ msgstr "मर्ज फ़ील्ड\nहाइलाइट करें"
 msgid "Highlighter"
 msgstr "हाइलाइटर"
 
+msgid "Highlighter off"
+msgstr ""
+
+msgid "Highlighter off: {error}"
+msgstr ""
+
 msgctxt "numerals"
 msgid "Hindi"
 msgstr "हिन्दी"
+
+msgid "Historical"
+msgstr ""
 
 msgid "History Brush Source"
 msgstr ""
@@ -4566,6 +4665,9 @@ msgstr "अगले के साथ रखें"
 msgid "Keeps the fonts and formatting of the copied text."
 msgstr "कॉपी किए गए टेक्स्ट के फ़ॉन्ट और फ़ॉर्मेटिंग रखता है।"
 
+msgid "Kerning for fonts"
+msgstr ""
+
 msgid "Kerning for fonts:"
 msgstr "फ़ॉन्ट के लिए कर्निंग:"
 
@@ -4574,6 +4676,9 @@ msgstr "कीबोर्ड शॉर्टकट:"
 
 msgid "Keys for this command:"
 msgstr "इस कमांड की कुंजियाँ:"
+
+msgid "Kinsoku line breaking"
+msgstr ""
 
 msgid "Kuwait"
 msgstr "कुवैत"
@@ -4705,6 +4810,9 @@ msgstr "बायाँ कोष्ठक दो बार"
 msgid "Left indent"
 msgstr "बायाँ इंडेंट"
 
+msgid "Left indent (characters)"
+msgstr ""
+
 msgid "Left Margin"
 msgstr "बायाँ हाशिया"
 
@@ -4813,6 +4921,9 @@ msgstr ""
 
 msgid "Liechtenstein"
 msgstr "लिक्टेंस्टाइन"
+
+msgid "Ligatures"
+msgstr ""
 
 msgid "Light Variations"
 msgstr "हल्के रूप"
@@ -4943,6 +5054,9 @@ msgstr "पिछले से लिंक करें"
 msgid "Link to:"
 msgstr "यहाँ लिंक करें:"
 
+msgid "Linked style"
+msgstr ""
+
 msgid "Linked style (paragraph and character)"
 msgstr "लिंक की गई शैली (अनुच्छेद और वर्ण)"
 
@@ -4960,6 +5074,9 @@ msgstr "सूची परिभाषा"
 
 msgid "List entries"
 msgstr "सूची प्रविष्टियाँ"
+
+msgid "List item level"
+msgstr ""
 
 msgid "List Paragraph"
 msgstr "सूची अनुच्छेद"
@@ -5684,6 +5801,9 @@ msgstr ""
 msgid "No model credits were built into this copy."
 msgstr "इस प्रति में मॉडल श्रेय शामिल नहीं किए गए।"
 
+msgid "no name on the session bus"
+msgstr ""
+
 msgid "No new sources in that file"
 msgstr "उस फ़ाइल में कोई नया स्रोत नहीं"
 
@@ -6108,6 +6228,12 @@ msgstr "जब सिस्टम का फ़ाइल डायलॉग न 
 msgid "Open path"
 msgstr ""
 
+msgid "Open With shows your system's list of apps to choose from. Save As saves a copy."
+msgstr ""
+
+msgid "Open With…"
+msgstr ""
+
 msgid "Open {app}"
 msgstr ""
 
@@ -6118,6 +6244,12 @@ msgid "OpenDocument Text (*.odt)"
 msgstr "OpenDocument टेक्स्ट (*.odt)"
 
 msgid "OpenDocument Text Template (*.ott)"
+msgstr ""
+
+msgid "Opening embedded files isn't available on this system yet. Save a copy instead."
+msgstr ""
+
+msgid "Opening embedded files isn't available on this system yet. You can save a copy."
 msgstr ""
 
 msgid "Opening print dialog…"
@@ -6621,6 +6753,10 @@ msgstr "धन बराबर"
 msgid "Points and above"
 msgstr "इतने पॉइंट और उससे ऊपर"
 
+msgctxt "kerningThreshold"
+msgid "Points and above"
+msgstr ""
+
 msgid "Polish"
 msgstr "पोलिश"
 
@@ -6870,6 +7006,12 @@ msgstr "घात के साथ मूलांक"
 msgid "Radicals"
 msgstr "मूलांक"
 
+msgid "Radio choice"
+msgstr ""
+
+msgid "Radio choices will become locked labels in the Word copy."
+msgstr ""
+
 msgid "Raised/lowered"
 msgstr "ऊपर/नीचे किया हुआ"
 
@@ -6944,6 +7086,15 @@ msgstr "प्राप्तकर्ता"
 
 msgid "Recipients: {count}"
 msgstr "प्राप्तकर्ता: {count}"
+
+msgid "Reclaim"
+msgstr ""
+
+msgid "Reclaim temporary save backups"
+msgstr ""
+
+msgid "Reclaim temporary save backups?"
+msgstr ""
 
 msgid "Recolor a one-color picture, such as an icon"
 msgstr "एक-रंगी चित्र, जैसे आइकन, का रंग बदलें"
@@ -7362,6 +7513,9 @@ msgstr "दायाँ कोष्ठक दो बार"
 msgid "Right indent"
 msgstr "दायाँ इंडेंट"
 
+msgid "Right indent (characters)"
+msgstr ""
+
 msgid "Right Margin"
 msgstr "दायाँ हाशिया"
 
@@ -7376,6 +7530,9 @@ msgstr "दाएँ से बाएँ सेक्शन"
 
 msgid "Right-to-Left Table"
 msgstr "दाएँ से बाएँ तालिका"
+
+msgid "Right-to-left text"
+msgstr ""
 
 msgid "Right-to-Left Text Direction"
 msgstr "दाएँ से बाएँ टेक्स्ट दिशा"
@@ -7467,6 +7624,9 @@ msgstr "किसी दूसरे फ़ॉर्मेट में कॉ�
 msgid "Save and Update"
 msgstr ""
 
+msgid "Save as ODT to keep the radio groups editable."
+msgstr ""
+
 msgid "Save as Word Template…"
 msgstr "Word टेम्पलेट के रूप में सहेजें…"
 
@@ -7484,6 +7644,9 @@ msgstr "ऑटोसेव चालू करने के लिए दस्�
 
 msgid "Save these pages as PDF…"
 msgstr "इन पृष्ठों को PDF के रूप में सहेजें…"
+
+msgid "Saved {path}"
+msgstr ""
 
 msgid "Saved. Edits in the formatted view meant writing the Markdown out again, so its own layout wasn't kept."
 msgstr "सहेजा गया। फ़ॉर्मेट किए गए व्यू में किए गए बदलावों के कारण Markdown फिर से लिखना पड़ा, इसलिए उसका अपना लेआउट नहीं रखा गया।"
@@ -8295,6 +8458,9 @@ msgstr ""
 msgid "Smooth scrolling and zooming, and menus and buttons that fade in. Off shows every change at once."
 msgstr "सहज स्क्रॉलिंग और ज़ूमिंग, और धीरे से उभरते मेनू और बटन। बंद करने पर हर परिवर्तन तुरंत दिखता है।"
 
+msgid "Snap to grid"
+msgstr ""
+
 msgid "Soft Edge"
 msgstr "मुलायम किनारा"
 
@@ -8361,17 +8527,29 @@ msgstr "स्पेस"
 msgid "Space after"
 msgstr "बाद में स्पेस"
 
+msgid "Space after (lines)"
+msgstr ""
+
 msgid "Space after: {pt} pt"
 msgstr "बाद में स्पेस: {pt} pt"
 
 msgid "Space before"
 msgstr "पहले स्पेस"
 
+msgid "Space before (lines)"
+msgstr ""
+
 msgid "Space before/after:"
 msgstr "पहले/बाद में स्पेस:"
 
 msgid "Space before: {pt} pt"
 msgstr "पहले स्पेस: {pt} pt"
+
+msgid "Space between East Asian and Latin text"
+msgstr ""
+
+msgid "Space between East Asian text and numbers"
+msgstr ""
 
 msgid "Spacing (pt):"
 msgstr "अंतराल (pt):"
@@ -8556,6 +8734,10 @@ msgstr "स्टूडियो कवर"
 msgid "Studio handbook"
 msgstr "स्टूडियो हैंडबुक"
 
+msgctxt "template"
+msgid "Studio handbook"
+msgstr ""
+
 msgid "Studio handbook (sample)"
 msgstr ""
 
@@ -8702,6 +8884,9 @@ msgstr "विंडो\nबदलें"
 
 msgid "Switzerland"
 msgstr "स्विट्ज़रलैंड"
+
+msgid "Symbol font"
+msgstr ""
 
 msgid "Symbol…"
 msgstr "प्रतीक…"
@@ -8863,6 +9048,9 @@ msgstr "टेम्पलेट और ऐड-इन"
 msgid "Templates you save in your templates folder show up here."
 msgstr "आप अपने टेम्पलेट फ़ोल्डर में जो टेम्पलेट सहेजेंगे, वे यहाँ दिखेंगे।"
 
+msgid "Text alignment"
+msgstr ""
+
 msgid "Text Box"
 msgstr "टेक्स्ट बॉक्स"
 
@@ -8886,6 +9074,9 @@ msgstr "टेक्स्ट दिशा"
 
 msgid "Text Effects"
 msgstr "टेक्स्ट इफ़ेक्ट"
+
+msgid "Text effects"
+msgstr ""
 
 msgid "Text Effects and Typography"
 msgstr "टेक्स्ट इफ़ेक्ट और टाइपोग्राफ़ी"
@@ -8959,6 +9150,9 @@ msgstr "थाई"
 msgid "That format doesn't keep everything, so the document is still open. Save it as a Word document (.docx) to go on."
 msgstr "वह फ़ॉर्मेट सब कुछ नहीं रखता, इसलिए दस्तावेज़ अभी भी खुला है। आगे बढ़ने के लिए इसे Word दस्तावेज़ (.docx) के रूप में सहेजें।"
 
+msgid "That is an open document. Choose another name for the embedded file."
+msgstr ""
+
 msgid "That password isn't right. Check it (passwords are case-sensitive) and try again."
 msgstr "वह पासवर्ड सही नहीं है। इसे जाँचें (पासवर्ड में छोटे-बड़े अक्षर मायने रखते हैं) और फिर कोशिश करें।"
 
@@ -8966,6 +9160,12 @@ msgid "That place is no longer in the document."
 msgstr "वह जगह अब दस्तावेज़ में नहीं है।"
 
 msgid "The app"
+msgstr ""
+
+msgid "the app chooser reported an error"
+msgstr ""
+
+msgid "the app chooser's service stopped"
 msgstr ""
 
 msgid "The clipboard is empty."
@@ -8982,6 +9182,9 @@ msgstr "कर्सर तालिका में नहीं है"
 
 msgid "The date it is today"
 msgstr "आज का दिनांक"
+
+msgid "The document changed. Choose Export again to confirm the current document."
+msgstr ""
 
 msgid "The document has no bookmarks yet."
 msgstr "दस्तावेज़ में अभी कोई बुकमार्क नहीं है।"
@@ -9058,6 +9261,9 @@ msgstr ""
 msgid "The picture on the clipboard couldn't be read: {error}"
 msgstr "क्लिपबोर्ड पर मौजूद चित्र पढ़ा नहीं जा सका: {error}"
 
+msgid "the portal closed without answering"
+msgstr ""
+
 msgid "The preferences file held values {app} can't read for {paths}. Those settings are back to their defaults; the rest of your preferences loaded."
 msgstr ""
 
@@ -9069,6 +9275,9 @@ msgstr "प्रिंटर, दोनों तरफ़ प्रिंट�
 
 msgid "The recipient-list field that fills each part of an address block and greeting line."
 msgstr "प्राप्तकर्ता सूची का वह फ़ील्ड जो पता ब्लॉक और अभिवादन पंक्ति का हर हिस्सा भरता है।"
+
+msgid "The selection changed before the embedded file could be saved. Select the object and try again."
+msgstr ""
 
 msgid "The spelling and grammar check is complete."
 msgstr "वर्तनी और व्याकरण की जाँच पूरी हुई।"
@@ -9213,6 +9422,15 @@ msgstr ""
 
 msgid "this item is already at the top level"
 msgstr "यह आइटम पहले से सबसे ऊपरी स्तर पर है"
+
+msgid "This kind of file can only be saved, not opened from the document."
+msgstr ""
+
+msgid "This link is not a valid web or email address"
+msgstr ""
+
+msgid "This object holds {name}."
+msgstr ""
 
 msgid "This page"
 msgstr "यह पृष्ठ"
@@ -10066,6 +10284,9 @@ msgstr "{total} में से {count} पृष्ठ प्रिंट ह�
 msgid "{count} of {total} recipients will be merged."
 msgstr "{total} में से {count} प्राप्तकर्ता मर्ज होंगे।"
 
+msgid "{count} previous versions kept beside your documents will be deleted permanently. The saved documents themselves are not touched."
+msgstr ""
+
 msgid "{c} of {n}{more}"
 msgstr ""
 
@@ -10171,6 +10392,9 @@ msgstr ""
 msgid "{name}  {size} all"
 msgstr ""
 
+msgid "{name} (embedded)"
+msgstr ""
+
 msgid "{name} (missing)"
 msgstr ""
 
@@ -10197,6 +10421,9 @@ msgstr ""
 
 msgid "{name} wasn't found."
 msgstr "{name} नहीं मिला।"
+
+msgid "{n} characters"
+msgstr ""
 
 msgid "{n} cm"
 msgstr ""
@@ -10294,6 +10521,9 @@ msgid "{n} pica"
 msgstr ""
 
 msgid "{n} pt"
+msgstr ""
+
+msgid "{n} pt and above"
 msgstr ""
 
 msgctxt "@plural"

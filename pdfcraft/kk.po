@@ -37,6 +37,9 @@ msgstr " {p}-бетте"
 msgid " · password-protected"
 msgstr " · құпиясөзбен қорғалған"
 
+msgid "(default)"
+msgstr ""
+
 msgid "(page {p})"
 msgstr ""
 
@@ -4764,6 +4767,9 @@ msgstr "Құжат қаріптері ізделуде…"
 msgid "Finding fields… page {d} of {t}"
 msgstr "Өрістер ізделуде… {t} беттің {d}-беті"
 
+msgid "Finding printers…"
+msgstr ""
+
 msgid "Finish composing text before applying this action."
 msgstr ""
 
@@ -8634,8 +8640,14 @@ msgstr "Бет жиегін басып шығару"
 msgid "Print pages"
 msgstr ""
 
+msgid "Print preview image"
+msgstr ""
+
 msgid "Print production"
 msgstr "Басып шығаруға дайындау"
+
+msgid "Print settings"
+msgstr ""
 
 msgid "Print single-sided. Keep the sheets in order, cut at the marks, then stack the piles left to right, top to bottom."
 msgstr "Бір жақты басып шығарыңыз. Парақтардың ретін бұзбай, белгілер бойынша кесіңіз, содан кейін топтамаларды солдан оңға, үстінен астына үйіңіз."
@@ -10228,6 +10240,9 @@ msgstr "Алдымен құпиясөзбен қорғалған файлды т
 msgid "Select a placed signature first"
 msgstr "Алдымен орналастырылған қолтаңбаны таңдаңыз"
 
+msgid "Select a printer"
+msgstr ""
+
 msgid "Select a text box or an image first"
 msgstr "Алдымен мәтін жәшігін немесе кескінді таңдаңыз"
 
@@ -10535,6 +10550,9 @@ msgstr "Градиенттер"
 
 msgid "Shared Field Properties"
 msgstr "Ортақ өріс сипаттары"
+
+msgid "Sheet {p} of {n}"
+msgstr ""
 
 msgid "Sheet {s} of {n}"
 msgstr "Парақ {s} / {n}"

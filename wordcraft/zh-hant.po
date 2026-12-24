@@ -432,6 +432,9 @@ msgstr "地址："
 msgid "Address\nBlock"
 msgstr "地址區塊"
 
+msgid "Adjust right indent for document grid"
+msgstr ""
+
 msgid "Adjust spaces when pasting after punctuation"
 msgstr ""
 
@@ -856,6 +859,12 @@ msgstr "「自動」會跟隨系統語言。功能表與命令會改變，文件
 msgid "Automatic numbered lists"
 msgstr "自動編號清單"
 
+msgid "Automatic space after"
+msgstr ""
+
+msgid "Automatic space before"
+msgstr ""
+
 msgid "Automatic Table 1 (3 levels)"
 msgstr "自動目錄 1（3 階層）"
 
@@ -1156,6 +1165,9 @@ msgstr ""
 msgid "Brazil"
 msgstr "巴西"
 
+msgid "Break Latin words at line end"
+msgstr ""
+
 msgid "Breaks"
 msgstr "分隔設定"
 
@@ -1450,6 +1462,9 @@ msgstr "章節起始於："
 msgid "Character Border"
 msgstr "字元邊框"
 
+msgid "Character border"
+msgstr ""
+
 msgid "Character code:"
 msgstr "字元代碼："
 
@@ -1543,6 +1558,9 @@ msgstr "輸入時檢查拼字"
 msgid "Check spelling as you type"
 msgstr "輸入時檢查拼字"
 
+msgid "Check your browser for the font download page."
+msgstr ""
+
 msgid "Check\nAccessibility"
 msgstr "檢查協助工具"
 
@@ -1591,6 +1609,9 @@ msgstr "選擇快速鍵"
 msgid "Choose a workspace"
 msgstr ""
 
+msgid "Choose an app to open the file with."
+msgstr ""
+
 msgid "Choose date"
 msgstr ""
 
@@ -1602,6 +1623,9 @@ msgstr "選擇清單項目"
 
 msgid "Choose the sheet that holds the recipients."
 msgstr "選擇包含收件者的工作表。"
+
+msgid "Circle above"
+msgstr ""
 
 msgid "Circle area from its radius"
 msgstr ""
@@ -1798,6 +1822,9 @@ msgstr "合併文件"
 msgid "Combo Box Content Control"
 msgstr "下拉式方塊內容控制項"
 
+msgid "Comma above"
+msgstr ""
+
 msgid "Commands"
 msgstr "命令"
 
@@ -1870,8 +1897,17 @@ msgstr "比較設定"
 msgid "Completed"
 msgstr ""
 
+msgid "Complex script"
+msgstr ""
+
+msgid "Complex-script language"
+msgstr ""
+
 msgid "Compress Pictures"
 msgstr "壓縮圖片"
+
+msgid "Compress punctuation at line start"
+msgstr ""
 
 msgid "Compress punctuation at the start of a line"
 msgstr "壓縮行首標點"
@@ -1917,6 +1953,9 @@ msgid "Context"
 msgstr ""
 
 msgid "Context Menu"
+msgstr ""
+
+msgid "Contextual"
 msgstr ""
 
 msgid "Contextual Tabs"
@@ -2057,6 +2096,9 @@ msgstr ""
 msgid "Couldn't listen on 127.0.0.1:{port}: {error}"
 msgstr ""
 
+msgid "Couldn't make a copy to open: {error}"
+msgstr ""
+
 msgid "Couldn't make WordCraft the default: {error}"
 msgstr "無法將 WordCraft 設為預設應用程式：{error}"
 
@@ -2073,6 +2115,9 @@ msgid "Couldn't save preferences: {error}. Retrying…"
 msgstr ""
 
 msgid "Couldn't save {name}, so it is still open and nothing was lost: {error}"
+msgstr ""
+
+msgid "Couldn't show the app chooser ({error}). Use Save As instead."
 msgstr ""
 
 msgid "Couldn't turn on downloading: {error}"
@@ -2531,6 +2576,9 @@ msgstr ""
 msgid "Discord community"
 msgstr "Discord 社群"
 
+msgid "Discretionary"
+msgstr ""
+
 msgid "Display for Review"
 msgstr "顯示以供檢閱"
 
@@ -2651,6 +2699,9 @@ msgstr "相同樣式的段落之間不新增間距"
 msgid "Don't capitalize after:"
 msgstr "不在以下內容後大寫:"
 
+msgid "Don't check spelling or grammar"
+msgstr ""
+
 msgid "Don't hyphenate"
 msgstr "不斷字"
 
@@ -2667,6 +2718,12 @@ msgid "Don't show me this tip again"
 msgstr "不要再顯示此提示"
 
 msgid "Don't show this again"
+msgstr ""
+
+msgid "Dot above"
+msgstr ""
+
+msgid "Dot below"
 msgstr ""
 
 msgid "Dot dash"
@@ -2756,6 +2813,9 @@ msgstr "下載功能已關閉。按一下「新增語言…」或「安裝」會
 msgid "Downloading the {language} dictionary…"
 msgstr ""
 
+msgid "Downloading {name}"
+msgstr ""
+
 msgid "Downloading…"
 msgstr ""
 
@@ -2829,6 +2889,15 @@ msgid "East"
 msgstr ""
 
 msgid "East Asian"
+msgstr ""
+
+msgid "East Asian language"
+msgstr ""
+
+msgid "East Asian theme font"
+msgstr ""
+
+msgid "East Asian typography"
 msgstr ""
 
 msgid "Ecuador"
@@ -2918,10 +2987,16 @@ msgstr "肘形箭頭接點"
 msgid "Elbow Connector"
 msgstr "肘形接點"
 
+msgid "Embedded file"
+msgstr ""
+
 msgid "Emphasis"
 msgstr ""
 
 msgid "Emphasis Mark"
+msgstr ""
+
+msgid "Emphasis mark"
 msgstr ""
 
 msgid "Empty Matrices"
@@ -3182,8 +3257,14 @@ msgstr ""
 msgid "Export a copy to share (PDF, Word document)"
 msgstr "匯出副本以共用（PDF、Word 文件）"
 
+msgid "Export copy"
+msgstr ""
+
 msgid "Export Page as PNG"
 msgstr "將頁面匯出為 PNG"
+
+msgid "Export radio choices"
+msgstr ""
 
 msgid "Extend Selection"
 msgstr "擴大選取範圍"
@@ -3358,6 +3439,9 @@ msgstr "第一欄"
 
 msgid "First line"
 msgstr "第一行"
+
+msgid "First line (characters)"
+msgstr ""
 
 msgid "First line:"
 msgstr "第一行："
@@ -3782,6 +3866,9 @@ msgstr ""
 msgid "Hanging Indent"
 msgstr "首行凸排"
 
+msgid "Hanging punctuation"
+msgstr ""
+
 msgid "Hardness:"
 msgstr ""
 
@@ -3851,6 +3938,9 @@ msgstr "你好！我是 Nib，你的寫作助理。我會提供提示、快速�
 msgid "Hidden bookmarks"
 msgstr "隱藏書籤"
 
+msgid "Hidden in web view"
+msgstr ""
+
 msgid "Hidden text is not shown unless you display it."
 msgstr ""
 
@@ -3902,8 +3992,17 @@ msgstr "醒目提示合併欄位"
 msgid "Highlighter"
 msgstr "螢光筆"
 
+msgid "Highlighter off"
+msgstr ""
+
+msgid "Highlighter off: {error}"
+msgstr ""
+
 msgctxt "numerals"
 msgid "Hindi"
+msgstr ""
+
+msgid "Historical"
 msgstr ""
 
 msgid "History Brush Source"
@@ -4566,6 +4665,9 @@ msgstr "與下段同頁"
 msgid "Keeps the fonts and formatting of the copied text."
 msgstr "保留所複製文字的字型和格式。"
 
+msgid "Kerning for fonts"
+msgstr ""
+
 msgid "Kerning for fonts:"
 msgstr "字型的字距調整："
 
@@ -4574,6 +4676,9 @@ msgstr "鍵盤快速鍵："
 
 msgid "Keys for this command:"
 msgstr "此命令的按鍵："
+
+msgid "Kinsoku line breaking"
+msgstr ""
 
 msgid "Kuwait"
 msgstr "科威特"
@@ -4705,6 +4810,9 @@ msgstr ""
 msgid "Left indent"
 msgstr "左縮排"
 
+msgid "Left indent (characters)"
+msgstr ""
+
 msgid "Left Margin"
 msgstr "左邊界"
 
@@ -4813,6 +4921,9 @@ msgstr ""
 
 msgid "Liechtenstein"
 msgstr "列支敦斯登"
+
+msgid "Ligatures"
+msgstr ""
 
 msgid "Light Variations"
 msgstr "淺色變化"
@@ -4943,6 +5054,9 @@ msgstr "連結到前一節"
 msgid "Link to:"
 msgstr "連結至:"
 
+msgid "Linked style"
+msgstr ""
+
 msgid "Linked style (paragraph and character)"
 msgstr "連結樣式（段落和字元）"
 
@@ -4960,6 +5074,9 @@ msgstr "清單定義"
 
 msgid "List entries"
 msgstr "清單項目"
+
+msgid "List item level"
+msgstr ""
 
 msgid "List Paragraph"
 msgstr ""
@@ -5685,6 +5802,9 @@ msgstr ""
 msgid "No model credits were built into this copy."
 msgstr "此版本未內建模型致謝資訊。"
 
+msgid "no name on the session bus"
+msgstr ""
+
 msgid "No new sources in that file"
 msgstr ""
 
@@ -6110,6 +6230,12 @@ msgstr "當系統檔案對話方塊沒有出現時，使用 WordCraft 內建的�
 msgid "Open path"
 msgstr ""
 
+msgid "Open With shows your system's list of apps to choose from. Save As saves a copy."
+msgstr ""
+
+msgid "Open With…"
+msgstr ""
+
 msgid "Open {app}"
 msgstr ""
 
@@ -6120,6 +6246,12 @@ msgid "OpenDocument Text (*.odt)"
 msgstr "OpenDocument 文字 (*.odt)"
 
 msgid "OpenDocument Text Template (*.ott)"
+msgstr ""
+
+msgid "Opening embedded files isn't available on this system yet. Save a copy instead."
+msgstr ""
+
+msgid "Opening embedded files isn't available on this system yet. You can save a copy."
 msgstr ""
 
 msgid "Opening print dialog…"
@@ -6623,6 +6755,10 @@ msgstr ""
 msgid "Points and above"
 msgstr "點及以上"
 
+msgctxt "kerningThreshold"
+msgid "Points and above"
+msgstr ""
+
 msgid "Polish"
 msgstr "波蘭文"
 
@@ -6872,6 +7008,12 @@ msgstr ""
 msgid "Radicals"
 msgstr ""
 
+msgid "Radio choice"
+msgstr ""
+
+msgid "Radio choices will become locked labels in the Word copy."
+msgstr ""
+
 msgid "Raised/lowered"
 msgstr "上移/下移"
 
@@ -6946,6 +7088,15 @@ msgstr ""
 
 msgid "Recipients: {count}"
 msgstr "收件者：{count}"
+
+msgid "Reclaim"
+msgstr ""
+
+msgid "Reclaim temporary save backups"
+msgstr ""
+
+msgid "Reclaim temporary save backups?"
+msgstr ""
 
 msgid "Recolor a one-color picture, such as an icon"
 msgstr "為圖示等單色圖片重新著色"
@@ -7364,6 +7515,9 @@ msgstr ""
 msgid "Right indent"
 msgstr "右縮排"
 
+msgid "Right indent (characters)"
+msgstr ""
+
 msgid "Right Margin"
 msgstr "右邊界"
 
@@ -7378,6 +7532,9 @@ msgstr "從右至左節"
 
 msgid "Right-to-Left Table"
 msgstr "從右至左表格"
+
+msgid "Right-to-left text"
+msgstr ""
 
 msgid "Right-to-Left Text Direction"
 msgstr "從右至左文字方向"
@@ -7469,6 +7626,9 @@ msgstr "以其他格式儲存副本。列印時會先產生 PDF，可在任何�
 msgid "Save and Update"
 msgstr ""
 
+msgid "Save as ODT to keep the radio groups editable."
+msgstr ""
+
 msgid "Save as Word Template…"
 msgstr "另存為 Word 範本…"
 
@@ -7486,6 +7646,9 @@ msgstr "儲存文件後即可開啟自動儲存（僅開啟過的檔案在您儲
 
 msgid "Save these pages as PDF…"
 msgstr "將這些頁面另存為 PDF…"
+
+msgid "Saved {path}"
+msgstr ""
 
 msgid "Saved. Edits in the formatted view meant writing the Markdown out again, so its own layout wasn't kept."
 msgstr ""
@@ -8298,6 +8461,9 @@ msgstr "SmartArt 樣式"
 msgid "Smooth scrolling and zooming, and menus and buttons that fade in. Off shows every change at once."
 msgstr "平滑捲動與縮放，以及功能表與按鈕的淡入效果。選擇「關」後，所有變更會立即顯示。"
 
+msgid "Snap to grid"
+msgstr ""
+
 msgid "Soft Edge"
 msgstr ""
 
@@ -8364,17 +8530,29 @@ msgstr "空格"
 msgid "Space after"
 msgstr "段落後間距"
 
+msgid "Space after (lines)"
+msgstr ""
+
 msgid "Space after: {pt} pt"
 msgstr "段落後間距：{pt} 點"
 
 msgid "Space before"
 msgstr "段落前間距"
 
+msgid "Space before (lines)"
+msgstr ""
+
 msgid "Space before/after:"
 msgstr "段落前/後間距："
 
 msgid "Space before: {pt} pt"
 msgstr "段落前間距：{pt} 點"
+
+msgid "Space between East Asian and Latin text"
+msgstr ""
+
+msgid "Space between East Asian text and numbers"
+msgstr ""
 
 msgid "Spacing (pt):"
 msgstr "間距（點）："
@@ -8559,6 +8737,10 @@ msgstr "工作室封面"
 msgid "Studio handbook"
 msgstr "工作室手冊"
 
+msgctxt "template"
+msgid "Studio handbook"
+msgstr ""
+
 msgid "Studio handbook (sample)"
 msgstr ""
 
@@ -8705,6 +8887,9 @@ msgstr "切換\n視窗"
 
 msgid "Switzerland"
 msgstr "瑞士"
+
+msgid "Symbol font"
+msgstr ""
 
 msgid "Symbol…"
 msgstr ""
@@ -8866,6 +9051,9 @@ msgstr "範本與增益集"
 msgid "Templates you save in your templates folder show up here."
 msgstr "儲存到範本資料夾的範本會顯示在這裡。"
 
+msgid "Text alignment"
+msgstr ""
+
 msgid "Text Box"
 msgstr "文字方塊"
 
@@ -8889,6 +9077,9 @@ msgstr ""
 
 msgid "Text Effects"
 msgstr "文字效果"
+
+msgid "Text effects"
+msgstr ""
 
 msgid "Text Effects and Typography"
 msgstr "文字效果與印刷樣式"
@@ -8962,6 +9153,9 @@ msgstr "泰文"
 msgid "That format doesn't keep everything, so the document is still open. Save it as a Word document (.docx) to go on."
 msgstr "該格式無法保留全部內容，因此文件仍保持開啟。請將其儲存為 Word 文件 (.docx) 後再繼續。"
 
+msgid "That is an open document. Choose another name for the embedded file."
+msgstr ""
+
 msgid "That password isn't right. Check it (passwords are case-sensitive) and try again."
 msgstr "密碼不正確。請檢查密碼（區分大小寫）後再試一次。"
 
@@ -8969,6 +9163,12 @@ msgid "That place is no longer in the document."
 msgstr ""
 
 msgid "The app"
+msgstr ""
+
+msgid "the app chooser reported an error"
+msgstr ""
+
+msgid "the app chooser's service stopped"
 msgstr ""
 
 msgid "The clipboard is empty."
@@ -8985,6 +9185,9 @@ msgstr "游標不在表格中"
 
 msgid "The date it is today"
 msgstr "今天的日期"
+
+msgid "The document changed. Choose Export again to confirm the current document."
+msgstr ""
 
 msgid "The document has no bookmarks yet."
 msgstr "文件中還沒有書籤。"
@@ -9061,6 +9264,9 @@ msgstr ""
 msgid "The picture on the clipboard couldn't be read: {error}"
 msgstr ""
 
+msgid "the portal closed without answering"
+msgstr ""
+
 msgid "The preferences file held values {app} can't read for {paths}. Those settings are back to their defaults; the rest of your preferences loaded."
 msgstr ""
 
@@ -9072,6 +9278,9 @@ msgstr "印表機、雙面列印和每張頁數在該對話方塊中選擇。"
 
 msgid "The recipient-list field that fills each part of an address block and greeting line."
 msgstr "地址區塊和問候語的每個部分所使用的收件者清單欄位。"
+
+msgid "The selection changed before the embedded file could be saved. Select the object and try again."
+msgstr ""
 
 msgid "The spelling and grammar check is complete."
 msgstr ""
@@ -9216,6 +9425,15 @@ msgstr ""
 
 msgid "this item is already at the top level"
 msgstr "此項目已位於最高層級"
+
+msgid "This kind of file can only be saved, not opened from the document."
+msgstr ""
+
+msgid "This link is not a valid web or email address"
+msgstr ""
+
+msgid "This object holds {name}."
+msgstr ""
 
 msgid "This page"
 msgstr "目前頁面"
@@ -10069,6 +10287,9 @@ msgstr "將列印 {total} 頁中的 {count} 頁"
 msgid "{count} of {total} recipients will be merged."
 msgstr "將合併 {total} 位收件者中的 {count} 位。"
 
+msgid "{count} previous versions kept beside your documents will be deleted permanently. The saved documents themselves are not touched."
+msgstr ""
+
 msgid "{c} of {n}{more}"
 msgstr ""
 
@@ -10174,6 +10395,9 @@ msgstr "{name}   {height} × {width} 公釐"
 msgid "{name}  {size} all"
 msgstr ""
 
+msgid "{name} (embedded)"
+msgstr ""
+
 msgid "{name} (missing)"
 msgstr ""
 
@@ -10200,6 +10424,9 @@ msgstr ""
 
 msgid "{name} wasn't found."
 msgstr "找不到 {name}。"
+
+msgid "{n} characters"
+msgstr ""
 
 msgid "{n} cm"
 msgstr ""
@@ -10296,6 +10523,9 @@ msgstr ""
 
 msgid "{n} pt"
 msgstr "{n} 點"
+
+msgid "{n} pt and above"
+msgstr ""
 
 #, fuzzy
 msgctxt "@plural"

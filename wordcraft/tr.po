@@ -432,6 +432,9 @@ msgstr "Adres:"
 msgid "Address\nBlock"
 msgstr "Adres\nBloğu"
 
+msgid "Adjust right indent for document grid"
+msgstr ""
+
 msgid "Adjust spaces when pasting after punctuation"
 msgstr ""
 
@@ -856,6 +859,12 @@ msgstr "Otomatik seçeneği sisteminizin dilini kullanır. Menüler ve komutlar 
 msgid "Automatic numbered lists"
 msgstr "Otomatik numaralı listeler"
 
+msgid "Automatic space after"
+msgstr ""
+
+msgid "Automatic space before"
+msgstr ""
+
 msgid "Automatic Table 1 (3 levels)"
 msgstr "Otomatik Tablo 1 (3 düzey)"
 
@@ -1156,6 +1165,9 @@ msgstr "Ayırıcılı Köşeli Parantezler"
 msgid "Brazil"
 msgstr "Brezilya"
 
+msgid "Break Latin words at line end"
+msgstr ""
+
 msgid "Breaks"
 msgstr "Sonlar"
 
@@ -1450,6 +1462,9 @@ msgstr "Bölümler şunla başlar:"
 msgid "Character Border"
 msgstr "Karakter Kenarlığı"
 
+msgid "Character border"
+msgstr ""
+
 msgid "Character code:"
 msgstr "Karakter kodu:"
 
@@ -1543,6 +1558,9 @@ msgstr "Yazarken Yazımı Denetle"
 msgid "Check spelling as you type"
 msgstr "Yazarken yazımı denetle"
 
+msgid "Check your browser for the font download page."
+msgstr ""
+
 msgid "Check\nAccessibility"
 msgstr "Erişilebilirliği\nDenetle"
 
@@ -1591,6 +1609,9 @@ msgstr "Bir kısayol seçin"
 msgid "Choose a workspace"
 msgstr ""
 
+msgid "Choose an app to open the file with."
+msgstr ""
+
 msgid "Choose date"
 msgstr ""
 
@@ -1602,6 +1623,9 @@ msgstr "Liste Öğesi Seç"
 
 msgid "Choose the sheet that holds the recipients."
 msgstr "Alıcıları içeren sayfayı seçin."
+
+msgid "Circle above"
+msgstr ""
 
 msgid "Circle area from its radius"
 msgstr "Yarıçaptan Daire Alanı"
@@ -1798,6 +1822,9 @@ msgstr "Belgeleri Birleştir"
 msgid "Combo Box Content Control"
 msgstr "Açılan Kutu İçerik Denetimi"
 
+msgid "Comma above"
+msgstr ""
+
 msgid "Commands"
 msgstr "Komutlar"
 
@@ -1870,8 +1897,17 @@ msgstr "Karşılaştırma ayarları"
 msgid "Completed"
 msgstr ""
 
+msgid "Complex script"
+msgstr ""
+
+msgid "Complex-script language"
+msgstr ""
+
 msgid "Compress Pictures"
 msgstr "Resimleri Sıkıştır"
+
+msgid "Compress punctuation at line start"
+msgstr ""
 
 msgid "Compress punctuation at the start of a line"
 msgstr "Satır başındaki noktalamayı sıkıştır"
@@ -1917,6 +1953,9 @@ msgid "Context"
 msgstr ""
 
 msgid "Context Menu"
+msgstr ""
+
+msgid "Contextual"
 msgstr ""
 
 msgid "Contextual Tabs"
@@ -2057,6 +2096,9 @@ msgstr ""
 msgid "Couldn't listen on 127.0.0.1:{port}: {error}"
 msgstr ""
 
+msgid "Couldn't make a copy to open: {error}"
+msgstr ""
+
 msgid "Couldn't make WordCraft the default: {error}"
 msgstr "WordCraft varsayılan yapılamadı: {error}"
 
@@ -2073,6 +2115,9 @@ msgid "Couldn't save preferences: {error}. Retrying…"
 msgstr ""
 
 msgid "Couldn't save {name}, so it is still open and nothing was lost: {error}"
+msgstr ""
+
+msgid "Couldn't show the app chooser ({error}). Use Save As instead."
 msgstr ""
 
 msgid "Couldn't turn on downloading: {error}"
@@ -2531,6 +2576,9 @@ msgstr ""
 msgid "Discord community"
 msgstr "Discord topluluğu"
 
+msgid "Discretionary"
+msgstr ""
+
 msgid "Display for Review"
 msgstr "İnceleme Görünümü"
 
@@ -2651,6 +2699,9 @@ msgstr "Aynı stildeki paragraflar arasına boşluk ekleme"
 msgid "Don't capitalize after:"
 msgstr "Şundan sonra büyük harf yapma:"
 
+msgid "Don't check spelling or grammar"
+msgstr ""
+
 msgid "Don't hyphenate"
 msgstr "Heceleme yapma"
 
@@ -2667,6 +2718,12 @@ msgid "Don't show me this tip again"
 msgstr "Bu ipucunu bir daha gösterme"
 
 msgid "Don't show this again"
+msgstr ""
+
+msgid "Dot above"
+msgstr ""
+
+msgid "Dot below"
 msgstr ""
 
 msgid "Dot dash"
@@ -2756,6 +2813,9 @@ msgstr "İndirme kapalı. “Dil ekle…” veya “Yükle” düğmesine tıkla
 msgid "Downloading the {language} dictionary…"
 msgstr ""
 
+msgid "Downloading {name}"
+msgstr ""
+
 msgid "Downloading…"
 msgstr ""
 
@@ -2829,6 +2889,15 @@ msgid "East"
 msgstr ""
 
 msgid "East Asian"
+msgstr ""
+
+msgid "East Asian language"
+msgstr ""
+
+msgid "East Asian theme font"
+msgstr ""
+
+msgid "East Asian typography"
 msgstr ""
 
 msgid "Ecuador"
@@ -2918,10 +2987,16 @@ msgstr "Dirsekli Oklu Bağlayıcı"
 msgid "Elbow Connector"
 msgstr "Dirsekli Bağlayıcı"
 
+msgid "Embedded file"
+msgstr ""
+
 msgid "Emphasis"
 msgstr "Vurgu"
 
 msgid "Emphasis Mark"
+msgstr ""
+
+msgid "Emphasis mark"
 msgstr ""
 
 msgid "Empty Matrices"
@@ -3182,8 +3257,14 @@ msgstr "Üstel Seri"
 msgid "Export a copy to share (PDF, Word document)"
 msgstr "Paylaşmak için bir kopya dışa aktarın (PDF, Word belgesi)"
 
+msgid "Export copy"
+msgstr ""
+
 msgid "Export Page as PNG"
 msgstr "Sayfayı PNG Olarak Dışa Aktar"
+
+msgid "Export radio choices"
+msgstr ""
 
 msgid "Extend Selection"
 msgstr "Seçimi Genişlet"
@@ -3358,6 +3439,9 @@ msgstr "İlk Sütun"
 
 msgid "First line"
 msgstr "İlk satır"
+
+msgid "First line (characters)"
+msgstr ""
 
 msgid "First line:"
 msgstr "İlk satır:"
@@ -3782,6 +3866,9 @@ msgstr ""
 msgid "Hanging Indent"
 msgstr "Asılı Girinti"
 
+msgid "Hanging punctuation"
+msgstr ""
+
 msgid "Hardness:"
 msgstr ""
 
@@ -3851,6 +3938,9 @@ msgstr "Merhaba! Ben Nib, yazma asistanınız. İpuçları, kısayollar ve ara s
 msgid "Hidden bookmarks"
 msgstr "Gizli yer işaretleri"
 
+msgid "Hidden in web view"
+msgstr ""
+
 msgid "Hidden text is not shown unless you display it."
 msgstr ""
 
@@ -3902,8 +3992,17 @@ msgstr "Birleştirme\nAlanlarını Vurgula"
 msgid "Highlighter"
 msgstr "Vurgulayıcı"
 
+msgid "Highlighter off"
+msgstr ""
+
+msgid "Highlighter off: {error}"
+msgstr ""
+
 msgctxt "numerals"
 msgid "Hindi"
+msgstr ""
+
+msgid "Historical"
 msgstr ""
 
 msgid "History Brush Source"
@@ -4566,6 +4665,9 @@ msgstr "Sonrakiyle birlikte tut"
 msgid "Keeps the fonts and formatting of the copied text."
 msgstr "Kopyalanan metnin yazı tiplerini ve biçimlendirmesini korur."
 
+msgid "Kerning for fonts"
+msgstr ""
+
 msgid "Kerning for fonts:"
 msgstr "Yazı tipi aralık ayarı:"
 
@@ -4574,6 +4676,9 @@ msgstr "Klavye kısayolları:"
 
 msgid "Keys for this command:"
 msgstr "Bu komutun tuşları:"
+
+msgid "Kinsoku line breaking"
+msgstr ""
 
 msgid "Kuwait"
 msgstr "Kuveyt"
@@ -4705,6 +4810,9 @@ msgstr "İki Sol Köşeli Parantez"
 msgid "Left indent"
 msgstr "Sol girinti"
 
+msgid "Left indent (characters)"
+msgstr ""
+
 msgid "Left Margin"
 msgstr "Sol Kenar Boşluğu"
 
@@ -4813,6 +4921,9 @@ msgstr ""
 
 msgid "Liechtenstein"
 msgstr "Lihtenştayn"
+
+msgid "Ligatures"
+msgstr ""
 
 msgid "Light Variations"
 msgstr "Açık çeşitler"
@@ -4943,6 +5054,9 @@ msgstr "Öncekine Bağla"
 msgid "Link to:"
 msgstr "Bağlantı:"
 
+msgid "Linked style"
+msgstr ""
+
 msgid "Linked style (paragraph and character)"
 msgstr "Bağlantılı stil (paragraf ve karakter)"
 
@@ -4960,6 +5074,9 @@ msgstr "Liste Tanımı"
 
 msgid "List entries"
 msgstr "Liste girdileri"
+
+msgid "List item level"
+msgstr ""
 
 msgid "List Paragraph"
 msgstr "Liste Paragrafı"
@@ -5684,6 +5801,9 @@ msgstr ""
 msgid "No model credits were built into this copy."
 msgstr "Bu kopyaya model katkıları eklenmemiş."
 
+msgid "no name on the session bus"
+msgstr ""
+
 msgid "No new sources in that file"
 msgstr ""
 
@@ -6108,6 +6228,12 @@ msgstr "Sistemin dosya iletişim kutusu açılmadığında dosyayı WordCraft'ı
 msgid "Open path"
 msgstr ""
 
+msgid "Open With shows your system's list of apps to choose from. Save As saves a copy."
+msgstr ""
+
+msgid "Open With…"
+msgstr ""
+
 msgid "Open {app}"
 msgstr ""
 
@@ -6118,6 +6244,12 @@ msgid "OpenDocument Text (*.odt)"
 msgstr "OpenDocument Metni (*.odt)"
 
 msgid "OpenDocument Text Template (*.ott)"
+msgstr ""
+
+msgid "Opening embedded files isn't available on this system yet. Save a copy instead."
+msgstr ""
+
+msgid "Opening embedded files isn't available on this system yet. You can save a copy."
 msgstr ""
 
 msgid "Opening print dialog…"
@@ -6621,6 +6753,10 @@ msgstr "Artı Eşittir"
 msgid "Points and above"
 msgstr "punto ve üzeri"
 
+msgctxt "kerningThreshold"
+msgid "Points and above"
+msgstr ""
+
 msgid "Polish"
 msgstr "Lehçe"
 
@@ -6870,6 +7006,12 @@ msgstr "Dereceli Kök"
 msgid "Radicals"
 msgstr "Kökler"
 
+msgid "Radio choice"
+msgstr ""
+
+msgid "Radio choices will become locked labels in the Word copy."
+msgstr ""
+
 msgid "Raised/lowered"
 msgstr "Yükseltilmiş/alçaltılmış"
 
@@ -6944,6 +7086,15 @@ msgstr ""
 
 msgid "Recipients: {count}"
 msgstr "Alıcılar: {count}"
+
+msgid "Reclaim"
+msgstr ""
+
+msgid "Reclaim temporary save backups"
+msgstr ""
+
+msgid "Reclaim temporary save backups?"
+msgstr ""
 
 msgid "Recolor a one-color picture, such as an icon"
 msgstr "Simge gibi tek renkli bir resmi yeniden renklendir"
@@ -7362,6 +7513,9 @@ msgstr "İki Sağ Köşeli Parantez"
 msgid "Right indent"
 msgstr "Sağ girinti"
 
+msgid "Right indent (characters)"
+msgstr ""
+
 msgid "Right Margin"
 msgstr "Sağ Kenar Boşluğu"
 
@@ -7376,6 +7530,9 @@ msgstr "Sağdan Sola Bölüm"
 
 msgid "Right-to-Left Table"
 msgstr "Sağdan Sola Tablo"
+
+msgid "Right-to-left text"
+msgstr ""
 
 msgid "Right-to-Left Text Direction"
 msgstr "Sağdan Sola Metin Yönü"
@@ -7467,6 +7624,9 @@ msgstr "Başka bir biçimde kopya kaydedin. Yazdırma, herhangi bir görüntüle
 msgid "Save and Update"
 msgstr ""
 
+msgid "Save as ODT to keep the radio groups editable."
+msgstr ""
+
 msgid "Save as Word Template…"
 msgstr "Word şablonu olarak kaydet…"
 
@@ -7484,6 +7644,9 @@ msgstr "Otomatik Kaydet'i açmak için belgeyi kaydedin (yalnızca açtığını
 
 msgid "Save these pages as PDF…"
 msgstr "Bu sayfaları PDF olarak kaydet…"
+
+msgid "Saved {path}"
+msgstr ""
 
 msgid "Saved. Edits in the formatted view meant writing the Markdown out again, so its own layout wasn't kept."
 msgstr ""
@@ -8295,6 +8458,9 @@ msgstr "SmartArt Stilleri"
 msgid "Smooth scrolling and zooming, and menus and buttons that fade in. Off shows every change at once."
 msgstr "Yumuşak kaydırma ve yakınlaştırma ile menülerin ve düğmelerin yavaşça belirmesi. Kapalı seçildiğinde her değişiklik anında gösterilir."
 
+msgid "Snap to grid"
+msgstr ""
+
 msgid "Soft Edge"
 msgstr ""
 
@@ -8361,17 +8527,29 @@ msgstr "Boşluk"
 msgid "Space after"
 msgstr "Sonra boşluk"
 
+msgid "Space after (lines)"
+msgstr ""
+
 msgid "Space after: {pt} pt"
 msgstr "Sonra boşluk: {pt} pt"
 
 msgid "Space before"
 msgstr "Önce boşluk"
 
+msgid "Space before (lines)"
+msgstr ""
+
 msgid "Space before/after:"
 msgstr "Önce/sonra boşluk:"
 
 msgid "Space before: {pt} pt"
 msgstr "Önce boşluk: {pt} pt"
+
+msgid "Space between East Asian and Latin text"
+msgstr ""
+
+msgid "Space between East Asian text and numbers"
+msgstr ""
 
 msgid "Spacing (pt):"
 msgstr "Aralık (pt):"
@@ -8556,6 +8734,10 @@ msgstr "Stüdyo kapağı"
 msgid "Studio handbook"
 msgstr "Stüdyo el kitabı"
 
+msgctxt "template"
+msgid "Studio handbook"
+msgstr ""
+
 msgid "Studio handbook (sample)"
 msgstr ""
 
@@ -8702,6 +8884,9 @@ msgstr "Pencere\nDeğiştir"
 
 msgid "Switzerland"
 msgstr "İsviçre"
+
+msgid "Symbol font"
+msgstr ""
 
 msgid "Symbol…"
 msgstr ""
@@ -8863,6 +9048,9 @@ msgstr "Şablonlar ve Eklentiler"
 msgid "Templates you save in your templates folder show up here."
 msgstr "Şablon klasörünüze kaydettiğiniz şablonlar burada görünür."
 
+msgid "Text alignment"
+msgstr ""
+
 msgid "Text Box"
 msgstr "Metin Kutusu"
 
@@ -8886,6 +9074,9 @@ msgstr ""
 
 msgid "Text Effects"
 msgstr "Metin Efektleri"
+
+msgid "Text effects"
+msgstr ""
 
 msgid "Text Effects and Typography"
 msgstr "Metin Efektleri ve Tipografi"
@@ -8959,6 +9150,9 @@ msgstr "Tayca"
 msgid "That format doesn't keep everything, so the document is still open. Save it as a Word document (.docx) to go on."
 msgstr "Bu biçim her şeyi korumaz; bu yüzden belge açık kalır. Devam etmek için Word belgesi (.docx) olarak kaydedin."
 
+msgid "That is an open document. Choose another name for the embedded file."
+msgstr ""
+
 msgid "That password isn't right. Check it (passwords are case-sensitive) and try again."
 msgstr "Parola yanlış. Kontrol edip yeniden deneyin (parolalar büyük/küçük harfe duyarlıdır)."
 
@@ -8966,6 +9160,12 @@ msgid "That place is no longer in the document."
 msgstr ""
 
 msgid "The app"
+msgstr ""
+
+msgid "the app chooser reported an error"
+msgstr ""
+
+msgid "the app chooser's service stopped"
 msgstr ""
 
 msgid "The clipboard is empty."
@@ -8982,6 +9182,9 @@ msgstr "imleç bir tabloda değil"
 
 msgid "The date it is today"
 msgstr "Bugünün tarihi"
+
+msgid "The document changed. Choose Export again to confirm the current document."
+msgstr ""
 
 msgid "The document has no bookmarks yet."
 msgstr "Belgede henüz yer işareti yok."
@@ -9058,6 +9261,9 @@ msgstr ""
 msgid "The picture on the clipboard couldn't be read: {error}"
 msgstr ""
 
+msgid "the portal closed without answering"
+msgstr ""
+
 msgid "The preferences file held values {app} can't read for {paths}. Those settings are back to their defaults; the rest of your preferences loaded."
 msgstr ""
 
@@ -9069,6 +9275,9 @@ msgstr "Yazıcı, çift taraflı yazdırma ve yaprak başına sayfa sayısı o i
 
 msgid "The recipient-list field that fills each part of an address block and greeting line."
 msgstr "Adres bloğunun ve selamlama satırının her bölümünü dolduran alıcı listesi alanı."
+
+msgid "The selection changed before the embedded file could be saved. Select the object and try again."
+msgstr ""
 
 msgid "The spelling and grammar check is complete."
 msgstr ""
@@ -9213,6 +9422,15 @@ msgstr ""
 
 msgid "this item is already at the top level"
 msgstr "bu öğe zaten en üst düzeyde"
+
+msgid "This kind of file can only be saved, not opened from the document."
+msgstr ""
+
+msgid "This link is not a valid web or email address"
+msgstr ""
+
+msgid "This object holds {name}."
+msgstr ""
 
 msgid "This page"
 msgstr "Bu sayfa"
@@ -10066,6 +10284,9 @@ msgstr "{total} sayfadan {count} sayfa yazdırılacak"
 msgid "{count} of {total} recipients will be merged."
 msgstr "Birleştirilecek alıcılar: {count} / {total}."
 
+msgid "{count} previous versions kept beside your documents will be deleted permanently. The saved documents themselves are not touched."
+msgstr ""
+
 msgid "{c} of {n}{more}"
 msgstr ""
 
@@ -10171,6 +10392,9 @@ msgstr "{name}   {height} × {width} mm"
 msgid "{name}  {size} all"
 msgstr ""
 
+msgid "{name} (embedded)"
+msgstr ""
+
 msgid "{name} (missing)"
 msgstr ""
 
@@ -10197,6 +10421,9 @@ msgstr ""
 
 msgid "{name} wasn't found."
 msgstr "{name} bulunamadı."
+
+msgid "{n} characters"
+msgstr ""
 
 msgid "{n} cm"
 msgstr ""
@@ -10295,6 +10522,9 @@ msgstr ""
 
 msgid "{n} pt"
 msgstr "{n} pt"
+
+msgid "{n} pt and above"
+msgstr ""
 
 msgctxt "@plural"
 msgid "{n} reply"

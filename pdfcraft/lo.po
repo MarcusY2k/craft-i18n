@@ -37,6 +37,9 @@ msgstr " ໃນໜ້າ {p}"
 msgid " · password-protected"
 msgstr " · ປົກປ້ອງດ້ວຍລະຫັດຜ່ານ"
 
+msgid "(default)"
+msgstr ""
+
 msgid "(page {p})"
 msgstr ""
 
@@ -4760,6 +4763,9 @@ msgstr "ກຳລັງຊອກຫາຟອນຕ໌ເອກະສານ…"
 msgid "Finding fields… page {d} of {t}"
 msgstr ""
 
+msgid "Finding printers…"
+msgstr ""
+
 msgid "Finish composing text before applying this action."
 msgstr ""
 
@@ -8630,8 +8636,14 @@ msgstr "ພິມເສັ້ນຂອບໜ້າ"
 msgid "Print pages"
 msgstr ""
 
+msgid "Print preview image"
+msgstr ""
+
 msgid "Print production"
 msgstr "ຂະບວນການຜະລິດສິ່ງພິມ"
+
+msgid "Print settings"
+msgstr ""
 
 msgid "Print single-sided. Keep the sheets in order, cut at the marks, then stack the piles left to right, top to bottom."
 msgstr "ພິມໜ້າດຽວ. ຮັກສາລຳດັບແຜ່ນເຈ້ຍໄວ້, ຕັດຕາມຮອຍໝາຍ, ແລ້ວວາງຊ້ອນກອງເຈ້ຍຈາກຊ້າຍຫາຂວາ, ແຕ່ເທິງລົງລຸ່ມ."
@@ -10224,6 +10236,9 @@ msgstr "ເລືອກໄຟລ໌ທີ່ປົກປ້ອງດ້ວຍລ
 msgid "Select a placed signature first"
 msgstr "ເລືອກລາຍເຊັນທີ່ວາງໄວ້ກ່ອນ"
 
+msgid "Select a printer"
+msgstr ""
+
 msgid "Select a text box or an image first"
 msgstr "ເລືອກກ່ອງຂໍ້ຄວາມ ຫຼື ຮູບພາບກ່ອນ"
 
@@ -10531,6 +10546,9 @@ msgstr "ການໄລ່ລະດັບສີ"
 
 msgid "Shared Field Properties"
 msgstr "ຄຸນສົມບັດຊ່ອງຂໍ້ມູນຮ່ວມ"
+
+msgid "Sheet {p} of {n}"
+msgstr ""
 
 msgid "Sheet {s} of {n}"
 msgstr "ແຜ່ນ {s} ຈາກ {n}"

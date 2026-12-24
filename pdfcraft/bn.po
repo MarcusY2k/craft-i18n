@@ -37,6 +37,9 @@ msgstr " পৃষ্ঠা {p}-এ"
 msgid " · password-protected"
 msgstr " · পাসওয়ার্ড-সুরক্ষিত"
 
+msgid "(default)"
+msgstr ""
+
 msgid "(page {p})"
 msgstr ""
 
@@ -4764,6 +4767,9 @@ msgstr "নথির ফন্ট খোঁজা হচ্ছে…"
 msgid "Finding fields… page {d} of {t}"
 msgstr ""
 
+msgid "Finding printers…"
+msgstr ""
+
 msgid "Finish composing text before applying this action."
 msgstr ""
 
@@ -8634,8 +8640,14 @@ msgstr "পৃষ্ঠার সীমানা মুদ্রণ করুন
 msgid "Print pages"
 msgstr ""
 
+msgid "Print preview image"
+msgstr ""
+
 msgid "Print production"
 msgstr "মুদ্রণ উৎপাদন"
+
+msgid "Print settings"
+msgstr ""
 
 msgid "Print single-sided. Keep the sheets in order, cut at the marks, then stack the piles left to right, top to bottom."
 msgstr "এক পাশে ছাপুন। কাগজগুলো ক্রমে রাখুন, চিহ্ন বরাবর কাটুন, তারপর বাম থেকে ডানে ও ওপর থেকে নিচে স্তূপ সাজান।"
@@ -10228,6 +10240,9 @@ msgstr "আগে পাসওয়ার্ড-সুরক্ষিত ফা
 msgid "Select a placed signature first"
 msgstr ""
 
+msgid "Select a printer"
+msgstr ""
+
 msgid "Select a text box or an image first"
 msgstr ""
 
@@ -10535,6 +10550,9 @@ msgstr "শেডিং"
 
 msgid "Shared Field Properties"
 msgstr "ঘরের যৌথ বৈশিষ্ট্য"
+
+msgid "Sheet {p} of {n}"
+msgstr ""
 
 msgid "Sheet {s} of {n}"
 msgstr "{n}-এর মধ্যে শিট {s}"

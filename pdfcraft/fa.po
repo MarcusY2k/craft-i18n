@@ -37,6 +37,9 @@ msgstr " در صفحه {p}"
 msgid " · password-protected"
 msgstr " · محافظت‌شده با گذرواژه"
 
+msgid "(default)"
+msgstr ""
+
 msgid "(page {p})"
 msgstr ""
 
@@ -4764,6 +4767,9 @@ msgstr "یافتن قلم‌های سند…"
 msgid "Finding fields… page {d} of {t}"
 msgstr ""
 
+msgid "Finding printers…"
+msgstr ""
+
 msgid "Finish composing text before applying this action."
 msgstr ""
 
@@ -8634,8 +8640,14 @@ msgstr "چاپ حاشیه صفحه"
 msgid "Print pages"
 msgstr ""
 
+msgid "Print preview image"
+msgstr ""
+
 msgid "Print production"
 msgstr "تولید چاپ"
+
+msgid "Print settings"
+msgstr ""
 
 msgid "Print single-sided. Keep the sheets in order, cut at the marks, then stack the piles left to right, top to bottom."
 msgstr "یکرو چاپ کنید. برگه‌ها را به ترتیب نگه دارید، روی علامت‌ها ببرید، سپس دسته‌ها را از چپ به راست و از بالا به پایین روی هم بگذارید."
@@ -10228,6 +10240,9 @@ msgstr "نخست یک فایل محافظت‌شده با گذرواژه انت�
 msgid "Select a placed signature first"
 msgstr "ابتدا یک امضای درج‌شده را انتخاب کن"
 
+msgid "Select a printer"
+msgstr ""
+
 msgid "Select a text box or an image first"
 msgstr ""
 
@@ -10535,6 +10550,9 @@ msgstr "سایه زنی‌ها"
 
 msgid "Shared Field Properties"
 msgstr "ویژگی‌های مشترک فیلد‌ها"
+
+msgid "Sheet {p} of {n}"
+msgstr ""
 
 msgid "Sheet {s} of {n}"
 msgstr "برگ {s} از {n}"

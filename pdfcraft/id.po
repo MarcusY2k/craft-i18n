@@ -37,6 +37,9 @@ msgstr " di halaman {p}"
 msgid " · password-protected"
 msgstr " · dilindungi kata sandi"
 
+msgid "(default)"
+msgstr ""
+
 msgid "(page {p})"
 msgstr ""
 
@@ -4760,6 +4763,9 @@ msgstr "Mencari font dokumen…"
 msgid "Finding fields… page {d} of {t}"
 msgstr ""
 
+msgid "Finding printers…"
+msgstr ""
+
 msgid "Finish composing text before applying this action."
 msgstr ""
 
@@ -8630,8 +8636,14 @@ msgstr "Cetak bingkai halaman"
 msgid "Print pages"
 msgstr ""
 
+msgid "Print preview image"
+msgstr ""
+
 msgid "Print production"
 msgstr "Produksi cetak"
+
+msgid "Print settings"
+msgstr ""
 
 msgid "Print single-sided. Keep the sheets in order, cut at the marks, then stack the piles left to right, top to bottom."
 msgstr "Cetak satu sisi. Pertahankan urutan lembarnya, potong pada tanda, lalu tumpuk tumpukan dari kiri ke kanan, dari atas ke bawah."
@@ -10224,6 +10236,9 @@ msgstr "Pilih file terlindungi kata sandi terlebih dahulu"
 msgid "Select a placed signature first"
 msgstr "Pilih tanda tangan yang sudah ditempatkan terlebih dahulu"
 
+msgid "Select a printer"
+msgstr ""
+
 msgid "Select a text box or an image first"
 msgstr "Pilih kotak teks atau gambar terlebih dahulu"
 
@@ -10531,6 +10546,9 @@ msgstr "Pembayangan"
 
 msgid "Shared Field Properties"
 msgstr "Properti Kolom Bersama"
+
+msgid "Sheet {p} of {n}"
+msgstr ""
 
 msgid "Sheet {s} of {n}"
 msgstr "Lembar {s} dari {n}"

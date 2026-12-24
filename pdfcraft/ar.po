@@ -38,6 +38,9 @@ msgstr " في الصفحة {p}"
 msgid " · password-protected"
 msgstr " · محمي بكلمة مرور"
 
+msgid "(default)"
+msgstr ""
+
 #, fuzzy
 msgid "(page {p})"
 msgstr "(صفحة {p})"
@@ -5043,6 +5046,9 @@ msgstr "جارٍ البحث عن خطوط المستند…"
 msgid "Finding fields… page {d} of {t}"
 msgstr "جارٍ البحث عن الحقول… الصفحة {d} من {t}"
 
+msgid "Finding printers…"
+msgstr ""
+
 msgid "Finish composing text before applying this action."
 msgstr "أكمل إدخال النص قبل تنفيذ هذا الإجراء."
 
@@ -9138,8 +9144,14 @@ msgstr "طباعة حد الصفحة"
 msgid "Print pages"
 msgstr "طباعة الصفحات"
 
+msgid "Print preview image"
+msgstr ""
+
 msgid "Print production"
 msgstr "إنتاج الطباعة"
+
+msgid "Print settings"
+msgstr ""
 
 msgid "Print single-sided. Keep the sheets in order, cut at the marks, then stack the piles left to right, top to bottom."
 msgstr "اطبع على وجه واحد. أبقِ الأوراق بترتيبها، وقص عند العلامات، ثم كدّس الرزم من اليسار إلى اليمين ومن الأعلى إلى الأسفل."
@@ -10788,6 +10800,9 @@ msgstr "حدد أولًا ملفًا محميًا بكلمة مرور"
 msgid "Select a placed signature first"
 msgstr "حدّد توقيعًا موضوعًا أولًا"
 
+msgid "Select a printer"
+msgstr ""
+
 msgid "Select a text box or an image first"
 msgstr "حدد أولًا مربع نص أو صورة"
 
@@ -11106,6 +11121,9 @@ msgstr "التظليلات"
 
 msgid "Shared Field Properties"
 msgstr "خصائص الحقول المشتركة"
+
+msgid "Sheet {p} of {n}"
+msgstr ""
 
 msgid "Sheet {s} of {n}"
 msgstr "الورقة {s} من {n}"

@@ -432,6 +432,9 @@ msgstr "Endereço:"
 msgid "Address\nBlock"
 msgstr "Bloco de\nendereço"
 
+msgid "Adjust right indent for document grid"
+msgstr ""
+
 msgid "Adjust spaces when pasting after punctuation"
 msgstr ""
 
@@ -856,6 +859,12 @@ msgstr "Automático segue o idioma do seu sistema. Menus e comandos mudam; seus 
 msgid "Automatic numbered lists"
 msgstr "Listas numeradas automáticas"
 
+msgid "Automatic space after"
+msgstr ""
+
+msgid "Automatic space before"
+msgstr ""
+
 msgid "Automatic Table 1 (3 levels)"
 msgstr "Tabela automática 1 (3 níveis)"
 
@@ -1156,6 +1165,9 @@ msgstr "Colchetes com separadores"
 msgid "Brazil"
 msgstr "Brasil"
 
+msgid "Break Latin words at line end"
+msgstr ""
+
 msgid "Breaks"
 msgstr "Quebras"
 
@@ -1450,6 +1462,9 @@ msgstr "Os capítulos começam em:"
 msgid "Character Border"
 msgstr "Borda de caractere"
 
+msgid "Character border"
+msgstr ""
+
 msgid "Character code:"
 msgstr "Código do caractere:"
 
@@ -1543,6 +1558,9 @@ msgstr "Verificar ortografia ao digitar"
 msgid "Check spelling as you type"
 msgstr "Verificar a ortografia enquanto você digita"
 
+msgid "Check your browser for the font download page."
+msgstr ""
+
 msgid "Check\nAccessibility"
 msgstr "Verificar\nacessibilidade"
 
@@ -1591,6 +1609,9 @@ msgstr "Escolha um atalho"
 msgid "Choose a workspace"
 msgstr ""
 
+msgid "Choose an app to open the file with."
+msgstr ""
+
 msgid "Choose date"
 msgstr ""
 
@@ -1602,6 +1623,9 @@ msgstr "Escolher item da lista"
 
 msgid "Choose the sheet that holds the recipients."
 msgstr "Escolha a planilha que contém os destinatários."
+
+msgid "Circle above"
+msgstr ""
 
 msgid "Circle area from its radius"
 msgstr "Área do círculo a partir do seu raio"
@@ -1798,6 +1822,9 @@ msgstr "Combinar documentos"
 msgid "Combo Box Content Control"
 msgstr "Controle de conteúdo de caixa de combinação"
 
+msgid "Comma above"
+msgstr ""
+
 msgid "Commands"
 msgstr "Comandos"
 
@@ -1870,8 +1897,17 @@ msgstr "Configurações de comparação"
 msgid "Completed"
 msgstr ""
 
+msgid "Complex script"
+msgstr ""
+
+msgid "Complex-script language"
+msgstr ""
+
 msgid "Compress Pictures"
 msgstr "Compactar imagens"
+
+msgid "Compress punctuation at line start"
+msgstr ""
 
 msgid "Compress punctuation at the start of a line"
 msgstr "Comprimir a pontuação no início da linha"
@@ -1917,6 +1953,9 @@ msgid "Context"
 msgstr "Contexto"
 
 msgid "Context Menu"
+msgstr ""
+
+msgid "Contextual"
 msgstr ""
 
 msgid "Contextual Tabs"
@@ -2057,6 +2096,9 @@ msgstr "Não foi possível instalar: {error}"
 msgid "Couldn't listen on 127.0.0.1:{port}: {error}"
 msgstr ""
 
+msgid "Couldn't make a copy to open: {error}"
+msgstr ""
+
 msgid "Couldn't make WordCraft the default: {error}"
 msgstr "Não foi possível tornar o WordCraft o aplicativo padrão: {error}"
 
@@ -2074,6 +2116,9 @@ msgstr ""
 
 msgid "Couldn't save {name}, so it is still open and nothing was lost: {error}"
 msgstr "Não foi possível salvar {name}, portanto ele continua aberto e nada foi perdido: {error}"
+
+msgid "Couldn't show the app chooser ({error}). Use Save As instead."
+msgstr ""
 
 msgid "Couldn't turn on downloading: {error}"
 msgstr "Não foi possível ativar o download: {error}"
@@ -2531,6 +2576,9 @@ msgstr "Descartar…"
 msgid "Discord community"
 msgstr "Comunidade do Discord"
 
+msgid "Discretionary"
+msgstr ""
+
 msgid "Display for Review"
 msgstr "Exibir para revisão"
 
@@ -2651,6 +2699,9 @@ msgstr "Não adicionar espaço entre parágrafos do mesmo estilo"
 msgid "Don't capitalize after:"
 msgstr "Não colocar maiúscula depois de:"
 
+msgid "Don't check spelling or grammar"
+msgstr ""
+
 msgid "Don't hyphenate"
 msgstr "Não hifenizar"
 
@@ -2667,6 +2718,12 @@ msgid "Don't show me this tip again"
 msgstr "Não mostrar esta dica novamente"
 
 msgid "Don't show this again"
+msgstr ""
+
+msgid "Dot above"
+msgstr ""
+
+msgid "Dot below"
 msgstr ""
 
 msgid "Dot dash"
@@ -2756,6 +2813,9 @@ msgstr "O download está desativado. Clicar em “Adicionar um idioma…” ou �
 msgid "Downloading the {language} dictionary…"
 msgstr "Baixando o dicionário de {language}…"
 
+msgid "Downloading {name}"
+msgstr ""
+
 msgid "Downloading…"
 msgstr "Baixando…"
 
@@ -2829,6 +2889,15 @@ msgid "East"
 msgstr "Leste"
 
 msgid "East Asian"
+msgstr ""
+
+msgid "East Asian language"
+msgstr ""
+
+msgid "East Asian theme font"
+msgstr ""
+
+msgid "East Asian typography"
 msgstr ""
 
 msgid "Ecuador"
@@ -2918,11 +2987,17 @@ msgstr "Conector angular com seta"
 msgid "Elbow Connector"
 msgstr "Conector angular"
 
+msgid "Embedded file"
+msgstr ""
+
 msgid "Emphasis"
 msgstr "Ênfase"
 
 msgid "Emphasis Mark"
 msgstr "Marca de ênfase"
+
+msgid "Emphasis mark"
+msgstr ""
 
 msgid "Empty Matrices"
 msgstr "Matrizes vazias"
@@ -3182,8 +3257,14 @@ msgstr "Série exponencial"
 msgid "Export a copy to share (PDF, Word document)"
 msgstr "Exporte uma cópia para compartilhar (PDF, documento Word)"
 
+msgid "Export copy"
+msgstr ""
+
 msgid "Export Page as PNG"
 msgstr "Exportar página como PNG"
+
+msgid "Export radio choices"
+msgstr ""
 
 msgid "Extend Selection"
 msgstr "Expandir seleção"
@@ -3358,6 +3439,9 @@ msgstr "Primeira coluna"
 
 msgid "First line"
 msgstr "Primeira linha"
+
+msgid "First line (characters)"
+msgstr ""
 
 msgid "First line:"
 msgstr "Primeira linha:"
@@ -3782,6 +3866,9 @@ msgstr ""
 msgid "Hanging Indent"
 msgstr "Recuo deslocado"
 
+msgid "Hanging punctuation"
+msgstr ""
+
 msgid "Hardness:"
 msgstr ""
 
@@ -3851,6 +3938,9 @@ msgstr "Oi! Eu sou o Nib, seu assistente de escrita. Ofereço dicas, atalhos e, 
 msgid "Hidden bookmarks"
 msgstr "Indicadores ocultos"
 
+msgid "Hidden in web view"
+msgstr ""
+
 msgid "Hidden text is not shown unless you display it."
 msgstr ""
 
@@ -3902,9 +3992,18 @@ msgstr "Realçar campos\nde mesclagem"
 msgid "Highlighter"
 msgstr "Marca-texto"
 
+msgid "Highlighter off"
+msgstr ""
+
+msgid "Highlighter off: {error}"
+msgstr ""
+
 msgctxt "numerals"
 msgid "Hindi"
 msgstr "Hindi"
+
+msgid "Historical"
+msgstr ""
 
 msgid "History Brush Source"
 msgstr ""
@@ -4566,6 +4665,9 @@ msgstr "Manter com o próximo"
 msgid "Keeps the fonts and formatting of the copied text."
 msgstr "Mantém as fontes e a formatação do texto copiado."
 
+msgid "Kerning for fonts"
+msgstr ""
+
 msgid "Kerning for fonts:"
 msgstr "Kerning para fontes:"
 
@@ -4574,6 +4676,9 @@ msgstr "Atalhos de teclado:"
 
 msgid "Keys for this command:"
 msgstr "Teclas deste comando:"
+
+msgid "Kinsoku line breaking"
+msgstr ""
 
 msgid "Kuwait"
 msgstr "Kuwait"
@@ -4705,6 +4810,9 @@ msgstr "Colchete esquerdo duplo"
 msgid "Left indent"
 msgstr "Recuo à esquerda"
 
+msgid "Left indent (characters)"
+msgstr ""
+
 msgid "Left Margin"
 msgstr "Margem esquerda"
 
@@ -4813,6 +4921,9 @@ msgstr ""
 
 msgid "Liechtenstein"
 msgstr "Liechtenstein"
+
+msgid "Ligatures"
+msgstr ""
 
 msgid "Light Variations"
 msgstr "Variações claras"
@@ -4943,6 +5054,9 @@ msgstr "Vincular ao anterior"
 msgid "Link to:"
 msgstr "Vincular a:"
 
+msgid "Linked style"
+msgstr ""
+
 msgid "Linked style (paragraph and character)"
 msgstr "Estilo vinculado (parágrafo e caractere)"
 
@@ -4960,6 +5074,9 @@ msgstr "Definição da lista"
 
 msgid "List entries"
 msgstr "Itens da lista"
+
+msgid "List item level"
+msgstr ""
 
 msgid "List Paragraph"
 msgstr "Parágrafo de lista"
@@ -5684,6 +5801,9 @@ msgstr ""
 msgid "No model credits were built into this copy."
 msgstr "Nenhum crédito de modelos foi compilado nesta cópia."
 
+msgid "no name on the session bus"
+msgstr ""
+
 msgid "No new sources in that file"
 msgstr "Nenhuma nova fonte bibliográfica nesse arquivo"
 
@@ -6108,6 +6228,12 @@ msgstr "Abra um arquivo com o navegador próprio do WordCraft quando a caixa de 
 msgid "Open path"
 msgstr ""
 
+msgid "Open With shows your system's list of apps to choose from. Save As saves a copy."
+msgstr ""
+
+msgid "Open With…"
+msgstr ""
+
 msgid "Open {app}"
 msgstr ""
 
@@ -6119,6 +6245,12 @@ msgstr "Texto OpenDocument (*.odt)"
 
 msgid "OpenDocument Text Template (*.ott)"
 msgstr "Modelo de texto OpenDocument (*.ott)"
+
+msgid "Opening embedded files isn't available on this system yet. Save a copy instead."
+msgstr ""
+
+msgid "Opening embedded files isn't available on this system yet. You can save a copy."
+msgstr ""
 
 msgid "Opening print dialog…"
 msgstr "Abrindo a caixa de diálogo de impressão…"
@@ -6621,6 +6753,10 @@ msgstr "Mais igual"
 msgid "Points and above"
 msgstr "pontos ou mais"
 
+msgctxt "kerningThreshold"
+msgid "Points and above"
+msgstr ""
+
 msgid "Polish"
 msgstr "Polonês"
 
@@ -6870,6 +7006,12 @@ msgstr "Radical com índice"
 msgid "Radicals"
 msgstr "Radicais"
 
+msgid "Radio choice"
+msgstr ""
+
+msgid "Radio choices will become locked labels in the Word copy."
+msgstr ""
+
 msgid "Raised/lowered"
 msgstr "Elevado/rebaixado"
 
@@ -6944,6 +7086,15 @@ msgstr ""
 
 msgid "Recipients: {count}"
 msgstr "Destinatários: {count}"
+
+msgid "Reclaim"
+msgstr ""
+
+msgid "Reclaim temporary save backups"
+msgstr ""
+
+msgid "Reclaim temporary save backups?"
+msgstr ""
 
 msgid "Recolor a one-color picture, such as an icon"
 msgstr "Mudar a cor de uma imagem de uma só cor, como um ícone"
@@ -7362,6 +7513,9 @@ msgstr "Colchete direito duplo"
 msgid "Right indent"
 msgstr "Recuo à direita"
 
+msgid "Right indent (characters)"
+msgstr ""
+
 msgid "Right Margin"
 msgstr "Margem direita"
 
@@ -7376,6 +7530,9 @@ msgstr "Seção da direita para a esquerda"
 
 msgid "Right-to-Left Table"
 msgstr "Tabela da direita para a esquerda"
+
+msgid "Right-to-left text"
+msgstr ""
 
 msgid "Right-to-Left Text Direction"
 msgstr "Direção do texto da direita para a esquerda"
@@ -7467,6 +7624,9 @@ msgstr "Salve uma cópia em outro formato. A impressão passa por um PDF que voc
 msgid "Save and Update"
 msgstr ""
 
+msgid "Save as ODT to keep the radio groups editable."
+msgstr ""
+
 msgid "Save as Word Template…"
 msgstr "Salvar como modelo do Word…"
 
@@ -7484,6 +7644,9 @@ msgstr "Salve o documento para ativar o salvamento automático (um arquivo que v
 
 msgid "Save these pages as PDF…"
 msgstr "Salvar estas páginas como PDF…"
+
+msgid "Saved {path}"
+msgstr ""
 
 msgid "Saved. Edits in the formatted view meant writing the Markdown out again, so its own layout wasn't kept."
 msgstr ""
@@ -8295,6 +8458,9 @@ msgstr "Estilos de SmartArt"
 msgid "Smooth scrolling and zooming, and menus and buttons that fade in. Off shows every change at once."
 msgstr "Rolagem e zoom suaves, e menus e botões que aparecem gradualmente. Com “Desativado”, cada alteração é mostrada de imediato."
 
+msgid "Snap to grid"
+msgstr ""
+
 msgid "Soft Edge"
 msgstr "Borda suave"
 
@@ -8361,17 +8527,29 @@ msgstr "Espaço"
 msgid "Space after"
 msgstr "Espaço depois"
 
+msgid "Space after (lines)"
+msgstr ""
+
 msgid "Space after: {pt} pt"
 msgstr "Espaço depois: {pt} pt"
 
 msgid "Space before"
 msgstr "Espaço antes"
 
+msgid "Space before (lines)"
+msgstr ""
+
 msgid "Space before/after:"
 msgstr "Espaço antes/depois:"
 
 msgid "Space before: {pt} pt"
 msgstr "Espaço antes: {pt} pt"
+
+msgid "Space between East Asian and Latin text"
+msgstr ""
+
+msgid "Space between East Asian text and numbers"
+msgstr ""
 
 msgid "Spacing (pt):"
 msgstr "Espaçamento (pt):"
@@ -8556,6 +8734,10 @@ msgstr "Capa do Studio"
 msgid "Studio handbook"
 msgstr "Manual do Studio"
 
+msgctxt "template"
+msgid "Studio handbook"
+msgstr ""
+
 msgid "Studio handbook (sample)"
 msgstr ""
 
@@ -8702,6 +8884,9 @@ msgstr "Alternar\njanelas"
 
 msgid "Switzerland"
 msgstr "Suíça"
+
+msgid "Symbol font"
+msgstr ""
 
 msgid "Symbol…"
 msgstr ""
@@ -8863,6 +9048,9 @@ msgstr "Modelos e suplementos"
 msgid "Templates you save in your templates folder show up here."
 msgstr "Os modelos que você salvar na sua pasta de modelos aparecem aqui."
 
+msgid "Text alignment"
+msgstr ""
+
 msgid "Text Box"
 msgstr "Caixa de texto"
 
@@ -8886,6 +9074,9 @@ msgstr ""
 
 msgid "Text Effects"
 msgstr "Efeitos de texto"
+
+msgid "Text effects"
+msgstr ""
 
 msgid "Text Effects and Typography"
 msgstr "Efeitos de texto e tipografia"
@@ -8959,6 +9150,9 @@ msgstr "Tailandês"
 msgid "That format doesn't keep everything, so the document is still open. Save it as a Word document (.docx) to go on."
 msgstr "Esse formato não preserva tudo, então o documento continua aberto. Salve-o como documento do Word (.docx) para continuar."
 
+msgid "That is an open document. Choose another name for the embedded file."
+msgstr ""
+
 msgid "That password isn't right. Check it (passwords are case-sensitive) and try again."
 msgstr "A senha está incorreta. Verifique-a (as senhas diferenciam maiúsculas de minúsculas) e tente novamente."
 
@@ -8966,6 +9160,12 @@ msgid "That place is no longer in the document."
 msgstr ""
 
 msgid "The app"
+msgstr ""
+
+msgid "the app chooser reported an error"
+msgstr ""
+
+msgid "the app chooser's service stopped"
 msgstr ""
 
 msgid "The clipboard is empty."
@@ -8982,6 +9182,9 @@ msgstr "o cursor não está em uma tabela"
 
 msgid "The date it is today"
 msgstr "A data de hoje"
+
+msgid "The document changed. Choose Export again to confirm the current document."
+msgstr ""
 
 msgid "The document has no bookmarks yet."
 msgstr "O documento ainda não tem indicadores."
@@ -9058,6 +9261,9 @@ msgstr ""
 msgid "The picture on the clipboard couldn't be read: {error}"
 msgstr ""
 
+msgid "the portal closed without answering"
+msgstr ""
+
 msgid "The preferences file held values {app} can't read for {paths}. Those settings are back to their defaults; the rest of your preferences loaded."
 msgstr ""
 
@@ -9069,6 +9275,9 @@ msgstr "A impressora, a impressão frente e verso e as páginas por folha são e
 
 msgid "The recipient-list field that fills each part of an address block and greeting line."
 msgstr "O campo da lista de destinatários que preenche cada parte do bloco de endereço e da linha de saudação."
+
+msgid "The selection changed before the embedded file could be saved. Select the object and try again."
+msgstr ""
 
 msgid "The spelling and grammar check is complete."
 msgstr "A verificação ortográfica e gramatical está concluída."
@@ -9213,6 +9422,15 @@ msgstr ""
 
 msgid "this item is already at the top level"
 msgstr "este item já está no nível superior"
+
+msgid "This kind of file can only be saved, not opened from the document."
+msgstr ""
+
+msgid "This link is not a valid web or email address"
+msgstr ""
+
+msgid "This object holds {name}."
+msgstr ""
 
 msgid "This page"
 msgstr "Esta página"
@@ -10066,6 +10284,9 @@ msgstr "{count} de {total} páginas serão impressas"
 msgid "{count} of {total} recipients will be merged."
 msgstr "{count} de {total} destinatários serão mesclados."
 
+msgid "{count} previous versions kept beside your documents will be deleted permanently. The saved documents themselves are not touched."
+msgstr ""
+
 msgid "{c} of {n}{more}"
 msgstr ""
 
@@ -10171,6 +10392,9 @@ msgstr "{name}   {height} × {width} mm"
 msgid "{name}  {size} all"
 msgstr ""
 
+msgid "{name} (embedded)"
+msgstr ""
+
 msgid "{name} (missing)"
 msgstr ""
 
@@ -10197,6 +10421,9 @@ msgstr ""
 
 msgid "{name} wasn't found."
 msgstr "{name} não foi encontrado."
+
+msgid "{n} characters"
+msgstr ""
 
 msgid "{n} cm"
 msgstr ""
@@ -10299,6 +10526,9 @@ msgstr ""
 
 msgid "{n} pt"
 msgstr "{n} pt"
+
+msgid "{n} pt and above"
+msgstr ""
 
 #, fuzzy
 msgctxt "@plural"

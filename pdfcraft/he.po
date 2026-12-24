@@ -37,6 +37,9 @@ msgstr " בעמוד {p}"
 msgid " · password-protected"
 msgstr " · מוגן בסיסמה"
 
+msgid "(default)"
+msgstr ""
+
 msgid "(page {p})"
 msgstr ""
 
@@ -4768,6 +4771,9 @@ msgstr "מחפש גופנים במסמך…"
 msgid "Finding fields… page {d} of {t}"
 msgstr ""
 
+msgid "Finding printers…"
+msgstr ""
+
 msgid "Finish composing text before applying this action."
 msgstr ""
 
@@ -8647,8 +8653,14 @@ msgstr "הדפסת גבול העמוד"
 msgid "Print pages"
 msgstr ""
 
+msgid "Print preview image"
+msgstr ""
+
 msgid "Print production"
 msgstr "הפקה לדפוס"
+
+msgid "Print settings"
+msgstr ""
 
 msgid "Print single-sided. Keep the sheets in order, cut at the marks, then stack the piles left to right, top to bottom."
 msgstr "יש להדפיס חד־צדדית. יש לשמור על סדר הגיליונות, לחתוך בסימונים ואז לערום את הערימות משמאל לימין ומלמעלה למטה."
@@ -10242,6 +10254,9 @@ msgstr "יש לבחור תחילה קובץ המוגן בסיסמה"
 msgid "Select a placed signature first"
 msgstr ""
 
+msgid "Select a printer"
+msgstr ""
+
 msgid "Select a text box or an image first"
 msgstr ""
 
@@ -10549,6 +10564,9 @@ msgstr "הצללות"
 
 msgid "Shared Field Properties"
 msgstr "מאפייני שדה משותפים"
+
+msgid "Sheet {p} of {n}"
+msgstr ""
 
 msgid "Sheet {s} of {n}"
 msgstr "גיליון {s} מתוך {n}"

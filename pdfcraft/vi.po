@@ -37,6 +37,9 @@ msgstr " trên trang {p}"
 msgid " · password-protected"
 msgstr " · được bảo vệ bằng mật khẩu"
 
+msgid "(default)"
+msgstr ""
+
 msgid "(page {p})"
 msgstr ""
 
@@ -4760,6 +4763,9 @@ msgstr "Đang tìm phông chữ của tài liệu…"
 msgid "Finding fields… page {d} of {t}"
 msgstr "Đang tìm trường… trang {d} trên {t}"
 
+msgid "Finding printers…"
+msgstr ""
+
 msgid "Finish composing text before applying this action."
 msgstr ""
 
@@ -8630,8 +8636,14 @@ msgstr "In viền trang"
 msgid "Print pages"
 msgstr ""
 
+msgid "Print preview image"
+msgstr ""
+
 msgid "Print production"
 msgstr "Sản xuất in ấn"
+
+msgid "Print settings"
+msgstr ""
 
 msgid "Print single-sided. Keep the sheets in order, cut at the marks, then stack the piles left to right, top to bottom."
 msgstr "In một mặt. Giữ các tờ theo thứ tự, cắt theo các dấu, rồi xếp các chồng từ trái sang phải, từ trên xuống dưới."
@@ -10224,6 +10236,9 @@ msgstr "Hãy chọn một tệp được bảo vệ bằng mật khẩu trước
 msgid "Select a placed signature first"
 msgstr "Trước tiên, hãy chọn chữ ký đã đặt"
 
+msgid "Select a printer"
+msgstr ""
+
 msgid "Select a text box or an image first"
 msgstr "Hãy chọn một khung văn bản hoặc hình ảnh trước"
 
@@ -10531,6 +10546,9 @@ msgstr "Chuyển sắc"
 
 msgid "Shared Field Properties"
 msgstr "Thuộc tính trường dùng chung"
+
+msgid "Sheet {p} of {n}"
+msgstr ""
 
 msgid "Sheet {s} of {n}"
 msgstr "Tờ {s} trên {n}"

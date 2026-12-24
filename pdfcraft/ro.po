@@ -37,6 +37,9 @@ msgstr " pe pagina {p}"
 msgid " · password-protected"
 msgstr " · protejat cu parolă"
 
+msgid "(default)"
+msgstr ""
+
 msgid "(page {p})"
 msgstr ""
 
@@ -4768,6 +4771,9 @@ msgstr "Se caută fonturile documentului…"
 msgid "Finding fields… page {d} of {t}"
 msgstr ""
 
+msgid "Finding printers…"
+msgstr ""
+
 msgid "Finish composing text before applying this action."
 msgstr ""
 
@@ -8638,8 +8644,14 @@ msgstr "Imprimare chenar pagină"
 msgid "Print pages"
 msgstr ""
 
+msgid "Print preview image"
+msgstr ""
+
 msgid "Print production"
 msgstr "Producție tipografică"
+
+msgid "Print settings"
+msgstr ""
 
 msgid "Print single-sided. Keep the sheets in order, cut at the marks, then stack the piles left to right, top to bottom."
 msgstr "Imprimați pe o singură față. Păstrați foile în ordine, tăiați la semne, apoi stivuiți teancurile de la stânga la dreapta, de sus în jos."
@@ -10232,6 +10244,9 @@ msgstr "Selectați întâi un fișier protejat cu parolă"
 msgid "Select a placed signature first"
 msgstr "Selectează mai întâi o semnătură plasată"
 
+msgid "Select a printer"
+msgstr ""
+
 msgid "Select a text box or an image first"
 msgstr "Selectați întâi o casetă text sau o imagine"
 
@@ -10539,6 +10554,9 @@ msgstr "Umbriri"
 
 msgid "Shared Field Properties"
 msgstr "Proprietăți comune ale câmpurilor"
+
+msgid "Sheet {p} of {n}"
+msgstr ""
 
 msgid "Sheet {s} of {n}"
 msgstr "Foaia {s} din {n}"

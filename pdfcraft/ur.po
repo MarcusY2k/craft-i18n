@@ -37,6 +37,9 @@ msgstr " صفحہ {p} پر"
 msgid " · password-protected"
 msgstr " · پاس ورڈ سے محفوظ"
 
+msgid "(default)"
+msgstr ""
+
 msgid "(page {p})"
 msgstr ""
 
@@ -4764,6 +4767,9 @@ msgstr "دستاویز کے فونٹ تلاش کیے جا رہے ہیں…"
 msgid "Finding fields… page {d} of {t}"
 msgstr ""
 
+msgid "Finding printers…"
+msgstr ""
+
 msgid "Finish composing text before applying this action."
 msgstr ""
 
@@ -8634,8 +8640,14 @@ msgstr "صفحے کی سرحد چھاپیں"
 msgid "Print pages"
 msgstr ""
 
+msgid "Print preview image"
+msgstr ""
+
 msgid "Print production"
 msgstr "پرنٹ کی تیاری"
+
+msgid "Print settings"
+msgstr ""
 
 msgid "Print single-sided. Keep the sheets in order, cut at the marks, then stack the piles left to right, top to bottom."
 msgstr "ایک طرف چھاپیں۔ کاغذ ترتیب میں رکھیں، نشانوں پر کاٹیں، پھر ڈھیر بائیں سے دائیں اور اوپر سے نیچے لگائیں۔"
@@ -10228,6 +10240,9 @@ msgstr "پہلے پاس ورڈ سے محفوظ فائل منتخب کریں"
 msgid "Select a placed signature first"
 msgstr ""
 
+msgid "Select a printer"
+msgstr ""
+
 msgid "Select a text box or an image first"
 msgstr ""
 
@@ -10535,6 +10550,9 @@ msgstr "شیڈنگ"
 
 msgid "Shared Field Properties"
 msgstr "خانوں کی مشترکہ خصوصیات"
+
+msgid "Sheet {p} of {n}"
+msgstr ""
 
 msgid "Sheet {s} of {n}"
 msgstr "{n} میں سے شیٹ {s}"

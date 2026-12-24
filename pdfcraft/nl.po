@@ -37,6 +37,9 @@ msgstr " op pagina {p}"
 msgid " · password-protected"
 msgstr " · met wachtwoord beveiligd"
 
+msgid "(default)"
+msgstr ""
+
 msgid "(page {p})"
 msgstr ""
 
@@ -4764,6 +4767,9 @@ msgstr "Lettertypen van het document zoeken…"
 msgid "Finding fields… page {d} of {t}"
 msgstr ""
 
+msgid "Finding printers…"
+msgstr ""
+
 msgid "Finish composing text before applying this action."
 msgstr ""
 
@@ -8634,8 +8640,14 @@ msgstr "Paginarand afdrukken"
 msgid "Print pages"
 msgstr ""
 
+msgid "Print preview image"
+msgstr ""
+
 msgid "Print production"
 msgstr "Drukwerkvoorbereiding"
+
+msgid "Print settings"
+msgstr ""
 
 msgid "Print single-sided. Keep the sheets in order, cut at the marks, then stack the piles left to right, top to bottom."
 msgstr "Druk enkelzijdig af. Houd de vellen op volgorde, knip bij de markeringen en stapel de stapels daarna van links naar rechts, van boven naar beneden."
@@ -10228,6 +10240,9 @@ msgstr "Kies eerst een met een wachtwoord beveiligd bestand"
 msgid "Select a placed signature first"
 msgstr ""
 
+msgid "Select a printer"
+msgstr ""
+
 msgid "Select a text box or an image first"
 msgstr ""
 
@@ -10535,6 +10550,9 @@ msgstr "Kleurverlopen"
 
 msgid "Shared Field Properties"
 msgstr "Gedeelde veldeigenschappen"
+
+msgid "Sheet {p} of {n}"
+msgstr ""
 
 msgid "Sheet {s} of {n}"
 msgstr "Blad {s} van {n}"

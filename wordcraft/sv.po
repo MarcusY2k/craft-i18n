@@ -432,6 +432,9 @@ msgstr "Adress:"
 msgid "Address\nBlock"
 msgstr "Adress-\nblock"
 
+msgid "Adjust right indent for document grid"
+msgstr ""
+
 msgid "Adjust spaces when pasting after punctuation"
 msgstr ""
 
@@ -856,6 +859,12 @@ msgstr "Automatiskt följer systemets språk. Menyer och kommandon ändras, men 
 msgid "Automatic numbered lists"
 msgstr "Automatiska numrerade listor"
 
+msgid "Automatic space after"
+msgstr ""
+
+msgid "Automatic space before"
+msgstr ""
+
 msgid "Automatic Table 1 (3 levels)"
 msgstr "Automatisk innehållsförteckning 1 (3 nivåer)"
 
@@ -1156,6 +1165,9 @@ msgstr "Hakparenteser med avgränsare"
 msgid "Brazil"
 msgstr "Brasilien"
 
+msgid "Break Latin words at line end"
+msgstr ""
+
 msgid "Breaks"
 msgstr "Brytningar"
 
@@ -1450,6 +1462,9 @@ msgstr "Kapitel börjar vid:"
 msgid "Character Border"
 msgstr "Teckenkantlinje"
 
+msgid "Character border"
+msgstr ""
+
 msgid "Character code:"
 msgstr "Teckenkod:"
 
@@ -1543,6 +1558,9 @@ msgstr "Kontrollera stavningen medan du skriver"
 msgid "Check spelling as you type"
 msgstr "Kontrollera stavningen medan du skriver"
 
+msgid "Check your browser for the font download page."
+msgstr ""
+
 msgid "Check\nAccessibility"
 msgstr "Kontrollera\ntillgänglighet"
 
@@ -1591,6 +1609,9 @@ msgstr "Välj ett kortkommando"
 msgid "Choose a workspace"
 msgstr ""
 
+msgid "Choose an app to open the file with."
+msgstr ""
+
 msgid "Choose date"
 msgstr ""
 
@@ -1602,6 +1623,9 @@ msgstr "Välj listobjekt"
 
 msgid "Choose the sheet that holds the recipients."
 msgstr "Välj kalkylbladet som innehåller mottagarna."
+
+msgid "Circle above"
+msgstr ""
 
 msgid "Circle area from its radius"
 msgstr "Cirkelns area från radien"
@@ -1798,6 +1822,9 @@ msgstr "Kombinera dokument"
 msgid "Combo Box Content Control"
 msgstr "Innehållskontroll för kombinationsruta"
 
+msgid "Comma above"
+msgstr ""
+
 msgid "Commands"
 msgstr "Kommandon"
 
@@ -1870,8 +1897,17 @@ msgstr "Jämförelseinställningar"
 msgid "Completed"
 msgstr ""
 
+msgid "Complex script"
+msgstr ""
+
+msgid "Complex-script language"
+msgstr ""
+
 msgid "Compress Pictures"
 msgstr "Komprimera bilder"
+
+msgid "Compress punctuation at line start"
+msgstr ""
 
 msgid "Compress punctuation at the start of a line"
 msgstr "Komprimera skiljetecken i början av en rad"
@@ -1917,6 +1953,9 @@ msgid "Context"
 msgstr ""
 
 msgid "Context Menu"
+msgstr ""
+
+msgid "Contextual"
 msgstr ""
 
 msgid "Contextual Tabs"
@@ -2057,6 +2096,9 @@ msgstr ""
 msgid "Couldn't listen on 127.0.0.1:{port}: {error}"
 msgstr ""
 
+msgid "Couldn't make a copy to open: {error}"
+msgstr ""
+
 msgid "Couldn't make WordCraft the default: {error}"
 msgstr "Det gick inte att göra WordCraft till standardprogram: {error}"
 
@@ -2074,6 +2116,9 @@ msgstr ""
 
 msgid "Couldn't save {name}, so it is still open and nothing was lost: {error}"
 msgstr "Det gick inte att spara {name}, så dokumentet är fortfarande öppet och inget har gått förlorat: {error}"
+
+msgid "Couldn't show the app chooser ({error}). Use Save As instead."
+msgstr ""
 
 msgid "Couldn't turn on downloading: {error}"
 msgstr ""
@@ -2531,6 +2576,9 @@ msgstr "Släng…"
 msgid "Discord community"
 msgstr "Discord-community"
 
+msgid "Discretionary"
+msgstr ""
+
 msgid "Display for Review"
 msgstr "Visning för granskning"
 
@@ -2651,6 +2699,9 @@ msgstr "Lägg inte till avstånd mellan stycken med samma stil"
 msgid "Don't capitalize after:"
 msgstr "Ingen versal efter:"
 
+msgid "Don't check spelling or grammar"
+msgstr ""
+
 msgid "Don't hyphenate"
 msgstr "Avstava inte"
 
@@ -2667,6 +2718,12 @@ msgid "Don't show me this tip again"
 msgstr "Visa inte det här tipset igen"
 
 msgid "Don't show this again"
+msgstr ""
+
+msgid "Dot above"
+msgstr ""
+
+msgid "Dot below"
 msgstr ""
 
 msgid "Dot dash"
@@ -2756,6 +2813,9 @@ msgstr "Hämtning är avstängd. Ett klick på ”Lägg till ett språk…” el
 msgid "Downloading the {language} dictionary…"
 msgstr ""
 
+msgid "Downloading {name}"
+msgstr ""
+
 msgid "Downloading…"
 msgstr ""
 
@@ -2829,6 +2889,15 @@ msgid "East"
 msgstr "Öster"
 
 msgid "East Asian"
+msgstr ""
+
+msgid "East Asian language"
+msgstr ""
+
+msgid "East Asian theme font"
+msgstr ""
+
+msgid "East Asian typography"
 msgstr ""
 
 msgid "Ecuador"
@@ -2918,10 +2987,16 @@ msgstr "Vinklad pilkoppling"
 msgid "Elbow Connector"
 msgstr "Vinklad koppling"
 
+msgid "Embedded file"
+msgstr ""
+
 msgid "Emphasis"
 msgstr "Betoning"
 
 msgid "Emphasis Mark"
+msgstr ""
+
+msgid "Emphasis mark"
 msgstr ""
 
 msgid "Empty Matrices"
@@ -3182,8 +3257,14 @@ msgstr "Exponentialserie"
 msgid "Export a copy to share (PDF, Word document)"
 msgstr "Exportera en kopia att dela (PDF, Word-dokument)"
 
+msgid "Export copy"
+msgstr ""
+
 msgid "Export Page as PNG"
 msgstr "Exportera sidan som PNG"
+
+msgid "Export radio choices"
+msgstr ""
 
 msgid "Extend Selection"
 msgstr "Utöka markeringen"
@@ -3358,6 +3439,9 @@ msgstr "Första kolumnen"
 
 msgid "First line"
 msgstr "Första raden"
+
+msgid "First line (characters)"
+msgstr ""
 
 msgid "First line:"
 msgstr "Första raden:"
@@ -3782,6 +3866,9 @@ msgstr ""
 msgid "Hanging Indent"
 msgstr "Hängande indrag"
 
+msgid "Hanging punctuation"
+msgstr ""
+
 msgid "Hardness:"
 msgstr ""
 
@@ -3851,6 +3938,9 @@ msgstr "Hej! Jag är Nib, din skrivassistent. Jag bjuder på tips, kortkommandon
 msgid "Hidden bookmarks"
 msgstr "Dolda bokmärken"
 
+msgid "Hidden in web view"
+msgstr ""
+
 msgid "Hidden text is not shown unless you display it."
 msgstr ""
 
@@ -3902,8 +3992,17 @@ msgstr "Framhäv\nfält"
 msgid "Highlighter"
 msgstr "Överstrykningspenna"
 
+msgid "Highlighter off"
+msgstr ""
+
+msgid "Highlighter off: {error}"
+msgstr ""
+
 msgctxt "numerals"
 msgid "Hindi"
+msgstr ""
+
+msgid "Historical"
 msgstr ""
 
 msgid "History Brush Source"
@@ -4566,6 +4665,9 @@ msgstr "Håll ihop med nästa"
 msgid "Keeps the fonts and formatting of the copied text."
 msgstr "Behåller typsnitt och formatering från den kopierade texten."
 
+msgid "Kerning for fonts"
+msgstr ""
+
 msgid "Kerning for fonts:"
 msgstr "Kerning för typsnitt:"
 
@@ -4574,6 +4676,9 @@ msgstr "Kortkommandon:"
 
 msgid "Keys for this command:"
 msgstr "Tangenter för det här kommandot:"
+
+msgid "Kinsoku line breaking"
+msgstr ""
 
 msgid "Kuwait"
 msgstr "Kuwait"
@@ -4705,6 +4810,9 @@ msgstr "Två vänsterhakparenteser"
 msgid "Left indent"
 msgstr "Vänsterindrag"
 
+msgid "Left indent (characters)"
+msgstr ""
+
 msgid "Left Margin"
 msgstr "Vänstermarginal"
 
@@ -4813,6 +4921,9 @@ msgstr ""
 
 msgid "Liechtenstein"
 msgstr "Liechtenstein"
+
+msgid "Ligatures"
+msgstr ""
 
 msgid "Light Variations"
 msgstr "Ljusa varianter"
@@ -4943,6 +5054,9 @@ msgstr "Länka till föregående"
 msgid "Link to:"
 msgstr "Länka till:"
 
+msgid "Linked style"
+msgstr ""
+
 msgid "Linked style (paragraph and character)"
 msgstr "Länkad stil (stycke och tecken)"
 
@@ -4960,6 +5074,9 @@ msgstr "Listdefinition"
 
 msgid "List entries"
 msgstr "Listposter"
+
+msgid "List item level"
+msgstr ""
 
 msgid "List Paragraph"
 msgstr "Liststycke"
@@ -5684,6 +5801,9 @@ msgstr ""
 msgid "No model credits were built into this copy."
 msgstr "Den här kopian innehåller inga uppgifter om medverkande AI-modeller."
 
+msgid "no name on the session bus"
+msgstr ""
+
 msgid "No new sources in that file"
 msgstr "Inga nya källor i den filen"
 
@@ -6108,6 +6228,12 @@ msgstr "Öppna en fil med WordCrafts egen filbläddrare när systemets fildialog
 msgid "Open path"
 msgstr ""
 
+msgid "Open With shows your system's list of apps to choose from. Save As saves a copy."
+msgstr ""
+
+msgid "Open With…"
+msgstr ""
+
 msgid "Open {app}"
 msgstr ""
 
@@ -6118,6 +6244,12 @@ msgid "OpenDocument Text (*.odt)"
 msgstr "OpenDocument-text (*.odt)"
 
 msgid "OpenDocument Text Template (*.ott)"
+msgstr ""
+
+msgid "Opening embedded files isn't available on this system yet. Save a copy instead."
+msgstr ""
+
+msgid "Opening embedded files isn't available on this system yet. You can save a copy."
 msgstr ""
 
 msgid "Opening print dialog…"
@@ -6621,6 +6753,10 @@ msgstr "Plus lika med"
 msgid "Points and above"
 msgstr "punkter och större"
 
+msgctxt "kerningThreshold"
+msgid "Points and above"
+msgstr ""
+
 msgid "Polish"
 msgstr "Polska"
 
@@ -6870,6 +7006,12 @@ msgstr "Rot med grad"
 msgid "Radicals"
 msgstr "Rötter"
 
+msgid "Radio choice"
+msgstr ""
+
+msgid "Radio choices will become locked labels in the Word copy."
+msgstr ""
+
 msgid "Raised/lowered"
 msgstr "Upphöjd/sänkt"
 
@@ -6944,6 +7086,15 @@ msgstr ""
 
 msgid "Recipients: {count}"
 msgstr "Mottagare: {count}"
+
+msgid "Reclaim"
+msgstr ""
+
+msgid "Reclaim temporary save backups"
+msgstr ""
+
+msgid "Reclaim temporary save backups?"
+msgstr ""
 
 msgid "Recolor a one-color picture, such as an icon"
 msgstr "Färga om en enfärgad bild, till exempel en ikon"
@@ -7362,6 +7513,9 @@ msgstr "Två högerhakparenteser"
 msgid "Right indent"
 msgstr "Högerindrag"
 
+msgid "Right indent (characters)"
+msgstr ""
+
 msgid "Right Margin"
 msgstr "Högermarginal"
 
@@ -7376,6 +7530,9 @@ msgstr "Avsnitt från höger till vänster"
 
 msgid "Right-to-Left Table"
 msgstr "Tabell från höger till vänster"
+
+msgid "Right-to-left text"
+msgstr ""
 
 msgid "Right-to-Left Text Direction"
 msgstr "Textriktning höger till vänster"
@@ -7467,6 +7624,9 @@ msgstr "Spara en kopia i ett annat format. Utskrift går via en PDF som du kan s
 msgid "Save and Update"
 msgstr ""
 
+msgid "Save as ODT to keep the radio groups editable."
+msgstr ""
+
 msgid "Save as Word Template…"
 msgstr "Spara som Word-mall…"
 
@@ -7484,6 +7644,9 @@ msgstr "Spara dokumentet för att slå på Autospara (en fil som du bara har öp
 
 msgid "Save these pages as PDF…"
 msgstr "Spara de här sidorna som PDF…"
+
+msgid "Saved {path}"
+msgstr ""
 
 msgid "Saved. Edits in the formatted view meant writing the Markdown out again, so its own layout wasn't kept."
 msgstr ""
@@ -8295,6 +8458,9 @@ msgstr "SmartArt-stilar"
 msgid "Smooth scrolling and zooming, and menus and buttons that fade in. Off shows every change at once."
 msgstr "Mjuk rullning och zoomning, och menyer och knappar som tonas in. Av visar varje ändring direkt."
 
+msgid "Snap to grid"
+msgstr ""
+
 msgid "Soft Edge"
 msgstr "Mjuk kant"
 
@@ -8361,17 +8527,29 @@ msgstr "Blanksteg"
 msgid "Space after"
 msgstr "Avstånd efter"
 
+msgid "Space after (lines)"
+msgstr ""
+
 msgid "Space after: {pt} pt"
 msgstr "Avstånd efter: {pt} pt"
 
 msgid "Space before"
 msgstr "Avstånd före"
 
+msgid "Space before (lines)"
+msgstr ""
+
 msgid "Space before/after:"
 msgstr "Avstånd före/efter:"
 
 msgid "Space before: {pt} pt"
 msgstr "Avstånd före: {pt} pt"
+
+msgid "Space between East Asian and Latin text"
+msgstr ""
+
+msgid "Space between East Asian text and numbers"
+msgstr ""
 
 msgid "Spacing (pt):"
 msgstr "Avstånd (pt):"
@@ -8556,6 +8734,10 @@ msgstr "Försättsblad Studio"
 msgid "Studio handbook"
 msgstr "Studiohandbok"
 
+msgctxt "template"
+msgid "Studio handbook"
+msgstr ""
+
 msgid "Studio handbook (sample)"
 msgstr ""
 
@@ -8702,6 +8884,9 @@ msgstr "Växla\nfönster"
 
 msgid "Switzerland"
 msgstr "Schweiz"
+
+msgid "Symbol font"
+msgstr ""
 
 msgid "Symbol…"
 msgstr ""
@@ -8863,6 +9048,9 @@ msgstr "Mallar och tillägg"
 msgid "Templates you save in your templates folder show up here."
 msgstr "Mallar som du sparar i din mallmapp visas här."
 
+msgid "Text alignment"
+msgstr ""
+
 msgid "Text Box"
 msgstr "Textruta"
 
@@ -8886,6 +9074,9 @@ msgstr ""
 
 msgid "Text Effects"
 msgstr "Texteffekter"
+
+msgid "Text effects"
+msgstr ""
 
 msgid "Text Effects and Typography"
 msgstr "Texteffekter och typografi"
@@ -8959,6 +9150,9 @@ msgstr "thailändska"
 msgid "That format doesn't keep everything, so the document is still open. Save it as a Word document (.docx) to go on."
 msgstr "Det formatet behåller inte allt, så dokumentet är fortfarande öppet. Spara det som ett Word-dokument (.docx) för att fortsätta."
 
+msgid "That is an open document. Choose another name for the embedded file."
+msgstr ""
+
 msgid "That password isn't right. Check it (passwords are case-sensitive) and try again."
 msgstr "Lösenordet stämmer inte. Kontrollera det (lösenord skiljer på versaler och gemener) och försök igen."
 
@@ -8966,6 +9160,12 @@ msgid "That place is no longer in the document."
 msgstr ""
 
 msgid "The app"
+msgstr ""
+
+msgid "the app chooser reported an error"
+msgstr ""
+
+msgid "the app chooser's service stopped"
 msgstr ""
 
 msgid "The clipboard is empty."
@@ -8982,6 +9182,9 @@ msgstr "markören är inte i en tabell"
 
 msgid "The date it is today"
 msgstr "Dagens datum"
+
+msgid "The document changed. Choose Export again to confirm the current document."
+msgstr ""
 
 msgid "The document has no bookmarks yet."
 msgstr "Dokumentet har inga bokmärken än."
@@ -9058,6 +9261,9 @@ msgstr ""
 msgid "The picture on the clipboard couldn't be read: {error}"
 msgstr ""
 
+msgid "the portal closed without answering"
+msgstr ""
+
 msgid "The preferences file held values {app} can't read for {paths}. Those settings are back to their defaults; the rest of your preferences loaded."
 msgstr ""
 
@@ -9069,6 +9275,9 @@ msgstr "Skrivare, dubbelsidig utskrift och sidor per ark väljs i den dialogruta
 
 msgid "The recipient-list field that fills each part of an address block and greeting line."
 msgstr "Fältet i mottagarlistan som fyller i varje del av adressblocket och hälsningsfrasen."
+
+msgid "The selection changed before the embedded file could be saved. Select the object and try again."
+msgstr ""
 
 msgid "The spelling and grammar check is complete."
 msgstr "Stavnings- och grammatikkontrollen är klar."
@@ -9213,6 +9422,15 @@ msgstr ""
 
 msgid "this item is already at the top level"
 msgstr "objektet är redan på översta nivån"
+
+msgid "This kind of file can only be saved, not opened from the document."
+msgstr ""
+
+msgid "This link is not a valid web or email address"
+msgstr ""
+
+msgid "This object holds {name}."
+msgstr ""
 
 msgid "This page"
 msgstr "Den här sidan"
@@ -10066,6 +10284,9 @@ msgstr "Sidor som skrivs ut: {count} av {total}"
 msgid "{count} of {total} recipients will be merged."
 msgstr "{count} av {total} mottagare kopplas."
 
+msgid "{count} previous versions kept beside your documents will be deleted permanently. The saved documents themselves are not touched."
+msgstr ""
+
 msgid "{c} of {n}{more}"
 msgstr ""
 
@@ -10171,6 +10392,9 @@ msgstr "{name}   {height} × {width} mm"
 msgid "{name}  {size} all"
 msgstr ""
 
+msgid "{name} (embedded)"
+msgstr ""
+
 msgid "{name} (missing)"
 msgstr ""
 
@@ -10197,6 +10421,9 @@ msgstr ""
 
 msgid "{name} wasn't found."
 msgstr "{name} hittades inte."
+
+msgid "{n} characters"
+msgstr ""
 
 msgid "{n} cm"
 msgstr ""
@@ -10295,6 +10522,9 @@ msgstr ""
 
 msgid "{n} pt"
 msgstr "{n} pt"
+
+msgid "{n} pt and above"
+msgstr ""
 
 msgctxt "@plural"
 msgid "{n} reply"

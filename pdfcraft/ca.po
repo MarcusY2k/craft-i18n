@@ -37,6 +37,9 @@ msgstr " a la pàgina {p}"
 msgid " · password-protected"
 msgstr " · protegit amb contrasenya"
 
+msgid "(default)"
+msgstr ""
+
 msgid "(page {p})"
 msgstr ""
 
@@ -4764,6 +4767,9 @@ msgstr "Cerca de tipus de lletra del document…"
 msgid "Finding fields… page {d} of {t}"
 msgstr ""
 
+msgid "Finding printers…"
+msgstr ""
+
 msgid "Finish composing text before applying this action."
 msgstr ""
 
@@ -8634,8 +8640,14 @@ msgstr "Imprimeix la vora de la pàgina"
 msgid "Print pages"
 msgstr ""
 
+msgid "Print preview image"
+msgstr ""
+
 msgid "Print production"
 msgstr "Producció d'impressió"
+
+msgid "Print settings"
+msgstr ""
 
 msgid "Print single-sided. Keep the sheets in order, cut at the marks, then stack the piles left to right, top to bottom."
 msgstr "Imprimeix a una cara. Mantén els fulls en ordre, talla per les marques i apila els munts d'esquerra a dreta i de dalt a baix."
@@ -10228,6 +10240,9 @@ msgstr "Selecciona primer un fitxer protegit amb contrasenya"
 msgid "Select a placed signature first"
 msgstr "Selecciona primer una signatura col·locada"
 
+msgid "Select a printer"
+msgstr ""
+
 msgid "Select a text box or an image first"
 msgstr "Selecciona primer un quadre de text o una imatge"
 
@@ -10535,6 +10550,9 @@ msgstr "Degradats"
 
 msgid "Shared Field Properties"
 msgstr "Propietats compartides dels camps"
+
+msgid "Sheet {p} of {n}"
+msgstr ""
 
 msgid "Sheet {s} of {n}"
 msgstr "Full {s} de {n}"

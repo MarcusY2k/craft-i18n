@@ -37,6 +37,9 @@ msgstr " ในหน้า {p}"
 msgid " · password-protected"
 msgstr " · ป้องกันด้วยรหัสผ่าน"
 
+msgid "(default)"
+msgstr ""
+
 msgid "(page {p})"
 msgstr ""
 
@@ -4760,6 +4763,9 @@ msgstr "กำลังค้นหาแบบอักษรของเอก
 msgid "Finding fields… page {d} of {t}"
 msgstr ""
 
+msgid "Finding printers…"
+msgstr ""
+
 msgid "Finish composing text before applying this action."
 msgstr ""
 
@@ -8630,8 +8636,14 @@ msgstr "พิมพ์เส้นขอบหน้า"
 msgid "Print pages"
 msgstr ""
 
+msgid "Print preview image"
+msgstr ""
+
 msgid "Print production"
 msgstr "งานเตรียมพิมพ์"
+
+msgid "Print settings"
+msgstr ""
 
 msgid "Print single-sided. Keep the sheets in order, cut at the marks, then stack the piles left to right, top to bottom."
 msgstr "พิมพ์ด้านเดียว เรียงแผ่นตามลำดับ ตัดตามเครื่องหมาย แล้วซ้อนกองจากซ้ายไปขวา บนลงล่าง"
@@ -10224,6 +10236,9 @@ msgstr "เลือกไฟล์ที่ป้องกันด้วยร
 msgid "Select a placed signature first"
 msgstr "เลือกลายเซ็นที่วางไว้ก่อน"
 
+msgid "Select a printer"
+msgstr ""
+
 msgid "Select a text box or an image first"
 msgstr "เลือกกล่องข้อความหรือรูปภาพก่อน"
 
@@ -10531,6 +10546,9 @@ msgstr "การไล่ระดับสี"
 
 msgid "Shared Field Properties"
 msgstr "คุณสมบัติร่วมของช่อง"
+
+msgid "Sheet {p} of {n}"
+msgstr ""
 
 msgid "Sheet {s} of {n}"
 msgstr "แผ่น {s} จาก {n}"

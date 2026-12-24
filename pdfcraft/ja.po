@@ -37,6 +37,9 @@ msgstr "（ページ {p}）"
 msgid " · password-protected"
 msgstr " · パスワード保護あり"
 
+msgid "(default)"
+msgstr ""
+
 msgid "(page {p})"
 msgstr "（ページ {p}）"
 
@@ -4760,6 +4763,9 @@ msgstr "文書用フォントを検索中…"
 msgid "Finding fields… page {d} of {t}"
 msgstr "フィールドを検出中… {t} ページ中 {d} ページ"
 
+msgid "Finding printers…"
+msgstr ""
+
 msgid "Finish composing text before applying this action."
 msgstr "このアクションを適用する前に、テキストの作成を完了させてください。"
 
@@ -8630,8 +8636,14 @@ msgstr "ページ境界線を印刷"
 msgid "Print pages"
 msgstr "ページを印刷"
 
+msgid "Print preview image"
+msgstr ""
+
 msgid "Print production"
 msgstr "印刷工程"
+
+msgid "Print settings"
+msgstr ""
 
 msgid "Print single-sided. Keep the sheets in order, cut at the marks, then stack the piles left to right, top to bottom."
 msgstr "片面印刷してください。用紙の順序を保ったままマークに沿って裁断し、できた束を左から右、上から下の順に重ねてください。"
@@ -10224,6 +10236,9 @@ msgstr "先にパスワードで保護されたファイルを選択してくだ
 msgid "Select a placed signature first"
 msgstr "まず配置済みの署名を選択"
 
+msgid "Select a printer"
+msgstr ""
+
 msgid "Select a text box or an image first"
 msgstr "先にテキストボックスか画像を選択してください"
 
@@ -10531,6 +10546,9 @@ msgstr "シェーディング"
 
 msgid "Shared Field Properties"
 msgstr "共通のフィールドプロパティ"
+
+msgid "Sheet {p} of {n}"
+msgstr ""
 
 msgid "Sheet {s} of {n}"
 msgstr "用紙 {s} / {n}"

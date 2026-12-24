@@ -37,6 +37,9 @@ msgstr " на страница {p}"
 msgid " · password-protected"
 msgstr " · защитен с парола"
 
+msgid "(default)"
+msgstr ""
+
 msgid "(page {p})"
 msgstr ""
 
@@ -4764,6 +4767,9 @@ msgstr "Търсене на шрифтове за документа…"
 msgid "Finding fields… page {d} of {t}"
 msgstr "Търсене на полета… страница {d} от {t}"
 
+msgid "Finding printers…"
+msgstr ""
+
 msgid "Finish composing text before applying this action."
 msgstr ""
 
@@ -8634,8 +8640,14 @@ msgstr "Отпечатай рамка на страницата"
 msgid "Print pages"
 msgstr ""
 
+msgid "Print preview image"
+msgstr ""
+
 msgid "Print production"
 msgstr "Печатна подготовка"
+
+msgid "Print settings"
+msgstr ""
 
 msgid "Print single-sided. Keep the sheets in order, cut at the marks, then stack the piles left to right, top to bottom."
 msgstr "Отпечатайте едностранно. Запазете реда на листовете, изрежете по маркировките, след което подредете купчините отляво надясно и отгоре надолу."
@@ -10228,6 +10240,9 @@ msgstr "Първо изберете файл, защитен с парола"
 msgid "Select a placed signature first"
 msgstr "Първо избери поставен подпис"
 
+msgid "Select a printer"
+msgstr ""
+
 msgid "Select a text box or an image first"
 msgstr "Първо изберете текстово поле или изображение"
 
@@ -10535,6 +10550,9 @@ msgstr "Преливания"
 
 msgid "Shared Field Properties"
 msgstr "Общи свойства на полетата"
+
+msgid "Sheet {p} of {n}"
+msgstr ""
 
 msgid "Sheet {s} of {n}"
 msgstr "Лист {s} от {n}"

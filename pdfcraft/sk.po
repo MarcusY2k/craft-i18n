@@ -47,6 +47,9 @@ msgstr " na strane {p}"
 msgid " · password-protected"
 msgstr " · chránené heslom"
 
+msgid "(default)"
+msgstr ""
+
 #, fuzzy
 msgid "(page {p})"
 msgstr "(strana {p})"
@@ -6273,6 +6276,9 @@ msgstr "Vyhľadávajú sa písma dokumentu…"
 msgid "Finding fields… page {d} of {t}"
 msgstr "Vyhľadávajú sa polia… strana {d} z {t}"
 
+msgid "Finding printers…"
+msgstr ""
+
 #, fuzzy
 msgid "Finish composing text before applying this action."
 msgstr "Pred použitím tejto akcie dokončite zadávanie textu."
@@ -11364,9 +11370,15 @@ msgstr "Tlačiť orámovanie strany"
 msgid "Print pages"
 msgstr "Tlačiť strany"
 
+msgid "Print preview image"
+msgstr ""
+
 #, fuzzy
 msgid "Print production"
 msgstr "Tlačová produkcia"
+
+msgid "Print settings"
+msgstr ""
 
 #, fuzzy
 msgid "Print single-sided. Keep the sheets in order, cut at the marks, then stack the piles left to right, top to bottom."
@@ -13474,6 +13486,9 @@ msgstr "Najprv vyberte súbor chránený heslom"
 msgid "Select a placed signature first"
 msgstr "Najprv vyberte vložený podpis"
 
+msgid "Select a printer"
+msgstr ""
+
 #, fuzzy
 msgid "Select a text box or an image first"
 msgstr "Najprv vyberte textové pole alebo obrázok"
@@ -13877,6 +13892,9 @@ msgstr "Tieňovania"
 #, fuzzy
 msgid "Shared Field Properties"
 msgstr "Spoločné vlastnosti polí"
+
+msgid "Sheet {p} of {n}"
+msgstr ""
 
 #, fuzzy
 msgid "Sheet {s} of {n}"

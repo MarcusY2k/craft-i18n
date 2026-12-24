@@ -37,6 +37,9 @@ msgstr " (გვერდი {p})"
 msgid " · password-protected"
 msgstr " · პაროლით დაცული"
 
+msgid "(default)"
+msgstr ""
+
 msgid "(page {p})"
 msgstr ""
 
@@ -4764,6 +4767,9 @@ msgstr "დოკუმენტის შრიფტების ძებნ�
 msgid "Finding fields… page {d} of {t}"
 msgstr ""
 
+msgid "Finding printers…"
+msgstr ""
+
 msgid "Finish composing text before applying this action."
 msgstr ""
 
@@ -8634,8 +8640,14 @@ msgstr "გვერდის ჩარჩოს ბეჭდვა"
 msgid "Print pages"
 msgstr "გვერდების დაბეჭდვა"
 
+msgid "Print preview image"
+msgstr ""
+
 msgid "Print production"
 msgstr "საბეჭდი წარმოება"
+
+msgid "Print settings"
+msgstr ""
 
 msgid "Print single-sided. Keep the sheets in order, cut at the marks, then stack the piles left to right, top to bottom."
 msgstr "დაბეჭდეთ ცალმხრივად. შეინარჩუნეთ ფურცლების რიგი, დაჭერით ნიშნებზე, შემდეგ დააწყვეთ დასტები მარცხნიდან მარჯვნივ, ზემოდან ქვემოთ."
@@ -10228,6 +10240,9 @@ msgstr "ჯერ აირჩიეთ პაროლით დაცული
 msgid "Select a placed signature first"
 msgstr ""
 
+msgid "Select a printer"
+msgstr ""
+
 msgid "Select a text box or an image first"
 msgstr ""
 
@@ -10535,6 +10550,9 @@ msgstr "დაჩრდილვები"
 
 msgid "Shared Field Properties"
 msgstr "ველების საერთო თვისებები"
+
+msgid "Sheet {p} of {n}"
+msgstr ""
 
 msgid "Sheet {s} of {n}"
 msgstr "ფურცელი {s} / {n}"

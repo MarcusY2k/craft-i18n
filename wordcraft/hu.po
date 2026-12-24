@@ -432,6 +432,9 @@ msgstr "Cím:"
 msgid "Address\nBlock"
 msgstr "Címblokk"
 
+msgid "Adjust right indent for document grid"
+msgstr ""
+
 msgid "Adjust spaces when pasting after punctuation"
 msgstr ""
 
@@ -856,6 +859,12 @@ msgstr "Az Automatikus a rendszer nyelvét követi. A menük és a parancsok nye
 msgid "Automatic numbered lists"
 msgstr "Automatikus számozott listák"
 
+msgid "Automatic space after"
+msgstr ""
+
+msgid "Automatic space before"
+msgstr ""
+
 msgid "Automatic Table 1 (3 levels)"
 msgstr "Automatikus tartalomjegyzék 1 (3 szint)"
 
@@ -1156,6 +1165,9 @@ msgstr "Zárójelek elválasztókkal"
 msgid "Brazil"
 msgstr "Brazília"
 
+msgid "Break Latin words at line end"
+msgstr ""
+
 msgid "Breaks"
 msgstr "Törések"
 
@@ -1450,6 +1462,9 @@ msgstr "Fejezetek kezdete:"
 msgid "Character Border"
 msgstr "Karakterszegély"
 
+msgid "Character border"
+msgstr ""
+
 msgid "Character code:"
 msgstr "Karakterkód:"
 
@@ -1543,6 +1558,9 @@ msgstr "Helyesírás ellenőrzése gépelés közben"
 msgid "Check spelling as you type"
 msgstr "Helyesírás ellenőrzése gépelés közben"
 
+msgid "Check your browser for the font download page."
+msgstr ""
+
 msgid "Check\nAccessibility"
 msgstr "Akadálymentesség\nellenőrzése"
 
@@ -1591,6 +1609,9 @@ msgstr "Válassz billentyűparancsot"
 msgid "Choose a workspace"
 msgstr ""
 
+msgid "Choose an app to open the file with."
+msgstr ""
+
 msgid "Choose date"
 msgstr ""
 
@@ -1602,6 +1623,9 @@ msgstr "Listaelem kiválasztása"
 
 msgid "Choose the sheet that holds the recipients."
 msgstr "Válaszd ki a címzetteket tartalmazó munkalapot."
+
+msgid "Circle above"
+msgstr ""
 
 msgid "Circle area from its radius"
 msgstr "A kör területe a sugárból"
@@ -1798,6 +1822,9 @@ msgstr "Dokumentumok kombinálása"
 msgid "Combo Box Content Control"
 msgstr "Kombinált listás tartalomvezérlő"
 
+msgid "Comma above"
+msgstr ""
+
 msgid "Commands"
 msgstr "Parancsok"
 
@@ -1870,8 +1897,17 @@ msgstr "Összehasonlítási beállítások"
 msgid "Completed"
 msgstr ""
 
+msgid "Complex script"
+msgstr ""
+
+msgid "Complex-script language"
+msgstr ""
+
 msgid "Compress Pictures"
 msgstr "Képek tömörítése"
+
+msgid "Compress punctuation at line start"
+msgstr ""
 
 msgid "Compress punctuation at the start of a line"
 msgstr "Írásjelek tömörítése a sor elején"
@@ -1917,6 +1953,9 @@ msgid "Context"
 msgstr ""
 
 msgid "Context Menu"
+msgstr ""
+
+msgid "Contextual"
 msgstr ""
 
 msgid "Contextual Tabs"
@@ -2057,6 +2096,9 @@ msgstr ""
 msgid "Couldn't listen on 127.0.0.1:{port}: {error}"
 msgstr ""
 
+msgid "Couldn't make a copy to open: {error}"
+msgstr ""
+
 msgid "Couldn't make WordCraft the default: {error}"
 msgstr "Nem sikerült a WordCraftot alapértelmezetté tenni: {error}"
 
@@ -2073,6 +2115,9 @@ msgid "Couldn't save preferences: {error}. Retrying…"
 msgstr ""
 
 msgid "Couldn't save {name}, so it is still open and nothing was lost: {error}"
+msgstr ""
+
+msgid "Couldn't show the app chooser ({error}). Use Save As instead."
 msgstr ""
 
 msgid "Couldn't turn on downloading: {error}"
@@ -2531,6 +2576,9 @@ msgstr ""
 msgid "Discord community"
 msgstr "Discord-közösség"
 
+msgid "Discretionary"
+msgstr ""
+
 msgid "Display for Review"
 msgstr "Megjelenítés véleményezéshez"
 
@@ -2651,6 +2699,9 @@ msgstr "Nincs térköz az azonos stílusú bekezdések között"
 msgid "Don't capitalize after:"
 msgstr "Nincs nagybetű ezek után:"
 
+msgid "Don't check spelling or grammar"
+msgstr ""
+
 msgid "Don't hyphenate"
 msgstr "Nincs elválasztás"
 
@@ -2667,6 +2718,12 @@ msgid "Don't show me this tip again"
 msgstr "Ne mutasd többé ezt a tippet"
 
 msgid "Don't show this again"
+msgstr ""
+
+msgid "Dot above"
+msgstr ""
+
+msgid "Dot below"
 msgstr ""
 
 msgid "Dot dash"
@@ -2756,6 +2813,9 @@ msgstr "A letöltés ki van kapcsolva. A(z) „Nyelv hozzáadása…” vagy a(z
 msgid "Downloading the {language} dictionary…"
 msgstr ""
 
+msgid "Downloading {name}"
+msgstr ""
+
 msgid "Downloading…"
 msgstr ""
 
@@ -2829,6 +2889,15 @@ msgid "East"
 msgstr ""
 
 msgid "East Asian"
+msgstr ""
+
+msgid "East Asian language"
+msgstr ""
+
+msgid "East Asian theme font"
+msgstr ""
+
+msgid "East Asian typography"
 msgstr ""
 
 msgid "Ecuador"
@@ -2918,10 +2987,16 @@ msgstr "Derékszögű nyilas összekötő"
 msgid "Elbow Connector"
 msgstr "Derékszögű összekötő"
 
+msgid "Embedded file"
+msgstr ""
+
 msgid "Emphasis"
 msgstr "Hangsúlyos"
 
 msgid "Emphasis Mark"
+msgstr ""
+
+msgid "Emphasis mark"
 msgstr ""
 
 msgid "Empty Matrices"
@@ -3182,8 +3257,14 @@ msgstr "Exponenciális sor"
 msgid "Export a copy to share (PDF, Word document)"
 msgstr "Másolat exportálása megosztáshoz (PDF, Word-dokumentum)"
 
+msgid "Export copy"
+msgstr ""
+
 msgid "Export Page as PNG"
 msgstr "Oldal exportálása PNG-ként"
+
+msgid "Export radio choices"
+msgstr ""
 
 msgid "Extend Selection"
 msgstr "Kijelölés bővítése"
@@ -3358,6 +3439,9 @@ msgstr "Első oszlop"
 
 msgid "First line"
 msgstr "Első sor"
+
+msgid "First line (characters)"
+msgstr ""
 
 msgid "First line:"
 msgstr "Első sor:"
@@ -3782,6 +3866,9 @@ msgstr ""
 msgid "Hanging Indent"
 msgstr "Függő behúzás"
 
+msgid "Hanging punctuation"
+msgstr ""
+
 msgid "Hardness:"
 msgstr ""
 
@@ -3851,6 +3938,9 @@ msgstr "Szia! Nib vagyok, az íróasszisztensed. Tippeket, billentyűparancsokat
 msgid "Hidden bookmarks"
 msgstr "Rejtett könyvjelzők"
 
+msgid "Hidden in web view"
+msgstr ""
+
 msgid "Hidden text is not shown unless you display it."
 msgstr ""
 
@@ -3902,8 +3992,17 @@ msgstr "Egyesítési mezők\nkiemelése"
 msgid "Highlighter"
 msgstr "Szövegkiemelő"
 
+msgid "Highlighter off"
+msgstr ""
+
+msgid "Highlighter off: {error}"
+msgstr ""
+
 msgctxt "numerals"
 msgid "Hindi"
+msgstr ""
+
+msgid "Historical"
 msgstr ""
 
 msgid "History Brush Source"
@@ -4566,6 +4665,9 @@ msgstr "Együtt a következővel"
 msgid "Keeps the fonts and formatting of the copied text."
 msgstr "Megtartja a másolt szöveg betűtípusát és formázását."
 
+msgid "Kerning for fonts"
+msgstr ""
+
 msgid "Kerning for fonts:"
 msgstr "Alávágás betűtípusoknál:"
 
@@ -4574,6 +4676,9 @@ msgstr "Billentyűparancsok:"
 
 msgid "Keys for this command:"
 msgstr "A parancs billentyűi:"
+
+msgid "Kinsoku line breaking"
+msgstr ""
 
 msgid "Kuwait"
 msgstr "Kuvait"
@@ -4705,6 +4810,9 @@ msgstr "Két bal szögletes zárójel"
 msgid "Left indent"
 msgstr "Bal behúzás"
 
+msgid "Left indent (characters)"
+msgstr ""
+
 msgid "Left Margin"
 msgstr "Bal margó"
 
@@ -4813,6 +4921,9 @@ msgstr ""
 
 msgid "Liechtenstein"
 msgstr "Liechtenstein"
+
+msgid "Ligatures"
+msgstr ""
 
 msgid "Light Variations"
 msgstr "Világos változatok"
@@ -4943,6 +5054,9 @@ msgstr "Csatolás az előzőhöz"
 msgid "Link to:"
 msgstr "Hivatkozás helye:"
 
+msgid "Linked style"
+msgstr ""
+
 msgid "Linked style (paragraph and character)"
 msgstr "Csatolt stílus (bekezdés és karakter)"
 
@@ -4960,6 +5074,9 @@ msgstr "Listadefiníció"
 
 msgid "List entries"
 msgstr "Listaelemek"
+
+msgid "List item level"
+msgstr ""
 
 msgid "List Paragraph"
 msgstr "Listabekezdés"
@@ -5684,6 +5801,9 @@ msgstr ""
 msgid "No model credits were built into this copy."
 msgstr "Ebbe a példányba nem kerültek modell-közreműködői adatok."
 
+msgid "no name on the session bus"
+msgstr ""
+
 msgid "No new sources in that file"
 msgstr ""
 
@@ -6108,6 +6228,12 @@ msgstr "Fájl megnyitása a WordCraft saját tallózójával, ha a rendszer fáj
 msgid "Open path"
 msgstr ""
 
+msgid "Open With shows your system's list of apps to choose from. Save As saves a copy."
+msgstr ""
+
+msgid "Open With…"
+msgstr ""
+
 msgid "Open {app}"
 msgstr ""
 
@@ -6118,6 +6244,12 @@ msgid "OpenDocument Text (*.odt)"
 msgstr "OpenDocument szöveg (*.odt)"
 
 msgid "OpenDocument Text Template (*.ott)"
+msgstr ""
+
+msgid "Opening embedded files isn't available on this system yet. Save a copy instead."
+msgstr ""
+
+msgid "Opening embedded files isn't available on this system yet. You can save a copy."
 msgstr ""
 
 msgid "Opening print dialog…"
@@ -6621,6 +6753,10 @@ msgstr "Plusz-egyenlő"
 msgid "Points and above"
 msgstr "pont és nagyobb"
 
+msgctxt "kerningThreshold"
+msgid "Points and above"
+msgstr ""
+
 msgid "Polish"
 msgstr "Lengyel"
 
@@ -6870,6 +7006,12 @@ msgstr "Gyök kitevővel"
 msgid "Radicals"
 msgstr "Gyökök"
 
+msgid "Radio choice"
+msgstr ""
+
+msgid "Radio choices will become locked labels in the Word copy."
+msgstr ""
+
 msgid "Raised/lowered"
 msgstr "Emelt/süllyesztett"
 
@@ -6944,6 +7086,15 @@ msgstr ""
 
 msgid "Recipients: {count}"
 msgstr "Címzettek: {count}"
+
+msgid "Reclaim"
+msgstr ""
+
+msgid "Reclaim temporary save backups"
+msgstr ""
+
+msgid "Reclaim temporary save backups?"
+msgstr ""
 
 msgid "Recolor a one-color picture, such as an icon"
 msgstr "Egyszínű kép, például ikon átszínezése"
@@ -7362,6 +7513,9 @@ msgstr "Két jobb szögletes zárójel"
 msgid "Right indent"
 msgstr "Jobb behúzás"
 
+msgid "Right indent (characters)"
+msgstr ""
+
 msgid "Right Margin"
 msgstr "Jobb margó"
 
@@ -7376,6 +7530,9 @@ msgstr "Jobbról balra író szakasz"
 
 msgid "Right-to-Left Table"
 msgstr "Jobbról balra író táblázat"
+
+msgid "Right-to-left text"
+msgstr ""
 
 msgid "Right-to-Left Text Direction"
 msgstr "Jobbról balra írás"
@@ -7467,6 +7624,9 @@ msgstr "Másolat mentése más formátumban. A nyomtatás PDF-en keresztül tör
 msgid "Save and Update"
 msgstr ""
 
+msgid "Save as ODT to keep the radio groups editable."
+msgstr ""
+
 msgid "Save as Word Template…"
 msgstr "Mentés Word-sablonként…"
 
@@ -7484,6 +7644,9 @@ msgstr "Az automatikus mentéshez mentsd a dokumentumot (a csak megnyitott fájl
 
 msgid "Save these pages as PDF…"
 msgstr "Az oldalak mentése PDF-ként…"
+
+msgid "Saved {path}"
+msgstr ""
 
 msgid "Saved. Edits in the formatted view meant writing the Markdown out again, so its own layout wasn't kept."
 msgstr ""
@@ -8295,6 +8458,9 @@ msgstr "SmartArt-stílusok"
 msgid "Smooth scrolling and zooming, and menus and buttons that fade in. Off shows every change at once."
 msgstr "Sima görgetés és nagyítás, fokozatosan megjelenő menük és gombok. Kikapcsolva minden változás azonnal látszik."
 
+msgid "Snap to grid"
+msgstr ""
+
 msgid "Soft Edge"
 msgstr ""
 
@@ -8361,17 +8527,29 @@ msgstr "Szóköz"
 msgid "Space after"
 msgstr "Térköz utána"
 
+msgid "Space after (lines)"
+msgstr ""
+
 msgid "Space after: {pt} pt"
 msgstr "Térköz utána: {pt} pt"
 
 msgid "Space before"
 msgstr "Térköz előtte"
 
+msgid "Space before (lines)"
+msgstr ""
+
 msgid "Space before/after:"
 msgstr "Térköz előtte/utána:"
 
 msgid "Space before: {pt} pt"
 msgstr "Térköz előtte: {pt} pt"
+
+msgid "Space between East Asian and Latin text"
+msgstr ""
+
+msgid "Space between East Asian text and numbers"
+msgstr ""
 
 msgid "Spacing (pt):"
 msgstr "Térköz (pt):"
@@ -8556,6 +8734,10 @@ msgstr "Studio-borító"
 msgid "Studio handbook"
 msgstr "Studio-kézikönyv"
 
+msgctxt "template"
+msgid "Studio handbook"
+msgstr ""
+
 msgid "Studio handbook (sample)"
 msgstr ""
 
@@ -8702,6 +8884,9 @@ msgstr "Ablak-\nváltás"
 
 msgid "Switzerland"
 msgstr "Svájc"
+
+msgid "Symbol font"
+msgstr ""
 
 msgid "Symbol…"
 msgstr ""
@@ -8863,6 +9048,9 @@ msgstr "Sablonok és bővítmények"
 msgid "Templates you save in your templates folder show up here."
 msgstr "A sablonmappájába mentett sablonok itt jelennek meg."
 
+msgid "Text alignment"
+msgstr ""
+
 msgid "Text Box"
 msgstr "Szövegdoboz"
 
@@ -8886,6 +9074,9 @@ msgstr ""
 
 msgid "Text Effects"
 msgstr "Szövegeffektusok"
+
+msgid "Text effects"
+msgstr ""
 
 msgid "Text Effects and Typography"
 msgstr "Szövegeffektusok és tipográfia"
@@ -8959,6 +9150,9 @@ msgstr "thai"
 msgid "That format doesn't keep everything, so the document is still open. Save it as a Word document (.docx) to go on."
 msgstr "Ez a formátum nem őriz meg mindent, ezért a dokumentum nyitva maradt. A folytatáshoz mentsd Word-dokumentumként (.docx)."
 
+msgid "That is an open document. Choose another name for the embedded file."
+msgstr ""
+
 msgid "That password isn't right. Check it (passwords are case-sensitive) and try again."
 msgstr "Hibás jelszó. Ellenőrizd (a kis- és nagybetű számít), és próbáld újra."
 
@@ -8966,6 +9160,12 @@ msgid "That place is no longer in the document."
 msgstr ""
 
 msgid "The app"
+msgstr ""
+
+msgid "the app chooser reported an error"
+msgstr ""
+
+msgid "the app chooser's service stopped"
 msgstr ""
 
 msgid "The clipboard is empty."
@@ -8982,6 +9182,9 @@ msgstr "a kurzor nem táblázatban van"
 
 msgid "The date it is today"
 msgstr "A mai dátum"
+
+msgid "The document changed. Choose Export again to confirm the current document."
+msgstr ""
 
 msgid "The document has no bookmarks yet."
 msgstr "A dokumentumban még nincs könyvjelző."
@@ -9058,6 +9261,9 @@ msgstr ""
 msgid "The picture on the clipboard couldn't be read: {error}"
 msgstr ""
 
+msgid "the portal closed without answering"
+msgstr ""
+
 msgid "The preferences file held values {app} can't read for {paths}. Those settings are back to their defaults; the rest of your preferences loaded."
 msgstr ""
 
@@ -9069,6 +9275,9 @@ msgstr "A nyomtatót, a kétoldalas nyomtatást és a laponkénti oldalszámot a
 
 msgid "The recipient-list field that fills each part of an address block and greeting line."
 msgstr "A címzettlista mezője, amely a címblokk és a megszólítás egyes részeit kitölti."
+
+msgid "The selection changed before the embedded file could be saved. Select the object and try again."
+msgstr ""
 
 msgid "The spelling and grammar check is complete."
 msgstr "A helyesírás- és nyelvhelyesség-ellenőrzés befejeződött."
@@ -9213,6 +9422,15 @@ msgstr ""
 
 msgid "this item is already at the top level"
 msgstr "ez az elem már a legfelső szinten van"
+
+msgid "This kind of file can only be saved, not opened from the document."
+msgstr ""
+
+msgid "This link is not a valid web or email address"
+msgstr ""
+
+msgid "This object holds {name}."
+msgstr ""
 
 msgid "This page"
 msgstr "Ez az oldal"
@@ -10066,6 +10284,9 @@ msgstr "Nyomtatandó oldalak: {count}/{total}"
 msgid "{count} of {total} recipients will be merged."
 msgstr "{total} címzettből {count} kerül egyesítésre."
 
+msgid "{count} previous versions kept beside your documents will be deleted permanently. The saved documents themselves are not touched."
+msgstr ""
+
 msgid "{c} of {n}{more}"
 msgstr ""
 
@@ -10171,6 +10392,9 @@ msgstr "{name}   {height} × {width} mm"
 msgid "{name}  {size} all"
 msgstr ""
 
+msgid "{name} (embedded)"
+msgstr ""
+
 msgid "{name} (missing)"
 msgstr ""
 
@@ -10197,6 +10421,9 @@ msgstr ""
 
 msgid "{name} wasn't found."
 msgstr "Nem található: {name}"
+
+msgid "{n} characters"
+msgstr ""
 
 msgid "{n} cm"
 msgstr ""
@@ -10295,6 +10522,9 @@ msgstr ""
 
 msgid "{n} pt"
 msgstr "{n} pt"
+
+msgid "{n} pt and above"
+msgstr ""
 
 msgctxt "@plural"
 msgid "{n} reply"

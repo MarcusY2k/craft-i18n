@@ -37,6 +37,9 @@ msgstr " ޞަފްޙާ {p} ގައި"
 msgid " · password-protected"
 msgstr " · ޕާސްވޯޑުން ހިމާޔަތްކޮށްފައި"
 
+msgid "(default)"
+msgstr ""
+
 msgid "(page {p})"
 msgstr ""
 
@@ -4764,6 +4767,9 @@ msgstr "ޑޮކިއުމަންޓްގެ ފޮންޓްތައް ހޯދަނީ…"
 msgid "Finding fields… page {d} of {t}"
 msgstr ""
 
+msgid "Finding printers…"
+msgstr ""
+
 msgid "Finish composing text before applying this action."
 msgstr ""
 
@@ -8634,8 +8640,14 @@ msgstr "ޞަފްޙާގެ ބޯޑަރު ޕްރިންޓްކުރޭ"
 msgid "Print pages"
 msgstr ""
 
+msgid "Print preview image"
+msgstr ""
+
 msgid "Print production"
 msgstr "ޕްރިންޓް ޕްރޮޑަކްޝަން"
+
+msgid "Print settings"
+msgstr ""
 
 msgid "Print single-sided. Keep the sheets in order, cut at the marks, then stack the piles left to right, top to bottom."
 msgstr "އެއް ފަރާތަށް ޕްރިންޓްކުރޭ. ޝީޓްތައް ތަރުތީބުން ބަހައްޓައި، ނިޝާންތަކުން ކަނޑައި، ދެން ގޮނޑިތައް ވާތުން ކަނާތަށް، މަތިން ތިރިއަށް އެކަތިކުރޭ."
@@ -10228,6 +10240,9 @@ msgstr "ފުރަތަމަ ޕާސްވޯޑުން ރައްކާތެރިކޮށްފައ
 msgid "Select a placed signature first"
 msgstr ""
 
+msgid "Select a printer"
+msgstr ""
+
 msgid "Select a text box or an image first"
 msgstr ""
 
@@ -10535,6 +10550,9 @@ msgstr "ޝޭޑިންގްތައް"
 
 msgid "Shared Field Properties"
 msgstr "ހިއްސާކުރާ ފީލްޑްގެ ޕްރޮޕަޓީޒް"
+
+msgid "Sheet {p} of {n}"
+msgstr ""
 
 msgid "Sheet {s} of {n}"
 msgstr "ޝީޓް {s} / {n}"

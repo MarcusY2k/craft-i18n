@@ -560,6 +560,9 @@ msgstr "ଠିକଣା:"
 msgid "Address\nBlock"
 msgstr "ଠିକଣା\nବ୍ଲକ"
 
+msgid "Adjust right indent for document grid"
+msgstr ""
+
 #, fuzzy
 msgid "Adjust spaces when pasting after punctuation"
 msgstr "ବିରାମ ଚିହ୍ନ ପରେ ପେଷ୍ଟ କଲାବେଳେ ସ୍ପେସ ଠିକ କରନ୍ତୁ"
@@ -1115,6 +1118,12 @@ msgstr "ସ୍ୱୟଂଚାଳିତ ଆପଣଙ୍କ ସିଷ୍ଟମର 
 msgid "Automatic numbered lists"
 msgstr "ସ୍ୱୟଂଚାଳିତ କ୍ରମାଙ୍କିତ ତାଲିକା"
 
+msgid "Automatic space after"
+msgstr ""
+
+msgid "Automatic space before"
+msgstr ""
+
 #, fuzzy
 msgid "Automatic Table 1 (3 levels)"
 msgstr "ସ୍ୱୟଂଚାଳିତ ସୂଚୀ 1 (3 ସ୍ତର)"
@@ -1512,6 +1521,9 @@ msgstr "ବିଭାଜକ ସହ ବନ୍ଧନୀ"
 msgid "Brazil"
 msgstr "ବ୍ରାଜିଲ"
 
+msgid "Break Latin words at line end"
+msgstr ""
+
 #, fuzzy
 msgid "Breaks"
 msgstr "ବିରାମ"
@@ -1891,6 +1903,9 @@ msgstr "ଯେଉଁ ଶୈଳୀରୁ ଅଧ୍ୟାୟ ଆରମ୍ଭ ହ�
 msgid "Character Border"
 msgstr "ଅକ୍ଷର ବର୍ଡର"
 
+msgid "Character border"
+msgstr ""
+
 #, fuzzy
 msgid "Character code:"
 msgstr "ଅକ୍ଷର କୋଡ:"
@@ -2014,6 +2029,9 @@ msgstr "ଟାଇପ କରିବା ସମୟରେ ବନାନ ଯାଞ୍�
 msgid "Check spelling as you type"
 msgstr "ଟାଇପ କରିବା ସମୟରେ ବନାନ ଯାଞ୍ଚ କରନ୍ତୁ"
 
+msgid "Check your browser for the font download page."
+msgstr ""
+
 #, fuzzy
 msgid "Check\nAccessibility"
 msgstr "ଅଭିଗମ୍ୟତା\nଯାଞ୍ଚ କରନ୍ତୁ"
@@ -2076,6 +2094,9 @@ msgstr ""
 msgid "Choose a workspace"
 msgstr "ଏକ ୱର୍କସ୍ପେସ ବାଛନ୍ତୁ"
 
+msgid "Choose an app to open the file with."
+msgstr ""
+
 #, fuzzy
 msgid "Choose date"
 msgstr "ତାରିଖ ବାଛନ୍ତୁ"
@@ -2091,6 +2112,9 @@ msgstr "ତାଲିକା ଆଇଟମ ବାଛନ୍ତୁ"
 #, fuzzy
 msgid "Choose the sheet that holds the recipients."
 msgstr "ପ୍ରାପ୍ତକର୍ତ୍ତାମାନେ ଥିବା ସିଟଟି ବାଛନ୍ତୁ।"
+
+msgid "Circle above"
+msgstr ""
 
 #, fuzzy
 msgid "Circle area from its radius"
@@ -2350,6 +2374,9 @@ msgstr "ଡକ୍ୟୁମେଣ୍ଟ ଏକତ୍ର କରନ୍ତୁ"
 msgid "Combo Box Content Control"
 msgstr "କମ୍ବୋ ବକ୍ସ ବିଷୟବସ୍ତୁ କଣ୍ଟ୍ରୋଲ"
 
+msgid "Comma above"
+msgstr ""
+
 #, fuzzy
 msgid "Commands"
 msgstr "କମାଣ୍ଡ"
@@ -2446,9 +2473,18 @@ msgstr "ତୁଳନା ସେଟିଂସ"
 msgid "Completed"
 msgstr "ସମ୍ପୂର୍ଣ୍ଣ ହୋଇଛି"
 
+msgid "Complex script"
+msgstr ""
+
+msgid "Complex-script language"
+msgstr ""
+
 #, fuzzy
 msgid "Compress Pictures"
 msgstr "ଛବି ସଙ୍କୋଚନ କରନ୍ତୁ"
+
+msgid "Compress punctuation at line start"
+msgstr ""
 
 #, fuzzy
 msgid "Compress punctuation at the start of a line"
@@ -2510,6 +2546,9 @@ msgstr "ପ୍ରସଙ୍ଗ ଅନୁସାରେ"
 #, fuzzy
 msgid "Context Menu"
 msgstr "ପ୍ରସଙ୍ଗ ମେନୁ"
+
+msgid "Contextual"
+msgstr ""
 
 #, fuzzy
 msgid "Contextual Tabs"
@@ -2693,6 +2732,9 @@ msgstr "ଇନଷ୍ଟଲ କରାଯାଇପାରିଲା ନାହିଁ:
 msgid "Couldn't listen on 127.0.0.1:{port}: {error}"
 msgstr "127.0.0.1:{port} ରେ ସଂଯୋଗ ଅପେକ୍ଷା କରାଯାଇପାରିଲା ନାହିଁ: {error}"
 
+msgid "Couldn't make a copy to open: {error}"
+msgstr ""
+
 #, fuzzy
 msgid "Couldn't make WordCraft the default: {error}"
 msgstr "WordCraft କୁ ଡିଫଲ୍ଟ କରାଯାଇପାରିଲା ନାହିଁ: {error}"
@@ -2716,6 +2758,9 @@ msgstr "ପସନ୍ଦ ସେଭ କରାଯାଇପାରିଲା ନାହ
 #, fuzzy
 msgid "Couldn't save {name}, so it is still open and nothing was lost: {error}"
 msgstr "{name} ସେଭ କରାଯାଇପାରିଲା ନାହିଁ, ତେଣୁ ଏହା ଏବେ ବି ଖୋଲା ଅଛି ଓ କିଛି ହଜିନାହିଁ: {error}"
+
+msgid "Couldn't show the app chooser ({error}). Use Save As instead."
+msgstr ""
 
 #, fuzzy
 msgid "Couldn't turn on downloading: {error}"
@@ -3320,6 +3365,9 @@ msgstr "ଛାଡ଼ି ଦିଅନ୍ତୁ…"
 msgid "Discord community"
 msgstr "Discord ସମୁଦାୟ"
 
+msgid "Discretionary"
+msgstr ""
+
 #, fuzzy
 msgid "Display for Review"
 msgstr "ସମୀକ୍ଷା ପାଇଁ ପ୍ରଦର୍ଶନ"
@@ -3478,6 +3526,9 @@ msgstr "ସମାନ ଶୈଳୀର ଅନୁଚ୍ଛେଦ ମଧ୍ୟରେ
 msgid "Don't capitalize after:"
 msgstr "ଏହା ପରେ ବଡ଼ ଅକ୍ଷର କରନ୍ତୁ ନାହିଁ:"
 
+msgid "Don't check spelling or grammar"
+msgstr ""
+
 #, fuzzy
 msgid "Don't hyphenate"
 msgstr "ହାଇଫେନେସନ କରନ୍ତୁ ନାହିଁ"
@@ -3500,6 +3551,12 @@ msgstr ""
 #, fuzzy
 msgid "Don't show this again"
 msgstr "ଏହା ପୁଣି ଦେଖାନ୍ତୁ ନାହିଁ"
+
+msgid "Dot above"
+msgstr ""
+
+msgid "Dot below"
+msgstr ""
 
 #, fuzzy
 msgid "Dot dash"
@@ -3616,6 +3673,9 @@ msgstr "ଡାଉନଲୋଡ ବନ୍ଦ ଅଛି। ଏକ ଭାଷା ଯ�
 msgid "Downloading the {language} dictionary…"
 msgstr "{language} ଅଭିଧାନ ଡାଉନଲୋଡ ହେଉଛି…"
 
+msgid "Downloading {name}"
+msgstr ""
+
 msgid "Downloading…"
 msgstr ""
 
@@ -3713,6 +3773,15 @@ msgstr "ପୂର୍ବ"
 #, fuzzy
 msgid "East Asian"
 msgstr "ପୂର୍ବ ଏସୀୟ"
+
+msgid "East Asian language"
+msgstr ""
+
+msgid "East Asian theme font"
+msgstr ""
+
+msgid "East Asian typography"
+msgstr ""
 
 #, fuzzy
 msgid "Ecuador"
@@ -3829,6 +3898,9 @@ msgstr "କୋଣଯୁକ୍ତ ତୀର ସଂଯୋଜକ"
 msgid "Elbow Connector"
 msgstr "କୋଣଯୁକ୍ତ ସଂଯୋଜକ"
 
+msgid "Embedded file"
+msgstr ""
+
 #, fuzzy
 msgid "Emphasis"
 msgstr "ଗୁରୁତ୍ୱ"
@@ -3836,6 +3908,9 @@ msgstr "ଗୁରୁତ୍ୱ"
 #, fuzzy
 msgid "Emphasis Mark"
 msgstr "ଗୁରୁତ୍ୱ ଚିହ୍ନ"
+
+msgid "Emphasis mark"
+msgstr ""
 
 #, fuzzy
 msgid "Empty Matrices"
@@ -4173,9 +4248,15 @@ msgstr "ଘାତାଙ୍କୀୟ ଶ୍ରେଣୀ"
 msgid "Export a copy to share (PDF, Word document)"
 msgstr ""
 
+msgid "Export copy"
+msgstr ""
+
 #, fuzzy
 msgid "Export Page as PNG"
 msgstr "ପୃଷ୍ଠାକୁ PNG ଭାବେ ରପ୍ତାନି କରନ୍ତୁ"
+
+msgid "Export radio choices"
+msgstr ""
 
 #, fuzzy
 msgid "Extend Selection"
@@ -4404,6 +4485,9 @@ msgstr "ପ୍ରଥମ ସ୍ତମ୍ଭ"
 #, fuzzy
 msgid "First line"
 msgstr "ପ୍ରଥମ ଲାଇନ"
+
+msgid "First line (characters)"
+msgstr ""
 
 #, fuzzy
 msgid "First line:"
@@ -4962,6 +5046,9 @@ msgstr "ହ୍ୟାଙ୍ଗିଂ"
 msgid "Hanging Indent"
 msgstr "ହ୍ୟାଙ୍ଗିଂ ଇଣ୍ଡେଣ୍ଟ"
 
+msgid "Hanging punctuation"
+msgstr ""
+
 #, fuzzy
 msgid "Hardness:"
 msgstr "କଠିନତା:"
@@ -5051,6 +5138,9 @@ msgstr ""
 msgid "Hidden bookmarks"
 msgstr "ଲୁଚିଥିବା ବୁକମାର୍କ"
 
+msgid "Hidden in web view"
+msgstr ""
+
 #, fuzzy
 msgid "Hidden text is not shown unless you display it."
 msgstr "ଲୁଚିଥିବା ଟେକ୍ସଟ ଆପଣ ନ ଦେଖାଇଲେ ଦେଖାଯାଏ ନାହିଁ।"
@@ -5119,10 +5209,19 @@ msgstr "ମର୍ଜ ଫିଲ୍ଡ\nହାଇଲାଇଟ କରନ୍ତୁ"
 msgid "Highlighter"
 msgstr "ହାଇଲାଇଟର"
 
+msgid "Highlighter off"
+msgstr ""
+
+msgid "Highlighter off: {error}"
+msgstr ""
+
 #, fuzzy
 msgctxt "numerals"
 msgid "Hindi"
 msgstr "ଆରବୀ-ଭାରତୀୟ"
+
+msgid "Historical"
+msgstr ""
 
 #, fuzzy
 msgid "History Brush Source"
@@ -5993,6 +6092,9 @@ msgstr "ପରବର୍ତ୍ତୀ ସହ ରଖନ୍ତୁ"
 msgid "Keeps the fonts and formatting of the copied text."
 msgstr "କପି କରାଯାଇଥିବା ଟେକ୍ସଟର ଫଣ୍ଟ ଓ ଫର୍ମାଟିଂ ରଖେ।"
 
+msgid "Kerning for fonts"
+msgstr ""
+
 #, fuzzy
 msgid "Kerning for fonts:"
 msgstr "ଯେଉଁ ଫଣ୍ଟ ପାଇଁ କର୍ଣ୍ଣିଂ:"
@@ -6002,6 +6104,9 @@ msgid "Keyboard shortcuts:"
 msgstr "କୀବୋର୍ଡ ସର୍ଟକଟ:"
 
 msgid "Keys for this command:"
+msgstr ""
+
+msgid "Kinsoku line breaking"
 msgstr ""
 
 #, fuzzy
@@ -6176,6 +6281,9 @@ msgstr "ଦୁଇଥର ବାମ ବନ୍ଧନୀ"
 msgid "Left indent"
 msgstr "ବାମ ଇଣ୍ଡେଣ୍ଟ"
 
+msgid "Left indent (characters)"
+msgstr ""
+
 #, fuzzy
 msgid "Left Margin"
 msgstr "ବାମ ମାର୍ଜିନ"
@@ -6317,6 +6425,9 @@ msgstr "ଲାଇସେନ୍ସ"
 #, fuzzy
 msgid "Liechtenstein"
 msgstr "ଲିଚେଟେନଷ୍ଟାଇନ"
+
+msgid "Ligatures"
+msgstr ""
 
 #, fuzzy
 msgid "Light Variations"
@@ -6489,6 +6600,9 @@ msgstr "ପୂର୍ବବର୍ତ୍ତୀ ସହ ଲିଙ୍କ କରନ୍
 msgid "Link to:"
 msgstr "ଯାହା ସହ ଲିଙ୍କ କରିବେ:"
 
+msgid "Linked style"
+msgstr ""
+
 #, fuzzy
 msgid "Linked style (paragraph and character)"
 msgstr "ଲିଙ୍କ ହୋଇଥିବା ଶୈଳୀ (ଅନୁଚ୍ଛେଦ ଓ ଅକ୍ଷର)"
@@ -6512,6 +6626,9 @@ msgstr "ତାଲିକା ସଂଜ୍ଞା"
 #, fuzzy
 msgid "List entries"
 msgstr "ତାଲିକା ଏଣ୍ଟ୍ରି"
+
+msgid "List item level"
+msgstr ""
 
 #, fuzzy
 msgid "List Paragraph"
@@ -7466,6 +7583,9 @@ msgstr "ମେଳ ଖାଉଥିବା କୌଣସି ସେଟିଂସ ନ�
 msgid "No model credits were built into this copy."
 msgstr "ଏହି କପିରେ ମଡେଲର ଶ୍ରେୟ ତଥ୍ୟ ଅନ୍ତର୍ଭୁକ୍ତ ନାହିଁ।"
 
+msgid "no name on the session bus"
+msgstr ""
+
 #, fuzzy
 msgid "No new sources in that file"
 msgstr "ସେହି ଫାଇଲରେ କୌଣସି ନୂଆ ଉତ୍ସ ନାହିଁ"
@@ -8028,6 +8148,12 @@ msgstr "ସିଷ୍ଟମର ଫାଇଲ ଡାଏଲଗ ଦେଖା ନଗ�
 msgid "Open path"
 msgstr "ଖୋଲିବା ପଥ"
 
+msgid "Open With shows your system's list of apps to choose from. Save As saves a copy."
+msgstr ""
+
+msgid "Open With…"
+msgstr ""
+
 #, fuzzy
 msgid "Open {app}"
 msgstr "{app} ଖୋଲନ୍ତୁ"
@@ -8043,6 +8169,12 @@ msgstr "OpenDocument ଟେକ୍ସଟ (*.odt)"
 #, fuzzy
 msgid "OpenDocument Text Template (*.ott)"
 msgstr "OpenDocument ଟେକ୍ସଟ ଟେମ୍ପଲେଟ (*.ott)"
+
+msgid "Opening embedded files isn't available on this system yet. Save a copy instead."
+msgstr ""
+
+msgid "Opening embedded files isn't available on this system yet. You can save a copy."
+msgstr ""
 
 msgid "Opening print dialog…"
 msgstr ""
@@ -8705,6 +8837,10 @@ msgstr "ଯୋଗ ସମାନ"
 msgid "Points and above"
 msgstr "ପଏଣ୍ଟ ଓ ଅଧିକ"
 
+msgctxt "kerningThreshold"
+msgid "Points and above"
+msgstr ""
+
 #, fuzzy
 msgid "Polish"
 msgstr "ପୋଲିସ"
@@ -9035,6 +9171,12 @@ msgstr "ଘାତ ସହ କରଣୀ"
 msgid "Radicals"
 msgstr "କରଣୀ"
 
+msgid "Radio choice"
+msgstr ""
+
+msgid "Radio choices will become locked labels in the Word copy."
+msgstr ""
+
 #, fuzzy
 msgid "Raised/lowered"
 msgstr "ଉପରକୁ/ତଳକୁ"
@@ -9134,6 +9276,15 @@ msgstr "ପ୍ରାପ୍ତକର୍ତ୍ତା"
 #, fuzzy
 msgid "Recipients: {count}"
 msgstr "ପ୍ରାପ୍ତକର୍ତ୍ତା: {count}"
+
+msgid "Reclaim"
+msgstr ""
+
+msgid "Reclaim temporary save backups"
+msgstr ""
+
+msgid "Reclaim temporary save backups?"
+msgstr ""
 
 #, fuzzy
 msgid "Recolor a one-color picture, such as an icon"
@@ -9682,6 +9833,9 @@ msgstr "ଦୁଇଥର ଡାହାଣ ବନ୍ଧନୀ"
 msgid "Right indent"
 msgstr "ଡାହାଣ ଇଣ୍ଡେଣ୍ଟ"
 
+msgid "Right indent (characters)"
+msgstr ""
+
 #, fuzzy
 msgid "Right Margin"
 msgstr "ଡାହାଣ ମାର୍ଜିନ"
@@ -9701,6 +9855,9 @@ msgstr "ଡାହାଣରୁ ବାମ ବିଭାଗ"
 #, fuzzy
 msgid "Right-to-Left Table"
 msgstr "ଡାହାଣରୁ ବାମ ସାରଣୀ"
+
+msgid "Right-to-left text"
+msgstr ""
 
 #, fuzzy
 msgid "Right-to-Left Text Direction"
@@ -9821,6 +9978,9 @@ msgstr "ଅନ୍ୟ ଫର୍ମାଟରେ ଏକ କପି ସେଭ କର�
 msgid "Save and Update"
 msgstr "ସେଭ ଓ ଅପଡେଟ କରନ୍ତୁ"
 
+msgid "Save as ODT to keep the radio groups editable."
+msgstr ""
+
 #, fuzzy
 msgid "Save as Word Template…"
 msgstr "Word ଟେମ୍ପଲେଟ ଭାବେ ସେଭ କରନ୍ତୁ…"
@@ -9844,6 +10004,9 @@ msgstr "ସ୍ୱୟଂ ସେଭ ଚାଲୁ କରିବାକୁ ଡକ୍�
 #, fuzzy
 msgid "Save these pages as PDF…"
 msgstr "ଏହି ପୃଷ୍ଠାଗୁଡ଼ିକୁ PDF ଭାବେ ସେଭ କରନ୍ତୁ…"
+
+msgid "Saved {path}"
+msgstr ""
 
 #, fuzzy
 msgid "Saved. Edits in the formatted view meant writing the Markdown out again, so its own layout wasn't kept."
@@ -10909,6 +11072,9 @@ msgstr "SmartArt ଶୈଳୀ"
 msgid "Smooth scrolling and zooming, and menus and buttons that fade in. Off shows every change at once."
 msgstr "ମସୃଣ ସ୍କ୍ରୋଲିଂ ଓ ଜୁମିଂ, ଏବଂ ଧୀରେ ଧୀରେ ଦେଖାଯାଉଥିବା ମେନୁ ଓ ବଟନ। ବନ୍ଦ ଥିଲେ ପ୍ରତ୍ୟେକ ପରିବର୍ତ୍ତନ ତୁରନ୍ତ ଦେଖାଯାଏ।"
 
+msgid "Snap to grid"
+msgstr ""
+
 #, fuzzy
 msgid "Soft Edge"
 msgstr "କୋମଳ ଧାର"
@@ -10997,6 +11163,9 @@ msgstr "ସ୍ପେସ"
 msgid "Space after"
 msgstr "ପରେ ବ୍ୟବଧାନ"
 
+msgid "Space after (lines)"
+msgstr ""
+
 #, fuzzy
 msgid "Space after: {pt} pt"
 msgstr "ପରେ ବ୍ୟବଧାନ: {pt} pt"
@@ -11005,12 +11174,21 @@ msgstr "ପରେ ବ୍ୟବଧାନ: {pt} pt"
 msgid "Space before"
 msgstr "ପୂର୍ବରୁ ବ୍ୟବଧାନ"
 
+msgid "Space before (lines)"
+msgstr ""
+
 msgid "Space before/after:"
 msgstr ""
 
 #, fuzzy
 msgid "Space before: {pt} pt"
 msgstr "ପୂର୍ବରୁ ବ୍ୟବଧାନ: {pt} pt"
+
+msgid "Space between East Asian and Latin text"
+msgstr ""
+
+msgid "Space between East Asian text and numbers"
+msgstr ""
 
 #, fuzzy
 msgid "Spacing (pt):"
@@ -11251,6 +11429,10 @@ msgstr "ଷ୍ଟୁଡିଓ ପ୍ରଚ୍ଛଦ"
 msgid "Studio handbook"
 msgstr "ଷ୍ଟୁଡିଓ ହ୍ୟାଣ୍ଡବୁକ"
 
+msgctxt "template"
+msgid "Studio handbook"
+msgstr ""
+
 msgid "Studio handbook (sample)"
 msgstr ""
 
@@ -11445,6 +11627,9 @@ msgstr "ୱିଣ୍ଡୋ\nବଦଳାନ୍ତୁ"
 #, fuzzy
 msgid "Switzerland"
 msgstr "ସ୍ୱିଜରଲ୍ୟାଣ୍ଡ"
+
+msgid "Symbol font"
+msgstr ""
 
 #, fuzzy
 msgid "Symbol…"
@@ -11657,6 +11842,9 @@ msgstr "ଟେମ୍ପଲେଟ ଓ ଆଡ-ଇନ"
 msgid "Templates you save in your templates folder show up here."
 msgstr "ଆପଣଙ୍କ ଟେମ୍ପଲେଟ ଫୋଲ୍ଡରରେ ସେଭ କରିଥିବା ଟେମ୍ପଲେଟ ଏଠାରେ ଦେଖାଯାଏ।"
 
+msgid "Text alignment"
+msgstr ""
+
 #, fuzzy
 msgid "Text Box"
 msgstr "ଟେକ୍ସଟ ବକ୍ସ"
@@ -11688,6 +11876,9 @@ msgstr "ଟେକ୍ସଟ ଦିଗ"
 #, fuzzy
 msgid "Text Effects"
 msgstr "ଟେକ୍ସଟ ପ୍ରଭାବ"
+
+msgid "Text effects"
+msgstr ""
 
 #, fuzzy
 msgid "Text Effects and Typography"
@@ -11784,6 +11975,9 @@ msgstr "ଥାଇ"
 msgid "That format doesn't keep everything, so the document is still open. Save it as a Word document (.docx) to go on."
 msgstr "ସେହି ଫର୍ମାଟ ସବୁକିଛି ରଖେ ନାହିଁ, ତେଣୁ ଡକ୍ୟୁମେଣ୍ଟଟି ଏବେ ବି ଖୋଲା ଅଛି। ଆଗକୁ ବଢ଼ିବାକୁ ଏହାକୁ Word ଡକ୍ୟୁମେଣ୍ଟ (.docx) ଭାବେ ସେଭ କରନ୍ତୁ।"
 
+msgid "That is an open document. Choose another name for the embedded file."
+msgstr ""
+
 #, fuzzy
 msgid "That password isn't right. Check it (passwords are case-sensitive) and try again."
 msgstr "ସେହି ପାସୱାର୍ଡ ଠିକ ନୁହେଁ। ଯାଞ୍ଚ କରନ୍ତୁ (ପାସୱାର୍ଡରେ ଛୋଟ-ବଡ଼ ଅକ୍ଷରର ପାର୍ଥକ୍ୟ ଥାଏ) ଏବଂ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।"
@@ -11795,6 +11989,12 @@ msgstr "ସେହି ସ୍ଥାନ ଆଉ ଡକ୍ୟୁମେଣ୍ଟରେ
 #, fuzzy
 msgid "The app"
 msgstr "ଆପ"
+
+msgid "the app chooser reported an error"
+msgstr ""
+
+msgid "the app chooser's service stopped"
+msgstr ""
 
 #, fuzzy
 msgid "The clipboard is empty."
@@ -11815,6 +12015,9 @@ msgstr "କର୍ସର ସାରଣୀରେ ନାହିଁ"
 #, fuzzy
 msgid "The date it is today"
 msgstr "ଆଜିର ତାରିଖ"
+
+msgid "The document changed. Choose Export again to confirm the current document."
+msgstr ""
 
 #, fuzzy
 msgid "The document has no bookmarks yet."
@@ -11915,6 +12118,9 @@ msgstr "ଛବିଟି ପଢ଼ାଯାଇପାରିଲା ନାହିଁ"
 msgid "The picture on the clipboard couldn't be read: {error}"
 msgstr "କ୍ଲିପବୋର୍ଡର ଛବି ପଢ଼ାଯାଇପାରିଲା ନାହିଁ: {error}"
 
+msgid "the portal closed without answering"
+msgstr ""
+
 #, fuzzy
 msgid "The preferences file held values {app} can't read for {paths}. Those settings are back to their defaults; the rest of your preferences loaded."
 msgstr "ପସନ୍ଦ ଫାଇଲରେ {paths} ପାଇଁ ଏପରି ମୂଲ୍ୟ ଥିଲା ଯାହା {app} ପଢ଼ିପାରିବ ନାହିଁ। ସେହି ସେଟିଂସଗୁଡ଼ିକ ଡିଫଲ୍ଟକୁ ଫେରିଛି; ଆପଣଙ୍କ ଅନ୍ୟ ସବୁ ପସନ୍ଦ ଲୋଡ ହେଲା।"
@@ -11929,6 +12135,9 @@ msgstr ""
 #, fuzzy
 msgid "The recipient-list field that fills each part of an address block and greeting line."
 msgstr "ପ୍ରାପ୍ତକର୍ତ୍ତା ତାଲିକାର ଯେଉଁ ଫିଲ୍ଡ ଠିକଣା ବ୍ଲକ ଓ ଅଭିବାଦନ ଲାଇନର ପ୍ରତ୍ୟେକ ଅଂଶ ପୂରଣ କରେ।"
+
+msgid "The selection changed before the embedded file could be saved. Select the object and try again."
+msgstr ""
 
 #, fuzzy
 msgid "The spelling and grammar check is complete."
@@ -12119,6 +12328,15 @@ msgstr "ଏହା ଏକ ବୈଧ ରେଗୁଲାର ଏକ୍ସପ୍ର�
 #, fuzzy
 msgid "this item is already at the top level"
 msgstr "ଏହି ଆଇଟମ ପୂର୍ବରୁ ସର୍ବୋଚ୍ଚ ସ୍ତରରେ ଅଛି"
+
+msgid "This kind of file can only be saved, not opened from the document."
+msgstr ""
+
+msgid "This link is not a valid web or email address"
+msgstr ""
+
+msgid "This object holds {name}."
+msgstr ""
 
 #, fuzzy
 msgid "This page"
@@ -13231,6 +13449,9 @@ msgstr "{total} ରୁ {count} ଟି ପୃଷ୍ଠା ମୁଦ୍ରଣ ହ�
 msgid "{count} of {total} recipients will be merged."
 msgstr "{total} ରୁ {count} ଜଣ ପ୍ରାପ୍ତକର୍ତ୍ତା ମର୍ଜ ହେବେ।"
 
+msgid "{count} previous versions kept beside your documents will be deleted permanently. The saved documents themselves are not touched."
+msgstr ""
+
 #, fuzzy
 msgid "{c} of {n}{more}"
 msgstr "{c} / {n}{more}"
@@ -13361,6 +13582,9 @@ msgstr "{name}   {height} × {width} ମିମି"
 msgid "{name}  {size} all"
 msgstr "{name}  {size} ସବୁ"
 
+msgid "{name} (embedded)"
+msgstr ""
+
 #, fuzzy
 msgid "{name} (missing)"
 msgstr "{name} (ଅନୁପସ୍ଥିତ)"
@@ -13394,6 +13618,9 @@ msgstr "{name} ଭୂଲମ୍ବ"
 #, fuzzy
 msgid "{name} wasn't found."
 msgstr "{name} ମିଳିଲା ନାହିଁ।"
+
+msgid "{n} characters"
+msgstr ""
 
 #, fuzzy
 msgid "{n} cm"
@@ -13509,6 +13736,9 @@ msgid "{n} pica"
 msgstr "{n} ପାଇକା"
 
 msgid "{n} pt"
+msgstr ""
+
+msgid "{n} pt and above"
 msgstr ""
 
 #, fuzzy

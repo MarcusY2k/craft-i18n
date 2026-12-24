@@ -432,6 +432,9 @@ msgstr "Адрес:"
 msgid "Address\nBlock"
 msgstr "Адресен\nблок"
 
+msgid "Adjust right indent for document grid"
+msgstr ""
+
 msgid "Adjust spaces when pasting after punctuation"
 msgstr ""
 
@@ -856,6 +859,12 @@ msgstr "„Автоматично“ следва езика на система
 msgid "Automatic numbered lists"
 msgstr "Автоматични номерирани списъци"
 
+msgid "Automatic space after"
+msgstr ""
+
+msgid "Automatic space before"
+msgstr ""
+
 msgid "Automatic Table 1 (3 levels)"
 msgstr "Автоматично съдържание 1 (3 нива)"
 
@@ -1156,6 +1165,9 @@ msgstr "Скоби с разделители"
 msgid "Brazil"
 msgstr "Бразилия"
 
+msgid "Break Latin words at line end"
+msgstr ""
+
 msgid "Breaks"
 msgstr "Прекъсвания"
 
@@ -1450,6 +1462,9 @@ msgstr "Главите започват с:"
 msgid "Character Border"
 msgstr "Граница на знак"
 
+msgid "Character border"
+msgstr ""
+
 msgid "Character code:"
 msgstr "Код на знака:"
 
@@ -1543,6 +1558,9 @@ msgstr "Проверка на правописа при въвеждане"
 msgid "Check spelling as you type"
 msgstr "Проверка на правописа при въвеждане"
 
+msgid "Check your browser for the font download page."
+msgstr ""
+
 msgid "Check\nAccessibility"
 msgstr "Проверка на\nдостъпността"
 
@@ -1591,6 +1609,9 @@ msgstr "Изберете клавишна комбинация"
 msgid "Choose a workspace"
 msgstr ""
 
+msgid "Choose an app to open the file with."
+msgstr ""
+
 msgid "Choose date"
 msgstr ""
 
@@ -1602,6 +1623,9 @@ msgstr "Избор на елемент от списъка"
 
 msgid "Choose the sheet that holds the recipients."
 msgstr "Изберете листа, който съдържа получателите."
+
+msgid "Circle above"
+msgstr ""
 
 msgid "Circle area from its radius"
 msgstr "Лице на кръг по радиуса му"
@@ -1798,6 +1822,9 @@ msgstr "Комбиниране на документи"
 msgid "Combo Box Content Control"
 msgstr "Контрола за съдържание с комбинирано поле"
 
+msgid "Comma above"
+msgstr ""
+
 msgid "Commands"
 msgstr "Команди"
 
@@ -1870,8 +1897,17 @@ msgstr "Настройки за сравняване"
 msgid "Completed"
 msgstr ""
 
+msgid "Complex script"
+msgstr ""
+
+msgid "Complex-script language"
+msgstr ""
+
 msgid "Compress Pictures"
 msgstr "Компресиране на изображенията"
+
+msgid "Compress punctuation at line start"
+msgstr ""
 
 msgid "Compress punctuation at the start of a line"
 msgstr "Сгъстяване на пунктуацията в началото на реда"
@@ -1917,6 +1953,9 @@ msgid "Context"
 msgstr ""
 
 msgid "Context Menu"
+msgstr ""
+
+msgid "Contextual"
 msgstr ""
 
 msgid "Contextual Tabs"
@@ -2057,6 +2096,9 @@ msgstr ""
 msgid "Couldn't listen on 127.0.0.1:{port}: {error}"
 msgstr ""
 
+msgid "Couldn't make a copy to open: {error}"
+msgstr ""
+
 msgid "Couldn't make WordCraft the default: {error}"
 msgstr "WordCraft не можа да стане приложение по подразбиране: {error}"
 
@@ -2073,6 +2115,9 @@ msgid "Couldn't save preferences: {error}. Retrying…"
 msgstr ""
 
 msgid "Couldn't save {name}, so it is still open and nothing was lost: {error}"
+msgstr ""
+
+msgid "Couldn't show the app chooser ({error}). Use Save As instead."
 msgstr ""
 
 msgid "Couldn't turn on downloading: {error}"
@@ -2531,6 +2576,9 @@ msgstr ""
 msgid "Discord community"
 msgstr "Общност в Discord"
 
+msgid "Discretionary"
+msgstr ""
+
 msgid "Display for Review"
 msgstr "Показване за преглед"
 
@@ -2651,6 +2699,9 @@ msgstr "Без добавяне на разстояние между абзац�
 msgid "Don't capitalize after:"
 msgstr "Без главна буква след:"
 
+msgid "Don't check spelling or grammar"
+msgstr ""
+
 msgid "Don't hyphenate"
 msgstr "Без сричкопренасяне"
 
@@ -2667,6 +2718,12 @@ msgid "Don't show me this tip again"
 msgstr "Не показвай повече този съвет"
 
 msgid "Don't show this again"
+msgstr ""
+
+msgid "Dot above"
+msgstr ""
+
+msgid "Dot below"
 msgstr ""
 
 msgid "Dot dash"
@@ -2756,6 +2813,9 @@ msgstr "Изтеглянето е изключено. Щракването въ�
 msgid "Downloading the {language} dictionary…"
 msgstr ""
 
+msgid "Downloading {name}"
+msgstr ""
+
 msgid "Downloading…"
 msgstr ""
 
@@ -2829,6 +2889,15 @@ msgid "East"
 msgstr ""
 
 msgid "East Asian"
+msgstr ""
+
+msgid "East Asian language"
+msgstr ""
+
+msgid "East Asian theme font"
+msgstr ""
+
+msgid "East Asian typography"
 msgstr ""
 
 msgid "Ecuador"
@@ -2918,10 +2987,16 @@ msgstr "Начупен съединител със стрелка"
 msgid "Elbow Connector"
 msgstr "Начупен съединител"
 
+msgid "Embedded file"
+msgstr ""
+
 msgid "Emphasis"
 msgstr "Акцент"
 
 msgid "Emphasis Mark"
+msgstr ""
+
+msgid "Emphasis mark"
 msgstr ""
 
 msgid "Empty Matrices"
@@ -3182,8 +3257,14 @@ msgstr "Експоненциален ред"
 msgid "Export a copy to share (PDF, Word document)"
 msgstr "Експортиране на копие за споделяне (PDF, документ на Word)"
 
+msgid "Export copy"
+msgstr ""
+
 msgid "Export Page as PNG"
 msgstr "Експортиране на страницата като PNG"
+
+msgid "Export radio choices"
+msgstr ""
 
 msgid "Extend Selection"
 msgstr "Разширяване на селекцията"
@@ -3358,6 +3439,9 @@ msgstr "Първа колона"
 
 msgid "First line"
 msgstr "Първи ред"
+
+msgid "First line (characters)"
+msgstr ""
 
 msgid "First line:"
 msgstr "Първи ред:"
@@ -3782,6 +3866,9 @@ msgstr ""
 msgid "Hanging Indent"
 msgstr "Висящ отстъп"
 
+msgid "Hanging punctuation"
+msgstr ""
+
 msgid "Hardness:"
 msgstr ""
 
@@ -3851,6 +3938,9 @@ msgstr "Здравейте! Аз съм Nib, вашият асистент за 
 msgid "Hidden bookmarks"
 msgstr "Скрити отметки"
 
+msgid "Hidden in web view"
+msgstr ""
+
 msgid "Hidden text is not shown unless you display it."
 msgstr ""
 
@@ -3902,8 +3992,17 @@ msgstr "Осветяване на\nполетата за обединяване"
 msgid "Highlighter"
 msgstr "Маркер"
 
+msgid "Highlighter off"
+msgstr ""
+
+msgid "Highlighter off: {error}"
+msgstr ""
+
 msgctxt "numerals"
 msgid "Hindi"
+msgstr ""
+
+msgid "Historical"
 msgstr ""
 
 msgid "History Brush Source"
@@ -4566,6 +4665,9 @@ msgstr "Заедно със следващия"
 msgid "Keeps the fonts and formatting of the copied text."
 msgstr "Запазва шрифтовете и форматирането на копирания текст."
 
+msgid "Kerning for fonts"
+msgstr ""
+
 msgid "Kerning for fonts:"
 msgstr "Кернинг на шрифтове:"
 
@@ -4574,6 +4676,9 @@ msgstr "Клавишни комбинации:"
 
 msgid "Keys for this command:"
 msgstr "Клавиши за тази команда:"
+
+msgid "Kinsoku line breaking"
+msgstr ""
 
 msgid "Kuwait"
 msgstr "Кувейт"
@@ -4705,6 +4810,9 @@ msgstr "Двойна лява скоба"
 msgid "Left indent"
 msgstr "Ляв отстъп"
 
+msgid "Left indent (characters)"
+msgstr ""
+
 msgid "Left Margin"
 msgstr "Ляво поле"
 
@@ -4813,6 +4921,9 @@ msgstr ""
 
 msgid "Liechtenstein"
 msgstr "Лихтенщайн"
+
+msgid "Ligatures"
+msgstr ""
 
 msgid "Light Variations"
 msgstr "Светли варианти"
@@ -4943,6 +5054,9 @@ msgstr "Връзка към предишния"
 msgid "Link to:"
 msgstr "Връзка към:"
 
+msgid "Linked style"
+msgstr ""
+
 msgid "Linked style (paragraph and character)"
 msgstr "Свързан стил (абзац и знаци)"
 
@@ -4960,6 +5074,9 @@ msgstr "Дефиниция на списък"
 
 msgid "List entries"
 msgstr "Елементи на списъка"
+
+msgid "List item level"
+msgstr ""
 
 msgid "List Paragraph"
 msgstr "Абзац от списък"
@@ -5684,6 +5801,9 @@ msgstr ""
 msgid "No model credits were built into this copy."
 msgstr "В това копие няма вградени сведения за моделите."
 
+msgid "no name on the session bus"
+msgstr ""
+
 msgid "No new sources in that file"
 msgstr ""
 
@@ -6108,6 +6228,12 @@ msgstr "Отваряне на файл чрез собствения брауз�
 msgid "Open path"
 msgstr ""
 
+msgid "Open With shows your system's list of apps to choose from. Save As saves a copy."
+msgstr ""
+
+msgid "Open With…"
+msgstr ""
+
 msgid "Open {app}"
 msgstr ""
 
@@ -6118,6 +6244,12 @@ msgid "OpenDocument Text (*.odt)"
 msgstr "OpenDocument текст (*.odt)"
 
 msgid "OpenDocument Text Template (*.ott)"
+msgstr ""
+
+msgid "Opening embedded files isn't available on this system yet. Save a copy instead."
+msgstr ""
+
+msgid "Opening embedded files isn't available on this system yet. You can save a copy."
 msgstr ""
 
 msgid "Opening print dialog…"
@@ -6621,6 +6753,10 @@ msgstr "Плюс равно"
 msgid "Points and above"
 msgstr "пт и повече"
 
+msgctxt "kerningThreshold"
+msgid "Points and above"
+msgstr ""
+
 msgid "Polish"
 msgstr "Полски"
 
@@ -6870,6 +7006,12 @@ msgstr "Корен с показател"
 msgid "Radicals"
 msgstr "Корени"
 
+msgid "Radio choice"
+msgstr ""
+
+msgid "Radio choices will become locked labels in the Word copy."
+msgstr ""
+
 msgid "Raised/lowered"
 msgstr "Повдигнат/понижен"
 
@@ -6944,6 +7086,15 @@ msgstr ""
 
 msgid "Recipients: {count}"
 msgstr "Получатели: {count}"
+
+msgid "Reclaim"
+msgstr ""
+
+msgid "Reclaim temporary save backups"
+msgstr ""
+
+msgid "Reclaim temporary save backups?"
+msgstr ""
 
 msgid "Recolor a one-color picture, such as an icon"
 msgstr "Прецветяване на едноцветно изображение, например икона"
@@ -7362,6 +7513,9 @@ msgstr "Двойна дясна скоба"
 msgid "Right indent"
 msgstr "Десен отстъп"
 
+msgid "Right indent (characters)"
+msgstr ""
+
 msgid "Right Margin"
 msgstr "Дясно поле"
 
@@ -7376,6 +7530,9 @@ msgstr "Раздел отдясно наляво"
 
 msgid "Right-to-Left Table"
 msgstr "Таблица отдясно наляво"
+
+msgid "Right-to-left text"
+msgstr ""
 
 msgid "Right-to-Left Text Direction"
 msgstr "Посока на текста отдясно наляво"
@@ -7467,6 +7624,9 @@ msgstr "Запазване на копие в друг формат. Отпеч�
 msgid "Save and Update"
 msgstr ""
 
+msgid "Save as ODT to keep the radio groups editable."
+msgstr ""
+
 msgid "Save as Word Template…"
 msgstr "Запиши като шаблон на Word…"
 
@@ -7484,6 +7644,9 @@ msgstr "Запазете документа, за да включите авто
 
 msgid "Save these pages as PDF…"
 msgstr "Запазване на тези страници като PDF…"
+
+msgid "Saved {path}"
+msgstr ""
 
 msgid "Saved. Edits in the formatted view meant writing the Markdown out again, so its own layout wasn't kept."
 msgstr ""
@@ -8295,6 +8458,9 @@ msgstr "Стилове на SmartArt"
 msgid "Smooth scrolling and zooming, and menus and buttons that fade in. Off shows every change at once."
 msgstr "Плавно превъртане и мащабиране, и менюта и бутони, които се появяват постепенно. При „Изключено“ всяка промяна се показва веднага."
 
+msgid "Snap to grid"
+msgstr ""
+
 msgid "Soft Edge"
 msgstr ""
 
@@ -8361,17 +8527,29 @@ msgstr "Интервал"
 msgid "Space after"
 msgstr "Разстояние след"
 
+msgid "Space after (lines)"
+msgstr ""
+
 msgid "Space after: {pt} pt"
 msgstr "Разстояние след: {pt} пт"
 
 msgid "Space before"
 msgstr "Разстояние преди"
 
+msgid "Space before (lines)"
+msgstr ""
+
 msgid "Space before/after:"
 msgstr "Разстояние преди/след:"
 
 msgid "Space before: {pt} pt"
 msgstr "Разстояние преди: {pt} пт"
+
+msgid "Space between East Asian and Latin text"
+msgstr ""
+
+msgid "Space between East Asian text and numbers"
+msgstr ""
 
 msgid "Spacing (pt):"
 msgstr "Разстояние (пт):"
@@ -8556,6 +8734,10 @@ msgstr "Корица „Студио“"
 msgid "Studio handbook"
 msgstr "Наръчник на студиото"
 
+msgctxt "template"
+msgid "Studio handbook"
+msgstr ""
+
 msgid "Studio handbook (sample)"
 msgstr ""
 
@@ -8702,6 +8884,9 @@ msgstr "Превключване\nна прозорци"
 
 msgid "Switzerland"
 msgstr "Швейцария"
+
+msgid "Symbol font"
+msgstr ""
 
 msgid "Symbol…"
 msgstr ""
@@ -8863,6 +9048,9 @@ msgstr "Шаблони и добавки"
 msgid "Templates you save in your templates folder show up here."
 msgstr "Шаблоните, които запишете в папката си с шаблони, се показват тук."
 
+msgid "Text alignment"
+msgstr ""
+
 msgid "Text Box"
 msgstr "Текстово поле"
 
@@ -8886,6 +9074,9 @@ msgstr ""
 
 msgid "Text Effects"
 msgstr "Текстови ефекти"
+
+msgid "Text effects"
+msgstr ""
 
 msgid "Text Effects and Typography"
 msgstr "Текстови ефекти и типография"
@@ -8959,6 +9150,9 @@ msgstr "тайски"
 msgid "That format doesn't keep everything, so the document is still open. Save it as a Word document (.docx) to go on."
 msgstr "Този формат не запазва всичко, затова документът остава отворен. Запазете го като документ на Word (.docx), за да продължите."
 
+msgid "That is an open document. Choose another name for the embedded file."
+msgstr ""
+
 msgid "That password isn't right. Check it (passwords are case-sensitive) and try again."
 msgstr "Паролата не е правилна. Проверете я (паролите са чувствителни към регистъра) и опитайте отново."
 
@@ -8966,6 +9160,12 @@ msgid "That place is no longer in the document."
 msgstr ""
 
 msgid "The app"
+msgstr ""
+
+msgid "the app chooser reported an error"
+msgstr ""
+
+msgid "the app chooser's service stopped"
 msgstr ""
 
 msgid "The clipboard is empty."
@@ -8982,6 +9182,9 @@ msgstr "курсорът не е в таблица"
 
 msgid "The date it is today"
 msgstr "Днешната дата"
+
+msgid "The document changed. Choose Export again to confirm the current document."
+msgstr ""
 
 msgid "The document has no bookmarks yet."
 msgstr "Документът все още няма отметки."
@@ -9058,6 +9261,9 @@ msgstr ""
 msgid "The picture on the clipboard couldn't be read: {error}"
 msgstr ""
 
+msgid "the portal closed without answering"
+msgstr ""
+
 msgid "The preferences file held values {app} can't read for {paths}. Those settings are back to their defaults; the rest of your preferences loaded."
 msgstr ""
 
@@ -9069,6 +9275,9 @@ msgstr "Принтерът, двустранният печат и броят с
 
 msgid "The recipient-list field that fills each part of an address block and greeting line."
 msgstr "Полето от списъка с получатели, което попълва всяка част от адресния блок и реда за поздрав."
+
+msgid "The selection changed before the embedded file could be saved. Select the object and try again."
+msgstr ""
 
 msgid "The spelling and grammar check is complete."
 msgstr ""
@@ -9213,6 +9422,15 @@ msgstr ""
 
 msgid "this item is already at the top level"
 msgstr "този елемент вече е на най-горното ниво"
+
+msgid "This kind of file can only be saved, not opened from the document."
+msgstr ""
+
+msgid "This link is not a valid web or email address"
+msgstr ""
+
+msgid "This object holds {name}."
+msgstr ""
 
 msgid "This page"
 msgstr "Тази страница"
@@ -10066,6 +10284,9 @@ msgstr "Ще се отпечатат страници: {count} от {total}"
 msgid "{count} of {total} recipients will be merged."
 msgstr "Ще бъдат обединени {count} от {total} получатели."
 
+msgid "{count} previous versions kept beside your documents will be deleted permanently. The saved documents themselves are not touched."
+msgstr ""
+
 msgid "{c} of {n}{more}"
 msgstr ""
 
@@ -10171,6 +10392,9 @@ msgstr "{name}   {height} × {width} мм"
 msgid "{name}  {size} all"
 msgstr ""
 
+msgid "{name} (embedded)"
+msgstr ""
+
 msgid "{name} (missing)"
 msgstr ""
 
@@ -10197,6 +10421,9 @@ msgstr ""
 
 msgid "{name} wasn't found."
 msgstr "{name} не е намерен."
+
+msgid "{n} characters"
+msgstr ""
 
 msgid "{n} cm"
 msgstr ""
@@ -10295,6 +10522,9 @@ msgstr ""
 
 msgid "{n} pt"
 msgstr "{n} пт"
+
+msgid "{n} pt and above"
+msgstr ""
 
 msgctxt "@plural"
 msgid "{n} reply"

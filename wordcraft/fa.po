@@ -432,6 +432,9 @@ msgstr "نشانی:"
 msgid "Address\nBlock"
 msgstr "بلوک\nنشانی"
 
+msgid "Adjust right indent for document grid"
+msgstr ""
+
 msgid "Adjust spaces when pasting after punctuation"
 msgstr ""
 
@@ -856,6 +859,12 @@ msgstr "حالت خودکار از زبان سیستم شما پیروی می‌
 msgid "Automatic numbered lists"
 msgstr "فهرست‌های شماره‌دار خودکار"
 
+msgid "Automatic space after"
+msgstr ""
+
+msgid "Automatic space before"
+msgstr ""
+
 msgid "Automatic Table 1 (3 levels)"
 msgstr "جدول خودکار ۱ (۳ سطح)"
 
@@ -1156,6 +1165,9 @@ msgstr "کروشه‌ها با جداکننده‌ها"
 msgid "Brazil"
 msgstr "برزیل"
 
+msgid "Break Latin words at line end"
+msgstr ""
+
 msgid "Breaks"
 msgstr "شکست‌ها"
 
@@ -1450,6 +1462,9 @@ msgstr "فصل‌ها آغاز می‌شوند از:"
 msgid "Character Border"
 msgstr "حاشیهٔ کاراکتر"
 
+msgid "Character border"
+msgstr ""
+
 msgid "Character code:"
 msgstr "کد کاراکتر:"
 
@@ -1543,6 +1558,9 @@ msgstr "بررسی املا هم‌زمان با تایپ"
 msgid "Check spelling as you type"
 msgstr "بررسی املا هم‌زمان با تایپ"
 
+msgid "Check your browser for the font download page."
+msgstr ""
+
 msgid "Check\nAccessibility"
 msgstr "بررسی\nدسترس‌پذیری"
 
@@ -1591,6 +1609,9 @@ msgstr "یک میان‌بر انتخاب کنید"
 msgid "Choose a workspace"
 msgstr ""
 
+msgid "Choose an app to open the file with."
+msgstr ""
+
 msgid "Choose date"
 msgstr ""
 
@@ -1602,6 +1623,9 @@ msgstr "انتخاب مورد فهرست"
 
 msgid "Choose the sheet that holds the recipients."
 msgstr "کاربرگی را انتخاب کنید که گیرندگان را در خود دارد."
+
+msgid "Circle above"
+msgstr ""
 
 msgid "Circle area from its radius"
 msgstr "مساحت دایره از شعاع آن"
@@ -1798,6 +1822,9 @@ msgstr "ترکیب سندها"
 msgid "Combo Box Content Control"
 msgstr "کنترل محتوای جعبهٔ ترکیبی"
 
+msgid "Comma above"
+msgstr ""
+
 msgid "Commands"
 msgstr "فرمان‌ها"
 
@@ -1870,8 +1897,17 @@ msgstr "تنظیمات مقایسه"
 msgid "Completed"
 msgstr ""
 
+msgid "Complex script"
+msgstr ""
+
+msgid "Complex-script language"
+msgstr ""
+
 msgid "Compress Pictures"
 msgstr "فشرده‌سازی تصاویر"
+
+msgid "Compress punctuation at line start"
+msgstr ""
 
 msgid "Compress punctuation at the start of a line"
 msgstr "فشرده‌سازی نشانه‌گذاری در آغاز خط"
@@ -1917,6 +1953,9 @@ msgid "Context"
 msgstr "زمینه"
 
 msgid "Context Menu"
+msgstr ""
+
+msgid "Contextual"
 msgstr ""
 
 msgid "Contextual Tabs"
@@ -2057,6 +2096,9 @@ msgstr ""
 msgid "Couldn't listen on 127.0.0.1:{port}: {error}"
 msgstr ""
 
+msgid "Couldn't make a copy to open: {error}"
+msgstr ""
+
 msgid "Couldn't make WordCraft the default: {error}"
 msgstr "تعیین WordCraft به‌عنوان پیش‌فرض ناموفق بود: {error}"
 
@@ -2074,6 +2116,9 @@ msgstr ""
 
 msgid "Couldn't save {name}, so it is still open and nothing was lost: {error}"
 msgstr "ذخیرهٔ {name} ناموفق بود، بنابراین هنوز باز است و چیزی از دست نرفت: {error}"
+
+msgid "Couldn't show the app chooser ({error}). Use Save As instead."
+msgstr ""
 
 msgid "Couldn't turn on downloading: {error}"
 msgstr ""
@@ -2531,6 +2576,9 @@ msgstr "دور انداختن…"
 msgid "Discord community"
 msgstr "انجمن Discord"
 
+msgid "Discretionary"
+msgstr ""
+
 msgid "Display for Review"
 msgstr "نمایش برای مرور"
 
@@ -2651,6 +2699,9 @@ msgstr "میان پاراگراف‌های با سبک یکسان فاصله ا�
 msgid "Don't capitalize after:"
 msgstr "بزرگ نکن پس از:"
 
+msgid "Don't check spelling or grammar"
+msgstr ""
+
 msgid "Don't hyphenate"
 msgstr "خط‌تیره نکن"
 
@@ -2667,6 +2718,12 @@ msgid "Don't show me this tip again"
 msgstr ""
 
 msgid "Don't show this again"
+msgstr ""
+
+msgid "Dot above"
+msgstr ""
+
+msgid "Dot below"
 msgstr ""
 
 msgid "Dot dash"
@@ -2756,6 +2813,9 @@ msgstr "بارگیری خاموش است. با کلیک روی «افزودن ز
 msgid "Downloading the {language} dictionary…"
 msgstr ""
 
+msgid "Downloading {name}"
+msgstr ""
+
 msgid "Downloading…"
 msgstr ""
 
@@ -2829,6 +2889,15 @@ msgid "East"
 msgstr ""
 
 msgid "East Asian"
+msgstr ""
+
+msgid "East Asian language"
+msgstr ""
+
+msgid "East Asian theme font"
+msgstr ""
+
+msgid "East Asian typography"
 msgstr ""
 
 msgid "Ecuador"
@@ -2918,10 +2987,16 @@ msgstr "رابط فلش‌دار آرنجی"
 msgid "Elbow Connector"
 msgstr "رابط آرنجی"
 
+msgid "Embedded file"
+msgstr ""
+
 msgid "Emphasis"
 msgstr "تأکید"
 
 msgid "Emphasis Mark"
+msgstr ""
+
+msgid "Emphasis mark"
 msgstr ""
 
 msgid "Empty Matrices"
@@ -3182,8 +3257,14 @@ msgstr "سری نمایی"
 msgid "Export a copy to share (PDF, Word document)"
 msgstr "برون‌بری یک نسخه برای اشتراک (PDF، سند Word)"
 
+msgid "Export copy"
+msgstr ""
+
 msgid "Export Page as PNG"
 msgstr "برون‌بری صفحه به‌صورت PNG"
+
+msgid "Export radio choices"
+msgstr ""
 
 msgid "Extend Selection"
 msgstr "گسترش انتخاب"
@@ -3358,6 +3439,9 @@ msgstr "ستون اول"
 
 msgid "First line"
 msgstr "خط اول"
+
+msgid "First line (characters)"
+msgstr ""
 
 msgid "First line:"
 msgstr "خط اول:"
@@ -3782,6 +3866,9 @@ msgstr ""
 msgid "Hanging Indent"
 msgstr "تورفتگی آویزان"
 
+msgid "Hanging punctuation"
+msgstr ""
+
 msgid "Hardness:"
 msgstr ""
 
@@ -3851,6 +3938,9 @@ msgstr ""
 msgid "Hidden bookmarks"
 msgstr "نشانک‌های پنهان"
 
+msgid "Hidden in web view"
+msgstr ""
+
 msgid "Hidden text is not shown unless you display it."
 msgstr ""
 
@@ -3902,9 +3992,18 @@ msgstr "برجسته‌سازی\nفیلدهای ادغام"
 msgid "Highlighter"
 msgstr "ماژیک"
 
+msgid "Highlighter off"
+msgstr ""
+
+msgid "Highlighter off: {error}"
+msgstr ""
+
 msgctxt "numerals"
 msgid "Hindi"
 msgstr "هندی"
+
+msgid "Historical"
+msgstr ""
 
 msgid "History Brush Source"
 msgstr ""
@@ -4566,6 +4665,9 @@ msgstr "کنار بعدی بمان"
 msgid "Keeps the fonts and formatting of the copied text."
 msgstr "قلم‌ها و قالب‌بندی متن رونوشت‌شده را نگه می‌دارد."
 
+msgid "Kerning for fonts"
+msgstr ""
+
 msgid "Kerning for fonts:"
 msgstr "فاصله‌بندی برای قلم‌ها:"
 
@@ -4574,6 +4676,9 @@ msgstr "میان‌برهای صفحه‌کلید:"
 
 msgid "Keys for this command:"
 msgstr "کلیدهای این فرمان:"
+
+msgid "Kinsoku line breaking"
+msgstr ""
 
 msgid "Kuwait"
 msgstr "کویت"
@@ -4705,6 +4810,9 @@ msgstr "کروشهٔ چپ دوگانه"
 msgid "Left indent"
 msgstr "تورفتگی چپ"
 
+msgid "Left indent (characters)"
+msgstr ""
+
 msgid "Left Margin"
 msgstr "حاشیهٔ چپ"
 
@@ -4813,6 +4921,9 @@ msgstr ""
 
 msgid "Liechtenstein"
 msgstr "لیختن‌اشتاین"
+
+msgid "Ligatures"
+msgstr ""
 
 msgid "Light Variations"
 msgstr "تنوع‌های روشن"
@@ -4943,6 +5054,9 @@ msgstr "پیوند به پیشین"
 msgid "Link to:"
 msgstr "پیوند به:"
 
+msgid "Linked style"
+msgstr ""
+
 msgid "Linked style (paragraph and character)"
 msgstr "سبک پیوندی (پاراگراف و کاراکتر)"
 
@@ -4960,6 +5074,9 @@ msgstr "تعریف فهرست"
 
 msgid "List entries"
 msgstr "مدخل‌های فهرست"
+
+msgid "List item level"
+msgstr ""
 
 msgid "List Paragraph"
 msgstr "پاراگراف فهرست"
@@ -5684,6 +5801,9 @@ msgstr ""
 msgid "No model credits were built into this copy."
 msgstr "هیچ اعتبار مدلی در این نسخه ساخته نشده است."
 
+msgid "no name on the session bus"
+msgstr ""
+
 msgid "No new sources in that file"
 msgstr "منبع جدیدی در آن فایل نیست"
 
@@ -6108,6 +6228,12 @@ msgstr "وقتی گفت‌وگوی فایل سیستم ظاهر نمی‌شود�
 msgid "Open path"
 msgstr ""
 
+msgid "Open With shows your system's list of apps to choose from. Save As saves a copy."
+msgstr ""
+
+msgid "Open With…"
+msgstr ""
+
 msgid "Open {app}"
 msgstr ""
 
@@ -6118,6 +6244,12 @@ msgid "OpenDocument Text (*.odt)"
 msgstr "OpenDocument Text (*.odt)"
 
 msgid "OpenDocument Text Template (*.ott)"
+msgstr ""
+
+msgid "Opening embedded files isn't available on this system yet. Save a copy instead."
+msgstr ""
+
+msgid "Opening embedded files isn't available on this system yet. You can save a copy."
 msgstr ""
 
 msgid "Opening print dialog…"
@@ -6621,6 +6753,10 @@ msgstr "به‌علاوهٔ مساوی"
 msgid "Points and above"
 msgstr "نقطه و بیشتر"
 
+msgctxt "kerningThreshold"
+msgid "Points and above"
+msgstr ""
+
 msgid "Polish"
 msgstr "لهستانی"
 
@@ -6870,6 +7006,12 @@ msgstr "رادیکال با درجه"
 msgid "Radicals"
 msgstr "رادیکال‌ها"
 
+msgid "Radio choice"
+msgstr ""
+
+msgid "Radio choices will become locked labels in the Word copy."
+msgstr ""
+
 msgid "Raised/lowered"
 msgstr "بالا/پایین‌برده"
 
@@ -6944,6 +7086,15 @@ msgstr ""
 
 msgid "Recipients: {count}"
 msgstr "گیرندگان: {count}"
+
+msgid "Reclaim"
+msgstr ""
+
+msgid "Reclaim temporary save backups"
+msgstr ""
+
+msgid "Reclaim temporary save backups?"
+msgstr ""
 
 msgid "Recolor a one-color picture, such as an icon"
 msgstr "بازرنگ‌آمیزی تصویر یک‌رنگ، مانند یک نماد"
@@ -7362,6 +7513,9 @@ msgstr "کروشهٔ راست دوگانه"
 msgid "Right indent"
 msgstr "تورفتگی راست"
 
+msgid "Right indent (characters)"
+msgstr ""
+
 msgid "Right Margin"
 msgstr "حاشیهٔ راست"
 
@@ -7376,6 +7530,9 @@ msgstr "بخش راست‌به‌چپ"
 
 msgid "Right-to-Left Table"
 msgstr "جدول راست‌به‌چپ"
+
+msgid "Right-to-left text"
+msgstr ""
 
 msgid "Right-to-Left Text Direction"
 msgstr "جهت متن راست‌به‌چپ"
@@ -7467,6 +7624,9 @@ msgstr "نسخه‌ای را با قالب دیگر ذخیره کنید. چاپ 
 msgid "Save and Update"
 msgstr ""
 
+msgid "Save as ODT to keep the radio groups editable."
+msgstr ""
+
 msgid "Save as Word Template…"
 msgstr "ذخیره به‌عنوان قالب Word…"
 
@@ -7484,6 +7644,9 @@ msgstr "برای روشن‌کردن ذخیرهٔ خودکار سند را ذخ�
 
 msgid "Save these pages as PDF…"
 msgstr "ذخیرهٔ این صفحه‌ها به‌صورت PDF…"
+
+msgid "Saved {path}"
+msgstr ""
 
 msgid "Saved. Edits in the formatted view meant writing the Markdown out again, so its own layout wasn't kept."
 msgstr ""
@@ -8295,6 +8458,9 @@ msgstr "سبک‌های SmartArt"
 msgid "Smooth scrolling and zooming, and menus and buttons that fade in. Off shows every change at once."
 msgstr "پیمایش و بزرگ‌نمایی نرم، و منوها و دکمه‌هایی که به‌آرامی ظاهر می‌شوند. خاموش همهٔ تغییرات را یک‌باره نشان می‌دهد."
 
+msgid "Snap to grid"
+msgstr ""
+
 msgid "Soft Edge"
 msgstr "لبهٔ نرم"
 
@@ -8361,17 +8527,29 @@ msgstr "فاصله"
 msgid "Space after"
 msgstr "فاصله پس از"
 
+msgid "Space after (lines)"
+msgstr ""
+
 msgid "Space after: {pt} pt"
 msgstr "فاصله پس از: {pt} pt"
 
 msgid "Space before"
 msgstr "فاصله پیش از"
 
+msgid "Space before (lines)"
+msgstr ""
+
 msgid "Space before/after:"
 msgstr "فاصله پیش/پس از:"
 
 msgid "Space before: {pt} pt"
 msgstr "فاصله پیش از: {pt} pt"
+
+msgid "Space between East Asian and Latin text"
+msgstr ""
+
+msgid "Space between East Asian text and numbers"
+msgstr ""
 
 msgid "Spacing (pt):"
 msgstr "فاصله‌گذاری (pt):"
@@ -8556,6 +8734,10 @@ msgstr "جلد Studio"
 msgid "Studio handbook"
 msgstr "کتاب راهنمای Studio"
 
+msgctxt "template"
+msgid "Studio handbook"
+msgstr ""
+
 msgid "Studio handbook (sample)"
 msgstr ""
 
@@ -8702,6 +8884,9 @@ msgstr ""
 
 msgid "Switzerland"
 msgstr "سوئیس"
+
+msgid "Symbol font"
+msgstr ""
 
 msgid "Symbol…"
 msgstr ""
@@ -8863,6 +9048,9 @@ msgstr "قالب‌ها و افزودنی‌ها"
 msgid "Templates you save in your templates folder show up here."
 msgstr "قالب‌هایی که در پوشهٔ قالب‌های خود ذخیره می‌کنید اینجا ظاهر می‌شوند."
 
+msgid "Text alignment"
+msgstr ""
+
 msgid "Text Box"
 msgstr "جعبهٔ متن"
 
@@ -8886,6 +9074,9 @@ msgstr ""
 
 msgid "Text Effects"
 msgstr "جلوه‌های متن"
+
+msgid "Text effects"
+msgstr ""
 
 msgid "Text Effects and Typography"
 msgstr "جلوه‌های متن و حروف‌چینی"
@@ -8959,6 +9150,9 @@ msgstr "تایلندی"
 msgid "That format doesn't keep everything, so the document is still open. Save it as a Word document (.docx) to go on."
 msgstr "آن قالب همه‌چیز را نگه نمی‌دارد، بنابراین سند هنوز باز است. برای ادامه آن را به‌صورت سند Word (.docx) ذخیره کنید."
 
+msgid "That is an open document. Choose another name for the embedded file."
+msgstr ""
+
 msgid "That password isn't right. Check it (passwords are case-sensitive) and try again."
 msgstr "آن گذرواژه درست نیست. آن را بررسی کنید (گذرواژه‌ها به بزرگی و کوچکی حروف حساس‌اند) و دوباره تلاش کنید."
 
@@ -8966,6 +9160,12 @@ msgid "That place is no longer in the document."
 msgstr ""
 
 msgid "The app"
+msgstr ""
+
+msgid "the app chooser reported an error"
+msgstr ""
+
+msgid "the app chooser's service stopped"
 msgstr ""
 
 msgid "The clipboard is empty."
@@ -8982,6 +9182,9 @@ msgstr "نشانگر در جدول نیست"
 
 msgid "The date it is today"
 msgstr "تاریخ امروز"
+
+msgid "The document changed. Choose Export again to confirm the current document."
+msgstr ""
 
 msgid "The document has no bookmarks yet."
 msgstr "سند هنوز نشانکی ندارد."
@@ -9058,6 +9261,9 @@ msgstr ""
 msgid "The picture on the clipboard couldn't be read: {error}"
 msgstr ""
 
+msgid "the portal closed without answering"
+msgstr ""
+
 msgid "The preferences file held values {app} can't read for {paths}. Those settings are back to their defaults; the rest of your preferences loaded."
 msgstr ""
 
@@ -9069,6 +9275,9 @@ msgstr "چاپگر، چاپ دورو و صفحه در هر برگ در همان 
 
 msgid "The recipient-list field that fills each part of an address block and greeting line."
 msgstr "فیلد فهرست گیرندگان که هر بخش بلوک نشانی و خط خوشامد را پر می‌کند."
+
+msgid "The selection changed before the embedded file could be saved. Select the object and try again."
+msgstr ""
 
 msgid "The spelling and grammar check is complete."
 msgstr "بررسی املا و دستور کامل شد."
@@ -9213,6 +9422,15 @@ msgstr ""
 
 msgid "this item is already at the top level"
 msgstr "این مورد از قبل در سطح بالا است"
+
+msgid "This kind of file can only be saved, not opened from the document."
+msgstr ""
+
+msgid "This link is not a valid web or email address"
+msgstr ""
+
+msgid "This object holds {name}."
+msgstr ""
 
 msgid "This page"
 msgstr "این صفحه"
@@ -10066,6 +10284,9 @@ msgstr "{count} از {total} صفحه چاپ می‌شود"
 msgid "{count} of {total} recipients will be merged."
 msgstr "{count} از {total} گیرنده ادغام می‌شود."
 
+msgid "{count} previous versions kept beside your documents will be deleted permanently. The saved documents themselves are not touched."
+msgstr ""
+
 msgid "{c} of {n}{more}"
 msgstr ""
 
@@ -10171,6 +10392,9 @@ msgstr "{name}   {height} × {width} میلی‌متر"
 msgid "{name}  {size} all"
 msgstr ""
 
+msgid "{name} (embedded)"
+msgstr ""
+
 msgid "{name} (missing)"
 msgstr ""
 
@@ -10197,6 +10421,9 @@ msgstr ""
 
 msgid "{name} wasn't found."
 msgstr "{name} یافت نشد."
+
+msgid "{n} characters"
+msgstr ""
 
 msgid "{n} cm"
 msgstr ""
@@ -10295,6 +10522,9 @@ msgstr ""
 
 msgid "{n} pt"
 msgstr "{n} pt"
+
+msgid "{n} pt and above"
+msgstr ""
 
 msgctxt "@plural"
 msgid "{n} reply"

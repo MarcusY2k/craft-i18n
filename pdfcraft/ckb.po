@@ -37,6 +37,9 @@ msgstr " لە پەڕەی {p}"
 msgid " · password-protected"
 msgstr " · بە وشەی نهێنی پارێزراو"
 
+msgid "(default)"
+msgstr ""
+
 msgid "(page {p})"
 msgstr ""
 
@@ -4764,6 +4767,9 @@ msgstr "گەڕان بەدوای فۆنتەکانی بەڵگەنامەدا…"
 msgid "Finding fields… page {d} of {t}"
 msgstr ""
 
+msgid "Finding printers…"
+msgstr ""
+
 msgid "Finish composing text before applying this action."
 msgstr ""
 
@@ -8634,8 +8640,14 @@ msgstr "چاپکردنی سنووری پەڕە"
 msgid "Print pages"
 msgstr ""
 
+msgid "Print preview image"
+msgstr ""
+
 msgid "Print production"
 msgstr "بەرهەمهێنانی چاپ"
+
+msgid "Print settings"
+msgstr ""
 
 msgid "Print single-sided. Keep the sheets in order, cut at the marks, then stack the piles left to right, top to bottom."
 msgstr "بە شێوەی یەکلایە چاپ بکە. پەڕەکان بە ڕیزبەندی بهێڵەوە، لە نیشانەکانەوە ببڕە، پاشان کۆمەڵەکان لە چەپەوە بۆ ڕاست و لە سەرەوە بۆ خوارەوە کەڵەکە بکە."
@@ -10228,6 +10240,9 @@ msgstr "سەرەتا فایلێکی بە وشەی نهێنی پارێزراو ه
 msgid "Select a placed signature first"
 msgstr "سەرەتا واژوویەکی دانراو هەڵبژێرە"
 
+msgid "Select a printer"
+msgstr ""
+
 msgid "Select a text box or an image first"
 msgstr "سەرەتا سندووقی دەق یان وێنەیەک هەڵبژێرە"
 
@@ -10535,6 +10550,9 @@ msgstr "سێبەرەکان"
 
 msgid "Shared Field Properties"
 msgstr "تایبەتمەندییە هاوبەشەکانی خانە"
+
+msgid "Sheet {p} of {n}"
+msgstr ""
 
 msgid "Sheet {s} of {n}"
 msgstr "کاغەزی {s} لە {n}"

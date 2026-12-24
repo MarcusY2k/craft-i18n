@@ -37,6 +37,9 @@ msgstr "（第 {p} 頁）"
 msgid " · password-protected"
 msgstr " · 受密碼保護"
 
+msgid "(default)"
+msgstr ""
+
 msgid "(page {p})"
 msgstr ""
 
@@ -4760,6 +4763,9 @@ msgstr "正在尋找文件字型…"
 msgid "Finding fields… page {d} of {t}"
 msgstr "正在尋找欄位…第 {d} 頁，共 {t} 頁"
 
+msgid "Finding printers…"
+msgstr ""
+
 msgid "Finish composing text before applying this action."
 msgstr ""
 
@@ -8630,8 +8636,14 @@ msgstr "列印頁面邊框"
 msgid "Print pages"
 msgstr ""
 
+msgid "Print preview image"
+msgstr ""
+
 msgid "Print production"
 msgstr "印刷製作"
+
+msgid "Print settings"
+msgstr ""
 
 msgid "Print single-sided. Keep the sheets in order, cut at the marks, then stack the piles left to right, top to bottom."
 msgstr "請單面列印。保持紙張順序，沿裁切標記裁切，再依由左至右、由上至下的順序疊放各疊紙張。"
@@ -10224,6 +10236,9 @@ msgstr "請先選取一個受密碼保護的檔案"
 msgid "Select a placed signature first"
 msgstr "請先選取已放置的簽名"
 
+msgid "Select a printer"
+msgstr ""
+
 msgid "Select a text box or an image first"
 msgstr "請先選取一個文字方塊或圖片"
 
@@ -10531,6 +10546,9 @@ msgstr "著色"
 
 msgid "Shared Field Properties"
 msgstr "共用欄位屬性"
+
+msgid "Sheet {p} of {n}"
+msgstr ""
 
 msgid "Sheet {s} of {n}"
 msgstr "第 {s} 張，共 {n} 張"

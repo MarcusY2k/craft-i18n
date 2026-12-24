@@ -37,6 +37,9 @@ msgstr ""
 msgid " · password-protected"
 msgstr ""
 
+msgid "(default)"
+msgstr ""
+
 msgid "(page {p})"
 msgstr ""
 
@@ -4740,6 +4743,9 @@ msgstr ""
 msgid "Finding fields… page {d} of {t}"
 msgstr ""
 
+msgid "Finding printers…"
+msgstr ""
+
 msgid "Finish composing text before applying this action."
 msgstr ""
 
@@ -8610,7 +8616,13 @@ msgstr ""
 msgid "Print pages"
 msgstr ""
 
+msgid "Print preview image"
+msgstr ""
+
 msgid "Print production"
+msgstr ""
+
+msgid "Print settings"
 msgstr ""
 
 msgid "Print single-sided. Keep the sheets in order, cut at the marks, then stack the piles left to right, top to bottom."
@@ -10204,6 +10216,9 @@ msgstr ""
 msgid "Select a placed signature first"
 msgstr ""
 
+msgid "Select a printer"
+msgstr ""
+
 msgid "Select a text box or an image first"
 msgstr ""
 
@@ -10510,6 +10525,9 @@ msgid "Shadings"
 msgstr ""
 
 msgid "Shared Field Properties"
+msgstr ""
+
+msgid "Sheet {p} of {n}"
 msgstr ""
 
 msgid "Sheet {s} of {n}"

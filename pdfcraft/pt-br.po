@@ -37,6 +37,9 @@ msgstr " na página {p}"
 msgid " · password-protected"
 msgstr " · protegido por senha"
 
+msgid "(default)"
+msgstr ""
+
 msgid "(page {p})"
 msgstr "(página {p})"
 
@@ -4764,6 +4767,9 @@ msgstr "Buscando fontes para o documento…"
 msgid "Finding fields… page {d} of {t}"
 msgstr "Encontrando campos… página {d} de {t}"
 
+msgid "Finding printers…"
+msgstr ""
+
 msgid "Finish composing text before applying this action."
 msgstr "Conclua a digitação do texto antes de aplicar esta ação."
 
@@ -8634,8 +8640,14 @@ msgstr "Imprimir borda da página"
 msgid "Print pages"
 msgstr "Imprimir páginas"
 
+msgid "Print preview image"
+msgstr ""
+
 msgid "Print production"
 msgstr "Produção de impressão"
+
+msgid "Print settings"
+msgstr ""
 
 msgid "Print single-sided. Keep the sheets in order, cut at the marks, then stack the piles left to right, top to bottom."
 msgstr "Imprima somente na frente. Mantenha as folhas em ordem, corte nas marcas e empilhe as pilhas da esquerda para a direita, de cima para baixo."
@@ -10228,6 +10240,9 @@ msgstr "Selecione primeiro um arquivo protegido por senha"
 msgid "Select a placed signature first"
 msgstr "Selecione primeiro uma assinatura posicionada"
 
+msgid "Select a printer"
+msgstr ""
+
 msgid "Select a text box or an image first"
 msgstr "Selecione uma caixa de texto ou uma imagem primeiro"
 
@@ -10535,6 +10550,9 @@ msgstr "Sombreamentos"
 
 msgid "Shared Field Properties"
 msgstr "Propriedades comuns dos campos"
+
+msgid "Sheet {p} of {n}"
+msgstr ""
 
 msgid "Sheet {s} of {n}"
 msgstr "Folha {s} de {n}"
