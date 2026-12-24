@@ -28,8 +28,17 @@ msgstr "(kép vagy objektum)"
 msgid "*Bold* and _italic_ as real formatting"
 msgstr ""
 
+msgid "+Bin"
+msgstr ""
+
+msgid "+LOC"
+msgstr ""
+
 msgid "0 or More Characters"
 msgstr "0 vagy több karakter"
+
+msgid "0 picks a free port; AI apps find it by themselves"
+msgstr ""
 
 msgid "1. Formatting restrictions"
 msgstr "1. Formázási korlátozások"
@@ -91,6 +100,9 @@ msgstr "Térhatású"
 msgid "3. Start enforcement"
 msgstr "3. A korlátozások érvényesítése"
 
+msgid "3D Models"
+msgstr ""
+
 msgid "3×1 Empty Matrix"
 msgstr "3×1-es üres mátrix"
 
@@ -113,6 +125,27 @@ msgid "<< Remove"
 msgstr "<< Eltávolítás"
 
 msgid "<<Selection in document>>"
+msgstr ""
+
+msgid "@{login}: {prs}, {commits}, +{added} / −{deleted} lines (Δ {delta}), +{binAdded} / −{binDeleted} binary assets, {first} – {last}"
+msgstr ""
+
+msgid "[ ] needs at least one character"
+msgstr ""
+
+msgid "[{from}-{to}] is not in ascending order"
+msgstr ""
+
+msgid "A ( needs a closing )"
+msgstr ""
+
+msgid "A ) has no ( before it"
+msgstr ""
+
+msgid "A [ needs a closing ]"
+msgstr ""
+
+msgid "A \\ must be followed by a character it can escape"
 msgstr ""
 
 msgid "A custom-word dictionary file (.dic or plain text) used in conjunction with the main dictionary. Empty uses custom-dictionary.txt."
@@ -138,8 +171,14 @@ msgstr "Ingyenes, nyílt forráskódú szövegszerkesztő, az alapoktól Rustban
 msgid "a group holding Word ink can't be ungrouped yet"
 msgstr "a Word-tintát tartalmazó csoport még nem bontható szét"
 
+msgid "A group name must be a word, used once"
+msgstr ""
+
 msgid "A mail merge field"
 msgstr "Körlevél-egyesítési mező"
+
+msgid "A number between {low} and {high} is required. Closest value inserted."
+msgstr ""
 
 msgid "A numbered sequence (figures, tables…)"
 msgstr "Számozott sorozat (ábrák, táblázatok…)"
@@ -147,11 +186,20 @@ msgstr "Számozott sorozat (ábrák, táblázatok…)"
 msgid "A password is required to open this document."
 msgstr "A dokumentum megnyitásához jelszó kell."
 
+msgid "A range of a [ ] class must go up, as in [a-z]"
+msgstr ""
+
+msgid "A repeat count is a number, a number and a comma, or two numbers with the first not above the second"
+msgstr ""
+
 msgid "a shape inside a drawing canvas is placed by the canvas"
 msgstr ""
 
 msgid "A table of contents"
 msgstr "Tartalomjegyzék"
+
+msgid "A value between {low} and {high} is required. Closest value inserted."
+msgstr ""
 
 msgid "A window for “{name}” could not be opened, so that document has no window."
 msgstr ""
@@ -173,6 +221,9 @@ msgstr "AaBbYyZz ŐőŰű"
 
 msgid "About WordCraft"
 msgstr "A WordCraft névjegye"
+
+msgid "About {app}"
+msgstr ""
 
 msgid "Above Chart"
 msgstr "Diagram fölött"
@@ -216,6 +267,9 @@ msgstr ""
 msgid "Accept This Change"
 msgstr "E módosítás elfogadása"
 
+msgid "Accepted"
+msgstr ""
+
 msgid "Accessed on"
 msgstr "Megtekintés dátuma"
 
@@ -241,6 +295,9 @@ msgid "Add a language…"
 msgstr "Nyelv hozzáadása…"
 
 msgid "Add a period with double-space"
+msgstr ""
+
+msgid "Add a reply"
 msgstr ""
 
 msgid "Add a Table"
@@ -272,6 +329,9 @@ msgstr "Sorszámozás hozzáadása"
 
 msgid "Add New Source…"
 msgstr "Új forrás hozzáadása…"
+
+msgid "Add Note"
+msgstr ""
 
 msgid "Add Object to Selection"
 msgstr "Objektum hozzáadása a kijelöléshez"
@@ -321,6 +381,12 @@ msgstr "Felvétel a stílusgalériába"
 msgid "Add whether it is above or below"
 msgstr "Annak jelzése, hogy feljebb vagy lejjebb van"
 
+msgid "Add/Edit Bibliography"
+msgstr ""
+
+msgid "Add/Edit Citation"
+msgstr ""
+
 msgid "Add/Edit\nBibliography"
 msgstr "Irodalomjegyzék\nhozzáadása/szerkesztése"
 
@@ -366,6 +432,9 @@ msgstr "Cím:"
 msgid "Address\nBlock"
 msgstr "Címblokk"
 
+msgid "Adjust spaces when pasting after punctuation"
+msgstr ""
+
 msgid "Advanced Find"
 msgstr "Részletes keresés"
 
@@ -390,6 +459,21 @@ msgstr "Utána:"
 msgid "Agents"
 msgstr "Ágensek"
 
+msgid "Agents can connect on 127.0.0.1:{port}."
+msgstr ""
+
+msgid "Agents can't connect: Allow Agent Control is off in the preferences file."
+msgstr ""
+
+msgid "Agents can't connect: the control port {port} is outside 0 to 65535."
+msgstr ""
+
+msgid "Agents can't connect: the token file could not be written: {error}"
+msgstr ""
+
+msgid "Agents can't connect: {app} has no settings folder (no home folder)."
+msgstr ""
+
 msgid "Agents can't open or save files: there is no agent folder. Choose one below."
 msgstr ""
 
@@ -404,6 +488,12 @@ msgstr "Á, latin. Holt nyelv, akárcsak a tegnapi határidő."
 
 msgid "Ah, the editing phase. My favourite. Very decisive."
 msgstr "Á, a szerkesztési fázis. A kedvencem. Nagyon határozott."
+
+msgid "AI apps on this computer connect through `wordcraft-cli mcp` given WordCraft's agent folders as its roots (Documents/ArtCraft/Agents/WordCraft, unless WordCraft's settings file names others), and open and save files only there."
+msgstr ""
+
+msgid "AI apps such as Claude can open, edit and save documents in this window while ArtCraft Launcher › Settings › AI agents › Let AI agents use Craft apps is on. Only programs on this computer can connect."
+msgstr ""
 
 msgid "Albanian"
 msgstr "albán"
@@ -450,11 +540,17 @@ msgstr "Minden szegély"
 msgid "All caps"
 msgstr "Csupa nagybetű"
 
+msgid "All Classes"
+msgstr ""
+
 msgid "All Commands"
 msgstr "Összes parancs"
 
 msgid "All documents based on the Normal template?"
 msgstr "Minden, a Normál sablonon alapuló dokumentumban?"
+
+msgid "All done. We made {n} replacements."
+msgstr ""
 
 msgid "All Fonts"
 msgstr "Összes betűtípus"
@@ -468,11 +564,20 @@ msgstr "Minden jelölés"
 msgid "All pages in the range"
 msgstr "A tartomány minden oldala"
 
+msgid "All releases are listed at"
+msgstr ""
+
+msgid "All Scripts"
+msgstr ""
+
 msgid "All symbol sets"
 msgstr "Összes szimbólumkészlet"
 
 msgid "All system fonts are already available."
 msgstr "Minden rendszer-betűtípus elérhető már."
+
+msgid "Allow Agent Control"
+msgstr ""
 
 msgid "Allow hanging punctuation"
 msgstr "Kilógó írásjelek engedélyezése"
@@ -509,6 +614,15 @@ msgstr "ügynök"
 
 msgid "An installed Language pack is used after this folder."
 msgstr "A telepített nyelvi csomagot ez a mappa után használja."
+
+msgid "An integer between {low} and {high} is required. Closest value inserted."
+msgstr ""
+
+msgid "An opening brace needs a closing brace"
+msgstr ""
+
+msgid "An opening bracket needs a closing bracket"
+msgstr ""
 
 msgid "And"
 msgstr "És"
@@ -558,8 +672,17 @@ msgstr "Bármely számjegy"
 msgid "Any field"
 msgstr "Bármely mező"
 
+msgid "Any Kind"
+msgstr ""
+
 msgid "Any Letter"
 msgstr "Bármely betű"
+
+msgid "Any Number of Characters"
+msgstr ""
+
+msgid "Any Single Character"
+msgstr ""
 
 msgid "Anyone can open this document. Encrypt it with a password to keep it private."
 msgstr "Ezt a dokumentumot bárki megnyithatja. Titkosítsd jelszóval, ha bizalmas."
@@ -610,11 +733,17 @@ msgstr "Argentína"
 msgid "Armenian"
 msgstr "örmény"
 
+msgid "Around"
+msgstr ""
+
 msgid "Arrange All"
 msgstr "Összes rendezése"
 
 msgid "Arrange\nAll"
 msgstr "Ablakok\nrendezése"
+
+msgid "artboard, canvas"
+msgstr ""
 
 msgid "Article I."
 msgstr "I. cikk"
@@ -636,6 +765,9 @@ msgstr "Ázsiai szöveg betűtípusa:"
 
 msgid "Asian Typography"
 msgstr "Ázsiai tipográfia"
+
+msgid "Ask to open {app}"
+msgstr ""
 
 msgid "Assistant"
 msgstr "Asszisztens"
@@ -671,6 +803,9 @@ msgid "Austria"
 msgstr "Ausztria"
 
 msgid "Auto orientation"
+msgstr ""
+
+msgid "Auto-Collapse Iconic Panels"
 msgstr ""
 
 msgid "AutoCorrect"
@@ -772,6 +907,18 @@ msgstr ""
 msgid "B5 (JIS)   7.17\" × 10.12\""
 msgstr ""
 
+msgid "Back"
+msgstr ""
+
+msgid "Back-references (\\1) work in Replace with, not in Find what"
+msgstr ""
+
+msgid "Back-references and look-around are not supported"
+msgstr ""
+
+msgid "background, bg"
+msgstr ""
+
 msgid "Balloons"
 msgstr "Buborékok"
 
@@ -847,6 +994,9 @@ msgstr "A szöveg alatt"
 msgid "Below the item"
 msgstr "Az elem alatt"
 
+msgid "Bengali"
+msgstr ""
+
 msgid "Between"
 msgstr "Köztes"
 
@@ -865,6 +1015,9 @@ msgstr "Binomiális együttható csúcsos zárójelben"
 msgid "Binomial expansion of (x+a)ⁿ"
 msgstr "Az (x+a)ⁿ binomiális kifejtése"
 
+msgid "Blackletter"
+msgstr ""
+
 msgid "Blank"
 msgstr "Üres"
 
@@ -876,6 +1029,9 @@ msgstr "Üres dokumentum"
 
 msgid "Blank Page"
 msgstr "Üres oldal"
+
+msgid "Block Authors"
+msgstr ""
 
 msgid "Block\nAuthors"
 msgstr "Szerzők\nletiltása"
@@ -937,6 +1093,9 @@ msgstr "Szegélyek és árnyékolás"
 msgid "Borders and Shading…"
 msgstr "Szegélyek és árnyékolás…"
 
+msgid "Borders:"
+msgstr ""
+
 msgid "Bosnia and Herzegovina"
 msgstr "Bosznia-Hercegovina"
 
@@ -949,6 +1108,9 @@ msgstr "Mindkét oldal"
 msgid "Bottom Border"
 msgstr "Alsó szegély"
 
+msgid "Bottom left"
+msgstr ""
+
 msgid "Bottom Left Cell"
 msgstr "Bal alsó cella"
 
@@ -957,6 +1119,9 @@ msgstr "Alsó margó"
 
 msgid "Bottom of Page"
 msgstr "Oldal alja"
+
+msgid "Bottom right"
+msgstr ""
 
 msgid "Bottom Right Cell"
 msgstr "Jobb alsó cella"
@@ -1045,6 +1210,9 @@ msgstr ""
 msgid "By author"
 msgstr "Szerző szerint"
 
+msgid "by {developer}"
+msgstr ""
+
 msgid "Cabo Verde"
 msgstr "Zöld-foki Köztársaság"
 
@@ -1072,6 +1240,12 @@ msgstr ""
 msgid "Cancellation could not be confirmed here. The printer driver may still be processing the job. If it appears in the system's print queue, cancel it there."
 msgstr ""
 
+msgid "Cancelled"
+msgstr ""
+
+msgid "Cannot auto-update this installation type. Please download manually."
+msgstr ""
+
 msgid "Canvas Member"
 msgstr "Vászonelem"
 
@@ -1093,6 +1267,9 @@ msgstr "Napnevek nagybetűsítése"
 msgid "Capitalize the first word of a sentence"
 msgstr "A mondat első szava nagybetűvel kezdődjön"
 
+msgid "Caps Only"
+msgstr ""
+
 msgid "Caption Numbering"
 msgstr "Feliratszámozás"
 
@@ -1111,8 +1288,14 @@ msgstr "Óvatosan, még egy kicsit vissza, és visszavonjuk a papír feltalálá
 msgid "Caret Character"
 msgstr "Kalap karakter (^)"
 
+msgid "Case"
+msgstr ""
+
 msgid "Case changes"
 msgstr "Kis- és nagybetű-változások"
+
+msgid "Case-sensitive"
+msgstr ""
 
 msgid "Cases (Three Conditions)"
 msgstr "Esetszétválasztás (három feltétel)"
@@ -1153,8 +1336,17 @@ msgstr "Cellamargók"
 msgid "Center Glow"
 msgstr "Középső ragyogás"
 
+msgid "center, centre"
+msgstr ""
+
 msgid "Centered as Group"
 msgstr "Középre igazítva csoportként"
+
+msgid "Centimetres"
+msgstr ""
+
+msgid "Centre"
+msgstr ""
 
 msgid "ch"
 msgstr ""
@@ -1228,6 +1420,9 @@ msgstr ""
 msgid "Change to:"
 msgstr ""
 
+msgid "Change view"
+msgstr ""
+
 msgid "Change\nChart Type"
 msgstr "Diagramtípus\nmódosítása"
 
@@ -1288,6 +1483,9 @@ msgstr "Karakterek (szóközök nélkül)"
 msgid "Characters (with spaces)"
 msgstr "Karakterek (szóközökkel)"
 
+msgid "Characters per line"
+msgstr ""
+
 msgid "Characters per line:"
 msgstr "Karakterek soronként:"
 
@@ -1336,6 +1534,9 @@ msgstr "Hibák keresése"
 msgid "Check for\nUpdates…"
 msgstr ""
 
+msgid "Check Now"
+msgstr ""
+
 msgid "Check Spelling as You Type"
 msgstr "Helyesírás ellenőrzése gépelés közben"
 
@@ -1345,6 +1546,9 @@ msgstr "Helyesírás ellenőrzése gépelés közben"
 msgid "Check\nAccessibility"
 msgstr "Akadálymentesség\nellenőrzése"
 
+msgid "Checked"
+msgstr ""
+
 msgid "Checked styles are allowed:"
 msgstr "A bejelölt stílusok engedélyezettek:"
 
@@ -1352,6 +1556,9 @@ msgid "Checked symbol"
 msgstr "Bejelölt állapot szimbóluma"
 
 msgid "Checking for updates…"
+msgstr ""
+
+msgid "Checkmark"
 msgstr ""
 
 msgid "Chevron Down"
@@ -1380,6 +1587,9 @@ msgstr "Válassz parancsot"
 
 msgid "Choose a shortcut"
 msgstr "Válassz billentyűparancsot"
+
+msgid "Choose a workspace"
+msgstr ""
 
 msgid "Choose date"
 msgstr ""
@@ -1429,8 +1639,17 @@ msgstr "Karakterstílus törlése"
 msgid "Clear Formatting Level"
 msgstr "Formázási szint törlése"
 
+msgid "Clear Highlighting"
+msgstr ""
+
 msgid "Clear Paragraph Formatting"
 msgstr "Bekezdésformázás törlése"
+
+msgid "Clear search"
+msgstr ""
+
+msgid "Clear Similar Fonts"
+msgstr ""
 
 msgid "Click a border between two cells to merge them. Esc stops."
 msgstr "Két cella egyesítéséhez kattints a köztük lévő szegélyre. Kilépés: Esc."
@@ -1444,6 +1663,9 @@ msgstr "Kattints a módosítandó szintre:"
 msgid "Click the empty text box the text should continue in (Esc cancels)"
 msgstr "Kattints arra az üres szövegdobozra, amelyben a szöveg folytatódjon (megszakítás: Esc)"
 
+msgid "Click to sort."
+msgstr ""
+
 msgid "Click to switch back to inserting"
 msgstr "Kattints ide a beszúrásra való visszaváltáshoz"
 
@@ -1455,6 +1677,9 @@ msgstr "Vágólap elemei"
 
 msgid "Clipboard Pane"
 msgstr "Vágólap panel"
+
+msgid "Clipped to the layer below"
+msgstr ""
 
 msgid "Close Document"
 msgstr ""
@@ -1471,6 +1696,18 @@ msgstr "Vázlatnézet bezárása"
 msgid "Close Outline\nView"
 msgstr "Vázlatnézet\nbezárása"
 
+msgid "Close panel window"
+msgstr ""
+
+msgid "Close Tab Group"
+msgstr ""
+
+msgid "Close {name}"
+msgstr ""
+
+msgid "Close {tab}"
+msgstr ""
+
 msgid "Close\nOutline View"
 msgstr ""
 
@@ -1486,8 +1723,29 @@ msgstr "cm"
 msgid "Col #:"
 msgstr "Oszlop sorszáma:"
 
+msgid "Collapse (Alt-click: all groups)"
+msgstr ""
+
+msgid "Collapse all pages"
+msgstr ""
+
+msgid "Collapse Class and Tag List"
+msgstr ""
+
+msgid "Collapse column to icons"
+msgstr ""
+
 msgid "Collapse Selection"
 msgstr "Kijelölés összehúzása"
+
+msgid "Collapse the Ribbon"
+msgstr ""
+
+msgid "Collapse to Icons"
+msgstr ""
+
+msgid "Collapse {row}"
+msgstr ""
 
 msgid "Collate copies"
 msgstr "Példányok szétválogatása"
@@ -1507,6 +1765,9 @@ msgstr "Színmodell:"
 msgid "Color only"
 msgstr "Csak szín"
 
+msgid "color, colour"
+msgstr ""
+
 msgid "Color: {color}"
 msgstr "Szín: {color}"
 
@@ -1518,6 +1779,9 @@ msgstr "Oszlop"
 
 msgid "Column Break"
 msgstr "Hasábtörés"
+
+msgid "Column divider"
+msgstr ""
 
 msgid "Column Selection"
 msgstr "Oszlop kijelölése"
@@ -1548,6 +1812,9 @@ msgstr "PDF-ben, nyomtatásban és képen: megjegyzések az oldalak mellett és 
 
 msgid "Comments Pane"
 msgstr "Megjegyzések panel"
+
+msgid "Comments {n}"
+msgstr ""
 
 msgid "Common Accent Objects"
 msgstr "Gyakori ékezetes objektumok"
@@ -1599,6 +1866,9 @@ msgstr "Másik fájllal való összehasonlításhoz az asztali alkalmazás kell.
 
 msgid "Comparison settings"
 msgstr "Összehasonlítási beállítások"
+
+msgid "Completed"
+msgstr ""
 
 msgid "Compress Pictures"
 msgstr "Képek tömörítése"
@@ -1676,6 +1946,9 @@ msgstr "Görbementi integrál fölé és alá írt határokkal"
 msgid "Contour Integrals"
 msgstr "Görbementi integrálok"
 
+msgid "Control Port"
+msgstr ""
+
 msgid "Controls"
 msgstr "Vezérlők"
 
@@ -1730,6 +2003,9 @@ msgstr "A könyvjelzővel megjelölt szöveg másolata"
 msgid "Copy Styles"
 msgstr "Stílusok másolása"
 
+msgid "Copy text"
+msgstr ""
+
 msgid "Copy to"
 msgstr "Másolás ide"
 
@@ -1778,13 +2054,22 @@ msgstr ""
 msgid "Couldn't install: {error}"
 msgstr ""
 
+msgid "Couldn't listen on 127.0.0.1:{port}: {error}"
+msgstr ""
+
 msgid "Couldn't make WordCraft the default: {error}"
 msgstr "Nem sikerült a WordCraftot alapértelmezetté tenni: {error}"
 
 msgid "Couldn't open {path}: {error}"
 msgstr "Nem sikerült megnyitni: {path} ({error})"
 
+msgid "Couldn't publish the agent connection: {error}"
+msgstr ""
+
 msgid "Couldn't remove: {error}"
+msgstr ""
+
+msgid "Couldn't save preferences: {error}. Retrying…"
 msgstr ""
 
 msgid "Couldn't save {name}, so it is still open and nothing was lost: {error}"
@@ -1798,6 +2083,9 @@ msgstr "Lépésköz:"
 
 msgid "Count words in text boxes and notes"
 msgstr "A szövegdobozok és a jegyzetek szavainak beszámítása"
+
+msgid "Counts go up to {max}"
+msgstr ""
 
 msgid "Courtesy Title"
 msgstr "Titulus"
@@ -1820,11 +2108,20 @@ msgstr "Ábra létrehozása"
 msgid "Create Link"
 msgstr "Csatolás létrehozása"
 
+msgid "Create New Document from Current State"
+msgstr ""
+
+msgid "Create New Snapshot"
+msgstr ""
+
 msgid "Create New Style"
 msgstr "Új stílus létrehozása"
 
 msgid "Create Source"
 msgstr "Forrás létrehozása"
+
+msgid "Created"
+msgstr ""
 
 msgid "Croatian"
 msgstr "Horvát"
@@ -1988,8 +2285,14 @@ msgstr "Dátumválasztó-tartalomvezérlő"
 msgid "Day"
 msgstr "Nap"
 
+msgid "Decibels"
+msgstr ""
+
 msgid "Decimal"
 msgstr "Decimális"
+
+msgid "Decorative"
+msgstr ""
 
 msgid "Decorative objects only add visual interest: screen readers skip them."
 msgstr "A díszítőelemek csak a látványt szolgálják, a képernyőolvasók kihagyják őket."
@@ -2009,11 +2312,17 @@ msgstr "Mély"
 msgid "Default (field language)"
 msgstr ""
 
+msgid "Default font"
+msgstr ""
+
 msgid "Default format saved."
 msgstr ""
 
 msgid "Default formatting"
 msgstr "Alapértelmezett formázás"
+
+msgid "Default local file location:"
+msgstr ""
 
 msgid "Default Paragraph Font"
 msgstr "Alapértelmezett bekezdésbetűtípus"
@@ -2038,6 +2347,9 @@ msgstr "Új számformátum megadása"
 
 msgid "Deflate"
 msgstr "Leeresztés"
+
+msgid "Degrees"
+msgstr ""
 
 msgid "Delete All Comments in Document"
 msgstr ""
@@ -2071,6 +2383,9 @@ msgstr "Oszlopok törlése"
 
 msgid "Delete Comment"
 msgstr "Megjegyzés törlése"
+
+msgid "Delete Current State"
+msgstr ""
 
 msgid "Delete in Equation"
 msgstr "Törlés az egyenletben"
@@ -2117,6 +2432,9 @@ msgstr "Lefokozás"
 msgid "Demote to Body Text"
 msgstr "Lefokozás: Szövegtörzs"
 
+msgid "Density:"
+msgstr ""
+
 msgid "Derivative as a limit"
 msgstr "A derivált mint határérték"
 
@@ -2137,6 +2455,9 @@ msgstr "Sablon leválasztása"
 
 msgid "Detect language automatically"
 msgstr "Nyelv automatikus felismerése"
+
+msgid "Devanagari"
+msgstr ""
 
 msgid "Developer"
 msgstr "Fejlesztőeszközök"
@@ -2261,8 +2582,17 @@ msgstr ""
 msgid "Dock Right"
 msgstr ""
 
+msgid "Document background"
+msgstr ""
+
 msgid "Document End"
 msgstr "Dokumentum vége"
+
+msgid "Document fitted to 1 page (font: -2.0 pt, spacing: 88%)."
+msgstr ""
+
+msgid "Document Fonts"
+msgstr ""
 
 msgid "Document Formatting"
 msgstr "Dokumentumformázás"
@@ -2276,11 +2606,20 @@ msgstr "Dokumentum adatai"
 msgid "Document name"
 msgstr "Dokumentum neve"
 
+msgid "Document Preferences"
+msgstr ""
+
 msgid "Document Property"
 msgstr "Dokumentumtulajdonság"
 
+msgid "Document Setup"
+msgstr ""
+
 msgid "Document Start"
 msgstr "Dokumentum eleje"
+
+msgid "Document Tabs"
+msgstr ""
 
 msgid "Document template:"
 msgstr "Dokumentumsablon:"
@@ -2317,6 +2656,12 @@ msgstr "Nincs elválasztás"
 
 msgid "Don't read Zotero, Mendeley or EndNote citations and bibliographies"
 msgstr "A Zotero, a Mendeley és az EndNote hivatkozásainak és irodalomjegyzékeinek kihagyása"
+
+msgid "Don't Replace"
+msgstr ""
+
+msgid "Don't show again"
+msgstr ""
 
 msgid "Don't show me this tip again"
 msgstr "Ne mutasd többé ezt a tippet"
@@ -2420,6 +2765,12 @@ msgstr "PISZKOZAT"
 msgid "Drag a rectangle to draw a table, or a line across cells to split them. Esc stops."
 msgstr "Táblázat rajzolásához húzz egy téglalapot, a cellák felosztásához húzz vonalat rajtuk keresztül. Kilépés: Esc."
 
+msgid "Drag its edge to resize it."
+msgstr ""
+
+msgid "Drag to move the column."
+msgstr ""
+
 msgid "Draw Ink"
 msgstr "Tintarajz"
 
@@ -2459,13 +2810,25 @@ msgstr "Süllyesztett"
 msgid "Drops all formatting and pastes plain text."
 msgstr "Minden formázást elhagy, és egyszerű szövegként illeszt be."
 
+msgid "duplicate, clone"
+msgstr ""
+
 msgid "Dutch, Nederlands or nl"
 msgstr "Holland, Nederlands vagy nl"
+
+msgid "E-mail Address"
+msgstr ""
+
+msgid "E-mail address:"
+msgstr ""
 
 msgid "E-mail Messages"
 msgstr "E-mail-üzenetek"
 
 msgid "East"
+msgstr ""
+
+msgid "East Asian"
 msgstr ""
 
 msgid "Ecuador"
@@ -2494,6 +2857,9 @@ msgstr "Élőláb szerkesztése"
 
 msgid "Edit Header"
 msgstr "Élőfej szerkesztése"
+
+msgid "Edit Hyperlink"
+msgstr ""
 
 msgid "Edit Individual Documents…"
 msgstr "Egyedi dokumentumok szerkesztése…"
@@ -2573,6 +2939,9 @@ msgstr "Titkosítás jelszóval"
 msgid "Encrypt with Password…"
 msgstr "Titkosítás jelszóval…"
 
+msgid "End"
+msgstr ""
+
 msgid "End of document"
 msgstr "Dokumentum vége"
 
@@ -2581,6 +2950,9 @@ msgstr "Szakasz vége"
 
 msgid "End of Word"
 msgstr "Szó vége"
+
+msgid "Endnote Mark"
+msgstr ""
 
 msgid "Endnote Reference"
 msgstr "Végjegyzet-hivatkozás"
@@ -2711,8 +3083,17 @@ msgstr "Egyenlítői-Guinea"
 msgid "Erase Ink"
 msgstr "Tinta radírozása"
 
+msgid "Error! Bookmark not defined."
+msgstr ""
+
+msgid "Error! Reference source not found."
+msgstr ""
+
 msgid "Errors ({n})"
 msgstr "Hibák ({n})"
+
+msgid "Escape"
+msgstr ""
 
 msgid "Esperanto"
 msgstr "eszperantó"
@@ -2756,6 +3137,9 @@ msgstr "Kivételek (nem kötelező)"
 msgid "Exceptions…"
 msgstr "Kivételek…"
 
+msgid "Executive"
+msgstr ""
+
 msgid "Executive   7.25\" × 10.50\""
 msgstr ""
 
@@ -2768,8 +3152,26 @@ msgstr ""
 msgid "Exit Focus (Esc)"
 msgstr ""
 
+msgid "Expand (Alt-click: all groups)"
+msgstr ""
+
+msgid "Expand all pages"
+msgstr ""
+
+msgid "Expand column"
+msgstr ""
+
 msgid "Expand or Collapse Heading"
 msgstr "Címsor kibontása vagy összecsukása"
+
+msgid "Expand Panels"
+msgstr ""
+
+msgid "Expand Selection"
+msgstr ""
+
+msgid "Expand {row}"
+msgstr ""
 
 msgid "Exponential"
 msgstr "Exponenciális"
@@ -2792,14 +3194,29 @@ msgstr "Kijelölés bővítése egységenként"
 msgid "Extra space"
 msgstr "Felesleges szóköz"
 
+msgid "eyedropper, dropper"
+msgstr ""
+
 msgid "F4 repeats your last action. Formatting ten headings is suddenly one click and nine taps."
 msgstr ""
 
 msgid "F7 checks the spelling and grammar of the whole document."
 msgstr ""
 
+msgid "Facing Pages"
+msgstr ""
+
 msgid "Faster: {command} is {key} on the keyboard."
 msgstr "Gyorsabban megy: {command} billentyűparancsa {key}."
+
+msgid "Favorite {row}"
+msgstr ""
+
+msgid "Feet"
+msgstr ""
+
+msgid "Feet & Inches"
+msgstr ""
 
 msgid "Field Code"
 msgstr ""
@@ -2837,6 +3254,9 @@ msgstr "Mező…"
 msgid "Figure"
 msgstr "Ábra"
 
+msgid "Figures"
+msgstr ""
+
 msgid "File locations"
 msgstr "Fájlok helye"
 
@@ -2846,8 +3266,14 @@ msgstr "Fájlnév:"
 msgid "File type"
 msgstr ""
 
+msgid "File type: {type}"
+msgstr ""
+
 msgid "File › New lists the .dotx and .dotm templates here under Personal; Save as Word Template starts here."
 msgstr "A Fájl › Új a Saját csoportban sorolja fel az itteni .dotx és .dotm sablonokat; a Mentés Word-sablonként innen indul."
+
+msgid "Files you open show here."
+msgstr ""
 
 msgid "Fill color:"
 msgstr "Kitöltőszín:"
@@ -2861,8 +3287,17 @@ msgstr "Film"
 msgid "Filter and Sort"
 msgstr "Szűrés és rendezés"
 
+msgid "Filter by class"
+msgstr ""
+
+msgid "Filter comments"
+msgstr ""
+
 msgid "Filter Recipients"
 msgstr "Címzettek szűrése"
+
+msgid "Filtering {filters}"
+msgstr ""
 
 msgid "Find in list"
 msgstr ""
@@ -2873,11 +3308,17 @@ msgstr "Keresés a listában:"
 msgid "Find Next Editable Region"
 msgstr "Következő szerkeszthető terület keresése"
 
+msgid "Find options"
+msgstr ""
+
 msgid "Find Previous"
 msgstr "Előző keresése"
 
 msgid "Find Recipient"
 msgstr "Címzett keresése"
+
+msgid "Find text"
+msgstr ""
 
 msgid "Find What Expression"
 msgstr "A keresett kifejezés"
@@ -2887,6 +3328,9 @@ msgstr "A keresett szöveg"
 
 msgid "Find what:"
 msgstr "Keresett szöveg:"
+
+msgid "Find whole words only"
+msgstr ""
 
 msgid "Find “{text}” in the document"
 msgstr ""
@@ -2948,11 +3392,23 @@ msgstr ""
 msgid "Floor"
 msgstr "Alsó egészrész"
 
+msgid "Folder agents can open from"
+msgstr ""
+
+msgid "Folder agents can save to"
+msgstr ""
+
 msgid "Folder path"
+msgstr ""
+
+msgid "Folder unavailable"
 msgstr ""
 
 msgid "Follow number with:"
 msgstr "A szám után:"
+
+msgid "font '{family}' is not installed; text may render using a fallback face"
+msgstr ""
 
 msgid "Font Color"
 msgstr "Betűszín"
@@ -2966,6 +3422,21 @@ msgstr "Betűszín:"
 msgid "Font Dialog"
 msgstr "Betűtípus párbeszédablak"
 
+msgid "Font information is loading."
+msgstr ""
+
+msgid "Font Preview Size"
+msgstr ""
+
+msgid "Font preview: {family}"
+msgstr ""
+
+msgid "Font Technology"
+msgstr ""
+
+msgid "font, typeface"
+msgstr ""
+
 msgid "Font: {font}"
 msgstr "Betűtípus: {font}"
 
@@ -2978,8 +3449,14 @@ msgstr "Betűtípus…"
 msgid "Footer"
 msgstr "Élőláb"
 
+msgid "Footer Margin"
+msgstr ""
+
 msgid "Footnote and Endnote"
 msgstr "Lábjegyzet és végjegyzet"
+
+msgid "Footnote Mark"
+msgstr ""
 
 msgid "Footnote Reference"
 msgstr "Lábjegyzet-hivatkozás"
@@ -3056,7 +3533,13 @@ msgstr "Tört"
 msgid "Fractions (1/2) as fraction characters (½)"
 msgstr "Törtek (1/2) törtkarakterként (½)"
 
+msgid "Frames"
+msgstr ""
+
 msgid "Frames and effects"
+msgstr ""
+
+msgid "Frames/Second"
 msgstr ""
 
 msgid "France"
@@ -3091,6 +3574,9 @@ msgstr "Feladó: {name}"
 
 msgid "From:"
 msgstr "Ettől:"
+
+msgid "Fuchsia"
+msgstr ""
 
 msgid "Full page of the same label"
 msgstr "Teljes oldal azonos címkével"
@@ -3128,6 +3614,9 @@ msgstr "Német (Németország)"
 msgid "Germany"
 msgstr "Németország"
 
+msgid "Get Add-ins"
+msgstr ""
+
 msgid "Get the list of languages again"
 msgstr ""
 
@@ -3144,6 +3633,9 @@ msgid "Gets the list of Language packs, then this language's pack if there is on
 msgstr "Lekéri a nyelvi csomagok listáját, majd az adott nyelv csomagját, ha van."
 
 msgid "Getting the list of languages…"
+msgstr ""
+
+msgid "GitHub's request limit was reached. Try again later."
 msgstr ""
 
 msgid "Glow Colors"
@@ -3206,10 +3698,16 @@ msgstr "Tompa ékezet"
 msgid "Gray 0%"
 msgstr ""
 
+msgid "gray, grey"
+msgstr ""
+
 msgid "Gray-25%"
 msgstr ""
 
 msgid "Gray-50%"
+msgstr ""
+
+msgid "grayscale, greyscale"
 msgstr ""
 
 msgid "Greater than"
@@ -3266,14 +3764,26 @@ msgstr "Guatemala"
 msgid "Gujarati"
 msgstr ""
 
+msgid "Gurmukhi"
+msgstr ""
+
+msgid "Gutter"
+msgstr ""
+
 msgid "H:"
 msgstr "M:"
+
+msgid "Handwritten"
+msgstr ""
 
 msgid "Hanging"
 msgstr ""
 
 msgid "Hanging Indent"
 msgstr "Függő behúzás"
+
+msgid "Hardness:"
+msgstr ""
 
 msgid "Harvard (Anglia)"
 msgstr "Harvard (Anglia)"
@@ -3286,6 +3796,9 @@ msgstr "Élőfej"
 
 msgid "Header & Footer"
 msgstr "Élőfej és élőláb"
+
+msgid "Header Margin"
+msgstr ""
 
 msgid "Header Row"
 msgstr "Fejlécsor"
@@ -3320,8 +3833,14 @@ msgstr "Címsor szövege"
 msgid "Heading {n}"
 msgstr "Címsor {n}"
 
+msgid "Heavy"
+msgstr ""
+
 msgid "Hebrew"
 msgstr "Héber"
+
+msgid "Hex color"
+msgstr ""
 
 msgid "Hex:"
 msgstr "Hex:"
@@ -3335,8 +3854,14 @@ msgstr "Rejtett könyvjelzők"
 msgid "Hidden text is not shown unless you display it."
 msgstr ""
 
+msgid "Hide bar"
+msgstr ""
+
 msgid "Hide Codes"
 msgstr "Kódok elrejtése"
+
+msgid "Hide Font Classes"
+msgstr ""
 
 msgid "Hide from style lists"
 msgstr "Elrejtés a stíluslistákból"
@@ -3346,6 +3871,9 @@ msgstr "Tinta elrejtése"
 
 msgid "Hide Quick Access Toolbar"
 msgstr "Gyorselérési eszköztár elrejtése"
+
+msgid "Hide styles"
+msgstr ""
 
 msgid "Hide White Space"
 msgstr "Üres terület elrejtése"
@@ -3358,6 +3886,12 @@ msgstr "Hierarchia"
 
 msgid "Highlight"
 msgstr "Kiemelés"
+
+msgid "Highlight All"
+msgstr ""
+
+msgid "Highlight click"
+msgstr ""
 
 msgid "Highlight Merge Fields"
 msgstr "Egyesítési mezők kiemelése"
@@ -3372,6 +3906,12 @@ msgctxt "numerals"
 msgid "Hindi"
 msgstr ""
 
+msgid "History Brush Source"
+msgstr ""
+
+msgid "Hold {chord}"
+msgstr ""
+
 msgid "Home folder"
 msgstr "Saját mappa"
 
@@ -3380,6 +3920,9 @@ msgstr "Honduras"
 
 msgid "Hong Kong SAR"
 msgstr "Hongkong KKT"
+
+msgid "Horizontal guide"
+msgstr ""
 
 msgid "Horizontal Line"
 msgstr "Vízszintes vonal"
@@ -3444,6 +3987,9 @@ msgstr "Elválasztási beállítások…"
 msgid "Hyphenation zone:"
 msgstr "Elválasztási zóna:"
 
+msgid "Hyphens"
+msgstr ""
+
 msgid "Hyphens (--) as dashes (—)"
 msgstr "Kötőjelek (--) gondolatjelként (—)"
 
@@ -3477,6 +4023,9 @@ msgstr "Egységmátrixok"
 msgid "IEEE"
 msgstr "IEEE"
 
+msgid "If you have the font file, add it with Add Font… at the end of this list."
+msgstr ""
+
 msgid "If…Then…Else"
 msgstr "Ha…Akkor…Különben"
 
@@ -3503,6 +4052,9 @@ msgstr "Számot tartalmazó szavak kihagyása"
 
 msgid "Illustrations"
 msgstr "Illusztrációk"
+
+msgid "image, picture, photo, img, bitmap"
+msgstr ""
 
 msgid "Immersive"
 msgstr "Elmélyült"
@@ -3588,6 +4140,12 @@ msgstr "Tárgymutató {n}"
 msgid "India"
 msgstr "India"
 
+msgid "Indic fonts"
+msgstr ""
+
+msgid "Indigo"
+msgstr ""
+
 msgid "Indonesian"
 msgstr "Indonéz"
 
@@ -3600,8 +4158,14 @@ msgstr "Monogram:"
 msgid "Ink"
 msgstr "Tinta"
 
+msgid "Ink Equation"
+msgstr ""
+
 msgid "Ink Replay"
 msgstr "Tinta visszajátszása"
+
+msgid "Ink to Math"
+msgstr ""
 
 msgid "Ink to Shape"
 msgstr "Tintából alakzat"
@@ -3786,6 +4350,9 @@ msgstr ""
 msgid "Installing turns on downloading of fonts and Language packs from GitHub."
 msgstr ""
 
+msgid "Installing…"
+msgstr ""
+
 msgid "Installing… {percent}%"
 msgstr ""
 
@@ -3839,6 +4406,15 @@ msgstr "Metszet alsó határral"
 
 msgid "Intersection with Subscript-Superscript Limits"
 msgstr "Metszet indexben írt határokkal"
+
+msgid "Invalid numeric entry. A number between {low} and {high} is required. Previous value inserted."
+msgstr ""
+
+msgid "Invalid numeric entry. A value between {low} and {high} is required. Previous value inserted."
+msgstr ""
+
+msgid "Invalid numeric entry. An integer between {low} and {high} is required. Previous value inserted."
+msgstr ""
 
 msgid "Inverse"
 msgstr ""
@@ -3948,6 +4524,9 @@ msgstr "Folyóirat"
 msgid "Journal article"
 msgstr ""
 
+msgid "Just now"
+msgstr ""
+
 msgid "Justification of a display equation"
 msgstr "A kiemelt egyenlet igazítása"
 
@@ -3955,6 +4534,9 @@ msgid "Justified"
 msgstr "Sorkizárt"
 
 msgid "Justify low"
+msgstr ""
+
+msgid "Kannada"
 msgstr ""
 
 msgid "Kazakhstan"
@@ -4032,6 +4614,9 @@ msgstr ""
 msgid "Large\nOperator"
 msgstr "Nagy\noperátor"
 
+msgid "Larger Thumbnails"
+msgstr ""
+
 msgid "Largest Only"
 msgstr "Csak a szélesebb oldal"
 
@@ -4051,11 +4636,17 @@ msgstr "Utolsó módosítás"
 msgid "Last Name"
 msgstr "Vezetéknév"
 
+msgid "Last Opened"
+msgstr ""
+
 msgid "Last Record"
 msgstr "Utolsó rekord"
 
 msgid "Last, First; Last, First"
 msgstr "Vezetéknév, Utónév; Vezetéknév, Utónév"
+
+msgid "Latin"
+msgstr ""
 
 msgid "Latin text font:"
 msgstr "Latin szöveg betűtípusa:"
@@ -4147,6 +4738,9 @@ msgstr "Balra mutató szigony fölül"
 msgid "Legal   8.50\" × 14.00\""
 msgstr ""
 
+msgid "Legal - Half"
+msgstr ""
+
 msgid "Legal style numbering"
 msgstr "Jogi stílusú számozás"
 
@@ -4162,11 +4756,17 @@ msgstr "Kisebb, mint"
 msgid "Less than or equal"
 msgstr "Kisebb vagy egyenlő"
 
+msgid "Let AI agents use this window"
+msgstr ""
+
 msgctxt "template"
 msgid "Letter"
 msgstr ""
 
 msgid "Letter   8.50\" × 11.00\""
+msgstr ""
+
+msgid "Letter - Half"
 msgstr ""
 
 msgid "Letter headings"
@@ -4203,6 +4803,12 @@ msgid "Levels:"
 msgstr "Szintek:"
 
 msgid "Licence: {licence}. Source: {source}"
+msgstr ""
+
+msgid "License"
+msgstr ""
+
+msgid "Licenses"
 msgstr ""
 
 msgid "Liechtenstein"
@@ -4304,17 +4910,32 @@ msgstr "Sorok és karakterek"
 msgid "Lines only"
 msgstr "Csak sorok"
 
+msgid "Lines per page"
+msgstr ""
+
 msgid "Lines per page:"
 msgstr "Sorok oldalanként:"
 
 msgid "Lines to drop:"
 msgstr "Sorok száma:"
 
+msgid "Lines/Centimetre"
+msgstr ""
+
+msgid "Lines/Inch"
+msgstr ""
+
+msgid "Lining"
+msgstr ""
+
 msgid "Link entries to their headings"
 msgstr "Bejegyzések csatolása a címsorukhoz"
 
 msgid "Link level to style:"
 msgstr "A szinthez tartozó stílus:"
+
+msgid "Link Text Box"
+msgstr ""
 
 msgid "Link to Previous"
 msgstr "Csatolás az előzőhöz"
@@ -4370,6 +4991,9 @@ msgstr "Telepített rendszer-betűtípusok betöltése…"
 msgid "Loaded {count} system fonts."
 msgstr "{count} rendszer-betűtípus betöltve."
 
+msgid "Loading fonts…"
+msgstr ""
+
 msgid "Local font access is not supported by your browser."
 msgstr "A böngészője nem támogatja a helyi betűtípusokhoz való hozzáférést."
 
@@ -4387,6 +5011,9 @@ msgstr "Méretarány zárolása"
 
 msgid "Lock Fields"
 msgstr "Mezők zárolása"
+
+msgid "Lock {row}"
+msgstr ""
 
 msgid "Log"
 msgstr ""
@@ -4408,6 +5035,9 @@ msgstr "Logikai VAGY"
 
 msgid "Logical OR with Limits"
 msgstr "Logikai VAGY határokkal"
+
+msgid "Looking for files…"
+msgstr ""
 
 msgid "Lorem ipsum: because the real words are still at the café."
 msgstr "Lorem ipsum: mert az igazi szavak még a kávézóban ülnek."
@@ -4451,6 +5081,9 @@ msgstr "A WordCraft legyen az alapértelmezett a Word-dokumentumokhoz…"
 msgid "Makes the ribbon, menus and dialogs larger or smaller. Auto follows your system's display scaling; 100% is one screen pixel per point. Document zoom is separate."
 msgstr "A menüszalag, a menük és a párbeszédablakok nagyítása vagy kicsinyítése. Az Automatikus a rendszer kijelzőméretezését követi; 100% pontonként egy képernyőpixel. A dokumentum nagyítása ettől független."
 
+msgid "Malayalam"
+msgstr ""
+
 msgid "Malaysia"
 msgstr "Malajzia"
 
@@ -4462,6 +5095,9 @@ msgstr "Stílusok kezelése"
 
 msgid "Manage Styles…"
 msgstr "Stílusok kezelése…"
+
+msgid "Managed by the launch options (--control)."
+msgstr ""
 
 msgid "Manual Hyphenation"
 msgstr "Kézi elválasztás"
@@ -4511,6 +5147,9 @@ msgstr "A kijelölt szöveg nyelve:"
 msgid "Mark the whole document as:"
 msgstr ""
 
+msgid "Mark with checkmark"
+msgstr ""
+
 msgid "Mark\nCitation"
 msgstr "Hivatkozás\nmegjelölése"
 
@@ -4527,6 +5166,12 @@ msgid "Markdown Source"
 msgstr ""
 
 msgid "Markdown Source takes up to 2 MB of text"
+msgstr ""
+
+msgid "Markdown Source Text"
+msgstr ""
+
+msgid "Marked"
 msgstr ""
 
 msgid "Match case"
@@ -4553,6 +5198,9 @@ msgstr "Zárójeles mátrixok"
 msgid "Matrix"
 msgstr "Mátrix"
 
+msgid "Maximize Frame"
+msgstr ""
+
 msgid "Maximum Example"
 msgstr "Maximum (példa)"
 
@@ -4561,6 +5209,12 @@ msgstr "Mértékegysége"
 
 msgid "Measurement units:"
 msgstr "Mértékegység:"
+
+msgid "Menu"
+msgstr ""
+
+msgid "Menu bar"
+msgstr ""
 
 msgid "Merge cells before split"
 msgstr "Cellák egyesítése felosztás előtt"
@@ -4571,8 +5225,17 @@ msgstr "Formázás összefésülése"
 msgid "Merge Record #"
 msgstr "Egyesítési rekord sorszáma"
 
+msgid "Merge to New Document"
+msgstr ""
+
+msgid "Merge to Printer"
+msgstr ""
+
 msgid "Mesosphere"
 msgstr "Mezoszféra"
+
+msgid "Metres"
+msgstr ""
 
 msgid "Mexico"
 msgstr "Mexikó"
@@ -4580,8 +5243,17 @@ msgstr "Mexikó"
 msgid "Midline Dots"
 msgstr "Középvonali pontok"
 
+msgid "Millimetres"
+msgstr ""
+
+msgid "Milliseconds"
+msgstr ""
+
 msgid "Minus Equal"
 msgstr "Mínusz-egyenlő"
+
+msgid "Minutes"
+msgstr ""
 
 msgid "Mirror indents"
 msgstr "Tükrözött behúzások"
@@ -4600,6 +5272,9 @@ msgstr ""
 
 msgid "MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors."
 msgstr "MIT vagy Apache-2.0. Copyright (c) 2026 ArtCraft Team és a WordCraft közreműködői."
+
+msgid "Mixed"
+msgstr ""
 
 msgid "MLA"
 msgstr "MLA"
@@ -4628,14 +5303,23 @@ msgstr "H"
 msgid "Monaco"
 msgstr "Monaco"
 
+msgid "Monospace"
+msgstr ""
+
 msgid "Montenegro"
 msgstr "Montenegró"
 
 msgid "Month"
 msgstr "Hónap"
 
+msgid "More ({row})"
+msgstr ""
+
 msgid "More >>"
 msgstr "Több >>"
+
+msgid "More actions"
+msgstr ""
 
 msgid "More Colors…"
 msgstr "További színek…"
@@ -4676,6 +5360,9 @@ msgstr "Marokkó"
 msgid "Mouse wheel scroll speed:"
 msgstr ""
 
+msgid "Move bar"
+msgstr ""
+
 msgid "Move in Equation"
 msgstr "Mozgás az egyenletben"
 
@@ -4683,6 +5370,15 @@ msgid "Move or Resize"
 msgstr "Áthelyezés vagy átméretezés"
 
 msgid "Move Pane: {title}"
+msgstr ""
+
+msgid "Move panel column"
+msgstr ""
+
+msgid "Move Panel To"
+msgstr ""
+
+msgid "Move panel window"
 msgstr ""
 
 msgid "Move Paragraph Down"
@@ -4699,6 +5395,9 @@ msgstr "Ugrás a\nhivatkozás után"
 
 msgid "Move Selected Ink"
 msgstr "Kijelölt tinta áthelyezése"
+
+msgid "Move tab group"
+msgstr ""
 
 msgid "Move Table by Dragging"
 msgstr "Táblázat áthelyezése húzással"
@@ -4859,6 +5558,12 @@ msgstr "Következő lábjegyzet"
 msgid "Next Record"
 msgstr "Következő rekord"
 
+msgid "Next row"
+msgstr ""
+
+msgid "Next Screen"
+msgstr ""
+
 msgid "Next Section"
 msgstr "Következő szakasz"
 
@@ -4889,6 +5594,15 @@ msgstr "Nincs szegély"
 msgid "No changes (read only)"
 msgstr "Nincs módosítás (csak olvasható)"
 
+msgid "No color"
+msgstr ""
+
+msgid "No comments match."
+msgstr ""
+
+msgid "No comments yet."
+msgstr ""
+
 msgid "No contributor data was built into this copy."
 msgstr "Ebbe a példányba nem kerültek közreműködői adatok."
 
@@ -4898,14 +5612,29 @@ msgstr "Nincs megnyitott dokumentum. Előbb hozz létre vagy nyiss meg egyet."
 msgid "no equation at the caret"
 msgstr "nincs egyenlet a kurzornál"
 
+msgid "No errors"
+msgstr ""
+
 msgid "No errors found: every merge field is in the recipient list."
 msgstr "Nincs hiba: minden egyesítési mező szerepel a címzettlistában."
+
+msgid "No favorite fonts yet: click the star beside a font to add it."
+msgstr ""
+
+msgid "No file picker is available here."
+msgstr ""
+
+msgid "No files"
+msgstr ""
 
 msgid "No Fill"
 msgstr "Nincs kitöltés"
 
 msgid "No fill"
 msgstr "Nincs kitöltés"
+
+msgid "No findings"
+msgstr ""
 
 msgid "No Glow"
 msgstr "Nincs ragyogás"
@@ -4919,8 +5648,14 @@ msgstr "Nincs rács"
 msgid "No header row"
 msgstr "Nincs fejlécsor"
 
+msgid "No history"
+msgstr ""
+
 msgid "No icons match your search."
 msgstr "Egy ikon sem felel meg a keresésnek."
+
+msgid "No Indic preset"
+msgstr ""
 
 msgid "No items to show."
 msgstr "Nincs megjeleníthető elem."
@@ -4936,6 +5671,15 @@ msgstr ""
 
 msgid "No Markup"
 msgstr "Nincs jelölés"
+
+msgid "No matches"
+msgstr ""
+
+msgid "No matches found."
+msgstr ""
+
+msgid "No matching settings"
+msgstr ""
 
 msgid "No model credits were built into this copy."
 msgstr "Ebbe a példányba nem kerültek modell-közreműködői adatok."
@@ -4955,6 +5699,9 @@ msgstr "Nincs bekezdéstérköz"
 msgid "No printers found. Configure a system printer or export a PDF."
 msgstr "Nem található nyomtató. Állítson be egy rendszernyomtatót, vagy exportáljon PDF-et."
 
+msgid "No properties"
+msgstr ""
+
 msgid "No recovery copies."
 msgstr ""
 
@@ -4966,6 +5713,9 @@ msgstr ""
 
 msgid "No Shadow"
 msgstr "Nincs árnyék"
+
+msgid "No similar fonts: the current font doesn't say what it looks like."
+msgstr ""
 
 msgid "No Soft Edges"
 msgstr "Nincsenek lágy szélek"
@@ -5051,7 +5801,16 @@ msgstr "nincs szerkesztés alatt álló egyenlet"
 msgid "Not equal to"
 msgstr "Nem egyenlő"
 
+msgid "not in a protected document"
+msgstr ""
+
 msgid "Not in Dictionary"
+msgstr ""
+
+msgid "not in Read Mode"
+msgstr ""
+
+msgid "Not installed"
 msgstr ""
 
 msgid "Not installed — shown as"
@@ -5072,17 +5831,29 @@ msgstr "Még nincs mentve"
 msgid "Not set"
 msgstr "Nincs megadva"
 
+msgid "Not set: the system's choice"
+msgstr ""
+
 msgid "Not set: the system's usual places"
 msgstr "Nincs beállítva: a rendszer szokásos helyei"
 
 msgid "Not used by any command"
 msgstr "Egyik parancs sem használja"
 
+msgid "not with tracked changes"
+msgstr ""
+
 msgid "Not {name}"
 msgstr "Nem {name}"
 
+msgid "Note"
+msgstr ""
+
 msgid "Nothing"
 msgstr "Semmi"
+
+msgid "Nothing before the repeat (*, +, ? or a count)"
+msgstr ""
 
 msgid "Nothing collected yet. Items you copy or cut appear here."
 msgstr "Még nincs itt semmi. Amit másolsz vagy kivágsz, itt jelenik meg."
@@ -5091,6 +5862,24 @@ msgid "nothing is selected"
 msgstr "nincs kijelölve semmi"
 
 msgid "Nothing of this type in the document."
+msgstr ""
+
+msgid "Noto Sans - Devanagari"
+msgstr ""
+
+msgid "Noto Sans - Gujarati"
+msgstr ""
+
+msgid "Noto Sans - South Indian"
+msgstr ""
+
+msgid "Noto Serif - Devanagari"
+msgstr ""
+
+msgid "Noto Serif - Gujarati"
+msgstr ""
+
+msgid "Noto Serif - South Indian"
 msgstr ""
 
 msgid "Now used by {command}"
@@ -5113,6 +5902,9 @@ msgstr ""
 
 msgid "Number of columns:"
 msgstr "Oszlopok száma:"
+
+msgid "Number of Pages"
+msgstr ""
 
 msgid "Number of rows"
 msgstr ""
@@ -5168,6 +5960,12 @@ msgstr "Páratlan sávos sorok"
 msgid "Odd Page"
 msgstr "Páratlan oldal"
 
+msgid "Odia"
+msgstr ""
+
+msgid "Off: turn on AI agents in ArtCraft Launcher › Settings › AI agents."
+msgstr ""
+
 msgid "Office"
 msgstr "Iroda"
 
@@ -5210,6 +6008,9 @@ msgstr ""
 msgid "Old menu keys: Alt, {keys}. Keep typing, or press Esc to cancel."
 msgstr "Régi menübillentyűk: Alt, {keys}. Gépeljen tovább, vagy a megszakításhoz nyomja meg az Esc billentyűt."
 
+msgid "Oldstyle"
+msgstr ""
+
 msgid "On X11, the touchpad follows the mouse wheel speed."
 msgstr ""
 
@@ -5218,6 +6019,9 @@ msgstr "Be: gépeléskor és a nyílbillentyűk használatakor a kurzor csúszva
 
 msgid "On: WordCraft opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document."
 msgstr "Be: a WordCraft a Fájl › Kezdőlap oldalon nyílik meg, üres dokumentummal, a sablonokkal és a legutóbbi dokumentumokkal. Ki: üres dokumentumot nyit meg."
+
+msgid "On: words pasted right after . ! or ? get the missing space in front of them. Turn it off to paste code, addresses or data exactly as copied."
+msgstr ""
 
 msgid "One"
 msgstr "Egy"
@@ -5237,17 +6041,32 @@ msgstr "Egy oldal"
 msgid "One-sided"
 msgstr "Egyoldalas"
 
+msgid "Online Pictures"
+msgstr ""
+
+msgid "Online Video"
+msgstr ""
+
 msgid "Only allow this kind of editing:"
 msgstr "Csak ez a fajta szerkesztés engedélyezett:"
 
 msgid "Only comments can be added, except in regions marked editable."
 msgstr "Csak megjegyzés fűzhető a szöveghez, kivéve a szerkeszthetőnek jelölt területeken."
 
+msgid "only floating connectors in the body text can be glued"
+msgstr ""
+
+msgid "only for Markdown (.md) files"
+msgstr ""
+
 msgid "Only for the selected text"
 msgstr "Csak a kijelölt szövegnél"
 
 msgid "Only form fields can be filled in."
 msgstr "Csak az űrlapmezők tölthetők ki."
+
+msgid "only in Markdown Source"
+msgstr ""
 
 msgid "only in Outline view"
 msgstr "csak Vázlat nézetben"
@@ -5273,6 +6092,9 @@ msgstr "Csak webes (http, https) és e-mail (mailto) link nyitható meg"
 msgid "Only you can turn on downloading: click the button yourself. Agents can install once it is on."
 msgstr ""
 
+msgid "opacity, transparency"
+msgstr ""
+
 msgctxt "spacing"
 msgid "Open"
 msgstr ""
@@ -5283,6 +6105,15 @@ msgstr "Először nyisson meg egy dokumentumot"
 msgid "Open a file with WordCraft's own browser when the system file dialog doesn't appear."
 msgstr "Fájl megnyitása a WordCraft saját tallózójával, ha a rendszer fájlpárbeszédablaka nem jelenik meg."
 
+msgid "Open path"
+msgstr ""
+
+msgid "Open {app}"
+msgstr ""
+
+msgid "Open, and Save As for a document you have not saved yet, start in this folder."
+msgstr ""
+
 msgid "OpenDocument Text (*.odt)"
 msgstr "OpenDocument szöveg (*.odt)"
 
@@ -5291,6 +6122,9 @@ msgstr ""
 
 msgid "Opening print dialog…"
 msgstr "Nyomtatási párbeszédablak megnyitása…"
+
+msgid "Opening {name}…"
+msgstr ""
 
 msgid "Opens .docx, .doc, .rtf and .odt files and Word templates with WordCraft from now on."
 msgstr "Mostantól a .docx, .doc, .rtf és .odt fájlok, valamint a Word-sablonok a WordCrafttal nyílnak meg."
@@ -5354,6 +6188,9 @@ msgstr "Egyéb:"
 
 msgid "Otherwise insert:"
 msgstr "Különben beszúrandó:"
+
+msgid "Outline edges"
+msgstr ""
 
 msgid "Outline Level"
 msgstr "Vázlatszint"
@@ -5466,6 +6303,9 @@ msgstr "A könyvjelzővel megjelölt rész oldalszáma"
 msgid "Page Setup"
 msgstr "Oldalbeállítás"
 
+msgid "Page text"
+msgstr ""
+
 msgid "Page title"
 msgstr "Oldal címe"
 
@@ -5481,8 +6321,14 @@ msgstr "Oldalszélesség"
 msgid "Page X of Y"
 msgstr "Oldal: X/Y"
 
+msgid "Page {label}"
+msgstr ""
+
 msgid "Page {page}"
 msgstr "{page}. oldal"
+
+msgid "Page {page} of {count}"
+msgstr ""
 
 msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
 msgstr ""
@@ -5512,6 +6358,15 @@ msgid "Panama"
 msgstr "Panama"
 
 msgid "Pane Options"
+msgstr ""
+
+msgid "Pane options"
+msgstr ""
+
+msgid "Panel Menu"
+msgstr ""
+
+msgid "Paper size"
 msgstr ""
 
 msgid "Paper size:"
@@ -5565,6 +6420,9 @@ msgstr "Kerek zárójelek"
 msgid "Parentheses with Separator"
 msgstr "Kerek zárójelek elválasztóval"
 
+msgid "Part of"
+msgstr ""
+
 msgid "Partial Differential"
 msgstr "Parciális differenciál"
 
@@ -5601,6 +6459,9 @@ msgstr "Beillesztés: csak a szöveg"
 msgid "Paste: Merge Formatting"
 msgstr "Beillesztés: formázás összefésülése"
 
+msgid "Pasteboard"
+msgstr ""
+
 msgid "Pastes the clipboard's picture."
 msgstr "Beilleszti a vágólapon lévő képet."
 
@@ -5618,6 +6479,9 @@ msgstr "Tollak"
 
 msgid "People"
 msgstr "Emberek"
+
+msgid "Per Inch"
+msgstr ""
 
 msgid "Periodical"
 msgstr "Időszaki kiadvány"
@@ -5652,13 +6516,25 @@ msgstr "Pí per 2"
 msgid "Pick a custom group (New Group makes one)"
 msgstr "Válassz egyéni csoportot (az Új csoport gombbal hozhatsz létre egyet)"
 
+msgid "Pick a date"
+msgstr ""
+
 msgid "Pick a field from the list"
 msgstr "Válassz mezőt a listából"
 
 msgid "Pick a template on the desktop app"
 msgstr ""
 
+msgid "Pick an annotation tool, or type above."
+msgstr ""
+
+msgid "Pick by"
+msgstr ""
+
 msgid "Pick the font files:"
+msgstr ""
+
+msgid "picked"
 msgstr ""
 
 msgid "Picked objects"
@@ -5679,6 +6555,9 @@ msgstr "Kép típusú tartalomvezérlő"
 msgid "Picture Format"
 msgstr "Képformátum"
 
+msgid "Picture right-click menu"
+msgstr ""
+
 msgid "Picture source"
 msgstr ""
 
@@ -5696,6 +6575,27 @@ msgstr "Képek"
 
 msgid "Pie"
 msgstr "Kör"
+
+msgid "Pin bar position"
+msgstr ""
+
+msgid "Pin Folder…"
+msgstr ""
+
+msgid "Pin the folders you open often."
+msgstr ""
+
+msgid "Pinned folder"
+msgstr ""
+
+msgid "Pinned Folders"
+msgstr ""
+
+msgid "Pixels/Centimetre"
+msgstr ""
+
+msgid "Pixels/Inch"
+msgstr ""
 
 msgid "Place in This Document"
 msgstr "Dokumentumon belüli hely"
@@ -5736,11 +6636,29 @@ msgstr "Portugál (Portugália)"
 msgid "Possible spelling mistake"
 msgstr "Lehetséges helyesírási hiba"
 
+msgid "Post"
+msgstr ""
+
 msgid "Postal Code"
 msgstr "Irányítószám"
 
 msgid "Power series of (1+x)ⁿ"
 msgstr "Az (1+x)ⁿ hatványsora"
+
+msgid "Preferences can't be saved"
+msgstr ""
+
+msgid "Preferences saved"
+msgstr ""
+
+msgid "Preferences were reset; the unreadable file was kept as {path}."
+msgstr ""
+
+msgid "Preferences won't be saved: {reason}"
+msgstr ""
+
+msgid "preferences, settings, prefs"
+msgstr ""
 
 msgid "Preferred width"
 msgstr ""
@@ -5756,6 +6674,12 @@ msgstr "Előre beállított színátmenetek"
 
 msgid "Press a key combination"
 msgstr "Nyomj le egy billentyűkombinációt"
+
+msgid "Prev"
+msgstr ""
+
+msgid "Preview failed"
+msgstr ""
 
 msgid "Preview Results"
 msgstr "Eredmények előnézete"
@@ -5774,6 +6698,12 @@ msgstr "Előző mező"
 
 msgid "Previous Record"
 msgstr "Előző rekord"
+
+msgid "Previous row"
+msgstr ""
+
+msgid "Previous Screen"
+msgstr ""
 
 msgid "Previous Section"
 msgstr "Előző szakasz"
@@ -5943,6 +6873,9 @@ msgstr "Gyökök"
 msgid "Raised/lowered"
 msgstr "Emelt/süllyesztett"
 
+msgid "Rating of {name}"
+msgstr ""
+
 msgid "Read Aloud"
 msgstr "Felolvasás"
 
@@ -5991,6 +6924,9 @@ msgstr "Beolvassa a vágólap webes tartalmát, és megtartja a formázást."
 msgid "Recent documents to show:"
 msgstr "Megjelenített legutóbbi dokumentumok:"
 
+msgid "Recent file"
+msgstr ""
+
 msgid "Recently Used Fonts"
 msgstr "Legutóbb használt betűtípusok"
 
@@ -6020,6 +6956,9 @@ msgstr ""
 
 msgid "Record Macro"
 msgstr "Makró rögzítése"
+
+msgid "Recording"
+msgstr ""
 
 msgid "Records"
 msgstr ""
@@ -6051,11 +6990,17 @@ msgstr "Hivatkozás típusa:"
 msgid "References"
 msgstr "Hivatkozások"
 
+msgid "reflect, flip"
+msgstr ""
+
 msgid "Reflection"
 msgstr "Tükröződés"
 
 msgid "Refresh printers"
 msgstr "Nyomtatók frissítése"
+
+msgid "Refreshes generated caption lists for Figures, Tables, and Equations, plus the Bibliography, Index, and Table of Authorities. Heading-based Tables of Contents are updated separately."
+msgstr ""
 
 msgid "Region:"
 msgstr "Régió:"
@@ -6084,14 +7029,26 @@ msgstr ""
 msgid "Reject Change"
 msgstr "Módosítás elutasítása"
 
+msgid "Rejected"
+msgstr ""
+
+msgid "rejected"
+msgstr ""
+
 msgid "Relationship"
 msgstr "Kapcsolat"
 
 msgid "Relative to original picture size"
 msgstr "Az eredeti képmérethez viszonyítva"
 
+msgid "Release Notes"
+msgstr ""
+
 msgid "Remove Added Font"
 msgstr "Hozzáadott betűtípus eltávolítása"
+
+msgid "Remove checkmark"
+msgstr ""
 
 msgid "Remove condition"
 msgstr "Feltétel eltávolítása"
@@ -6141,6 +7098,9 @@ msgstr ""
 msgid "Remove Line Breaks"
 msgstr ""
 
+msgid "Remove Link"
+msgstr ""
+
 msgid "Remove my name from comments, changes and file properties when saving"
 msgstr "Mentéskor a nevem eltávolítása a megjegyzésekből, a módosításokból és a fájl tulajdonságaiból"
 
@@ -6174,6 +7134,12 @@ msgstr "Töröld az írásjel előtti szóközt"
 msgid "Remove Watermark"
 msgstr "Vízjel eltávolítása"
 
+msgid "Remove {name} from Recent"
+msgstr ""
+
+msgid "remove, delete, erase, clear"
+msgstr ""
+
 msgid "Removed {count} documents from the recent list"
 msgstr ""
 
@@ -6182,6 +7148,9 @@ msgstr ""
 
 msgid "Rename Document"
 msgstr "Dokumentum átnevezése"
+
+msgid "Rendering…"
+msgstr ""
 
 msgid "Reopen"
 msgstr "Újbóli megnyitás"
@@ -6201,6 +7170,9 @@ msgstr ""
 msgid "Repeating Section Content Control"
 msgstr "Ismétlődő szakaszos tartalomvezérlő"
 
+msgid "Replace & Find"
+msgstr ""
+
 msgid "Replace All"
 msgstr "Összes cseréje"
 
@@ -6210,11 +7182,20 @@ msgstr "Csere gépelés közben"
 msgid "Replace Document Text"
 msgstr "Dokumentumszöveg cseréje"
 
+msgid "Replace Fonts"
+msgstr ""
+
 msgid "Replace text as you type"
 msgstr "Szöveg cseréje gépelés közben"
 
+msgid "Replace With"
+msgstr ""
+
 msgid "Replace with:"
 msgstr "Csere erre:"
+
+msgid "Replace…"
+msgstr ""
 
 msgid "Replay"
 msgstr "Visszajátszás"
@@ -6231,6 +7212,9 @@ msgstr "A Kutatássegédhez online szolgáltatás kell; a WordCraft a dokumentum
 msgid "Reset All…"
 msgstr "Összes visszaállítása…"
 
+msgid "Reset bar position"
+msgstr ""
+
 msgid "Reset Character Formatting"
 msgstr "Karakterformázás visszaállítása"
 
@@ -6243,14 +7227,26 @@ msgstr "Alapértelmezett formázás visszaállítása"
 msgid "Reset Graphic"
 msgstr "Ábra visszaállítása"
 
+msgid "Reset Interface Size"
+msgstr ""
+
 msgid "Reset Paragraph Formatting"
 msgstr "Bekezdésformázás visszaállítása"
 
 msgid "Reset Picture"
 msgstr "Kép visszaállítása"
 
+msgid "Reset Section"
+msgstr ""
+
 msgid "Reset tips"
 msgstr "Tippek visszaállítása"
+
+msgid "Reset to default"
+msgstr ""
+
+msgid "Reset to default: {value}"
+msgstr ""
 
 msgid "Reset to Normal"
 msgstr "Visszaállítás normálra"
@@ -6281,6 +7277,12 @@ msgstr "Újrakezdés minden szakaszban"
 
 msgid "Restart list after:"
 msgstr "Lista újrakezdése ezután:"
+
+msgid "Restart to Update"
+msgstr ""
+
+msgid "Restore Frame"
+msgstr ""
 
 msgid "Restore opens an unsaved copy. Your original file stays unchanged."
 msgstr ""
@@ -6323,6 +7325,9 @@ msgstr "Menüszalag"
 
 msgid "Ribbon and Quick Access Toolbar:"
 msgstr "Menüszalag és gyorselérési eszköztár:"
+
+msgid "Ribbon menu"
+msgstr ""
 
 msgid "Ribbon tabs"
 msgstr "Menüszalag lapjai"
@@ -6402,6 +7407,9 @@ msgstr "Forgatás jobbra 90°-kal"
 msgid "Rotate with shape"
 msgstr "Forgatás az alakzattal"
 
+msgid "rotate, turn, spin"
+msgstr ""
+
 msgid "Rounded"
 msgstr ""
 
@@ -6438,7 +7446,13 @@ msgstr "Önéletrajz"
 msgid "SAMPLE"
 msgstr "MINTA"
 
+msgid "Sample"
+msgstr ""
+
 msgid "Sample Text"
+msgstr ""
+
+msgid "Sans Serif"
 msgstr ""
 
 msgid "Sat:"
@@ -6450,11 +7464,17 @@ msgstr ""
 msgid "Save a copy in another format. Printing goes through a PDF you can print from any viewer."
 msgstr "Másolat mentése más formátumban. A nyomtatás PDF-en keresztül történik, amelyet bármelyik nézegetőből kinyomtathatsz."
 
+msgid "Save and Update"
+msgstr ""
+
 msgid "Save as Word Template…"
 msgstr "Mentés Word-sablonként…"
 
 msgid "Save documents"
 msgstr "Dokumentumok mentése"
+
+msgid "Save Embedded File As"
+msgstr ""
 
 msgid "Save the document to turn on AutoSave"
 msgstr "Az automatikus mentéshez mentsd a dokumentumot"
@@ -6474,6 +7494,9 @@ msgstr "Mentve. Újra mentve. Még mindig mentve. Nagyon mentve van."
 msgid "Saves a .dotx template in your templates folder. It shows up in File › New under Personal."
 msgstr "Egy .dotx sablont ment a sablonmappájába. A Fájl › Új lapon, a Saját csoportban jelenik meg."
 
+msgid "Saving your work…"
+msgstr ""
+
 msgid "Saving {name} was cancelled, so it is still open and nothing was lost."
 msgstr "A(z) {name} mentése megszakadt, így továbbra is nyitva van, és semmi sem veszett el."
 
@@ -6490,6 +7513,9 @@ msgid "Scale Font Sizes"
 msgstr ""
 
 msgid "Scale to paper size"
+msgstr ""
+
+msgid "scale, resize"
 msgstr ""
 
 msgid "Scatter"
@@ -6513,8 +7539,17 @@ msgstr ""
 msgid "Screen text smoothing:"
 msgstr ""
 
+msgid "Screenshot"
+msgstr ""
+
+msgid "ScreenTip:"
+msgstr ""
+
 msgid "Script"
 msgstr "Index"
+
+msgid "Scroll bars"
+msgstr ""
 
 msgid "Scroll ribbon left"
 msgstr "Menüszalag görgetése balra"
@@ -6525,11 +7560,26 @@ msgstr "Menüszalag görgetése jobbra"
 msgid "Scrolling"
 msgstr ""
 
+msgid "Seafoam"
+msgstr ""
+
+msgid "Search and select fonts"
+msgstr ""
+
 msgid "Search Commands"
 msgstr "Parancsok keresése"
 
+msgid "Search commands"
+msgstr ""
+
 msgid "Search commands and help"
 msgstr "Keresés a parancsokban és a súgóban"
+
+msgid "Search commands, tools and panels…"
+msgstr ""
+
+msgid "Search comments"
+msgstr ""
 
 msgid "Search document"
 msgstr "Keresés a dokumentumban"
@@ -6540,14 +7590,26 @@ msgstr "Sablonok keresése"
 msgid "Search icons"
 msgstr "Ikonok keresése"
 
+msgid "Search menus"
+msgstr ""
+
 msgid "Search Options"
 msgstr "Keresési beállítások"
+
+msgid "Search settings"
+msgstr ""
 
 msgid "Search:"
 msgstr "Keresés:"
 
+msgid "Searching… {s}/{p}"
+msgstr ""
+
 msgid "Secant Function"
 msgstr "Szekánsfüggvény"
+
+msgid "Seconds"
+msgstr ""
 
 msgid "Section 1.01"
 msgstr "1.01. szakasz"
@@ -6560,6 +7622,9 @@ msgstr "Szakasztörések"
 
 msgid "Section Character"
 msgstr "Paragrafusjel (§)"
+
+msgid "Section direction"
+msgstr ""
 
 msgid "Section direction:"
 msgstr "Szakasz iránya:"
@@ -6636,6 +7701,9 @@ msgstr "előbb jelöljön ki egy szövegdobozt"
 msgid "select a text box linked to another first"
 msgstr "előbb jelöljön ki egy másikhoz csatolt szövegdobozt"
 
+msgid "select an embedded object first"
+msgstr ""
+
 msgid "Select Canvas Member"
 msgstr ""
 
@@ -6702,6 +7770,9 @@ msgstr "jelöljön ki két vagy több képet vagy alakzatot (Shift+kattintás)"
 msgid "Select Word"
 msgstr "Szó kijelölése"
 
+msgid "Select {name}"
+msgstr ""
+
 msgid "Select\nRecipients"
 msgstr "Címzettek\nkiválasztása"
 
@@ -6756,6 +7827,9 @@ msgstr "Adatsor neve"
 msgid "Series {n}"
 msgstr "Adatsor {n}"
 
+msgid "Serif"
+msgstr ""
+
 msgid "Set As Default"
 msgstr "Beállítás alapértelmezettként"
 
@@ -6798,10 +7872,16 @@ msgstr "Bekezdésformázás beállítása"
 msgid "Set Proofing Language…"
 msgstr "Nyelvi ellenőrzés nyelvének beállítása…"
 
+msgid "Set status"
+msgstr ""
+
 msgid "Set the colors in the Text Pane to use custom colors."
 msgstr ""
 
 msgid "set your name in File › Options"
+msgstr ""
+
+msgid "Set {row} as History Brush Source"
 msgstr ""
 
 msgid "Setting:"
@@ -6849,6 +7929,9 @@ msgstr "Billentyűparancs:"
 msgid "Show alignment guides when moving pictures and shapes"
 msgstr "Igazítási segédvonalak megjelenítése képek és alakzatok mozgatásakor"
 
+msgid "Show all"
+msgstr ""
+
 msgid "Show all formatting marks"
 msgstr "Minden formázási jel megjelenítése"
 
@@ -6873,11 +7956,26 @@ msgstr "A dokumentumok fordított színekkel jelennek meg, mint a Nézet › Mó
 msgid "Show every bibliography field"
 msgstr "Az összes irodalomjegyzék-mező megjelenítése"
 
+msgid "Show favorite fonts"
+msgstr ""
+
 msgid "Show First Line Only"
 msgstr "Csak az első sor megjelenítése"
 
+msgid "Show Font Classes"
+msgstr ""
+
+msgid "Show fonts similar to {row}"
+msgstr ""
+
+msgid "Show in one column"
+msgstr ""
+
 msgid "Show in the Styles gallery"
 msgstr "Megjelenítés a stílusgalériában"
+
+msgid "Show in two columns"
+msgstr ""
 
 msgid "Show its list number"
 msgstr "A listaszámának megjelenítése"
@@ -6890,6 +7988,9 @@ msgstr "A számának megjelenítése az összes felső szinttel"
 
 msgid "Show KeyTips (Alt or F10)"
 msgstr "Billentyűtippek megjelenítése (Alt vagy F10)"
+
+msgid "Show less"
+msgstr ""
 
 msgid "Show Level"
 msgstr "Szint megjelenítése"
@@ -6924,6 +8025,9 @@ msgstr "9. szint megjelenítése"
 msgid "Show Markup"
 msgstr "Jelölések megjelenítése"
 
+msgid "Show more"
+msgstr ""
+
 msgid "Show Notes"
 msgstr "Jegyzetek megjelenítése"
 
@@ -6939,8 +8043,17 @@ msgstr "Stílus megjelenítése vagy elrejtése"
 msgid "Show Quick Access Toolbar"
 msgstr "Gyorselérési eszköztár megjelenítése"
 
+msgid "Show replace"
+msgstr ""
+
 msgid "Show revisions in balloons"
 msgstr "Változatok buborékban"
+
+msgid "Show similar fonts"
+msgstr ""
+
+msgid "Show styles"
+msgstr ""
 
 msgid "Show Text Formatting"
 msgstr "Szövegformázás megjelenítése"
@@ -6968,6 +8081,12 @@ msgstr "Kezdőképernyő megjelenítése a WordCraft indításakor"
 
 msgid "Show the tips you asked not to see again."
 msgstr "Újra megjeleníti az elrejtett tippeket."
+
+msgid "Show Variable Fonts"
+msgstr ""
+
+msgid "Show variable fonts"
+msgstr ""
 
 msgid "Show {row}"
 msgstr ""
@@ -7034,6 +8153,9 @@ msgstr "A derékszögű háromszög oldalai"
 
 msgid "Signature Line"
 msgstr "Aláírássor"
+
+msgid "Similar fonts"
+msgstr ""
 
 msgid "Simple Frame"
 msgstr ""
@@ -7122,11 +8244,23 @@ msgstr "Rekord kihagyása, ha"
 msgid "Skip Record If…"
 msgstr "Rekord kihagyása, ha…"
 
+msgid "Skip Tour"
+msgstr ""
+
+msgid "Slab Serif"
+msgstr ""
+
 msgid "Slant Down"
 msgstr "Dőlés lefelé"
 
 msgid "Slant Up"
 msgstr "Dőlés felfelé"
+
+msgid "Slide {label}"
+msgstr ""
+
+msgid "Slider"
+msgstr ""
 
 msgid "Slovak"
 msgstr "szlovák"
@@ -7134,11 +8268,17 @@ msgstr "szlovák"
 msgid "Slovenian"
 msgstr "szlovén"
 
+msgid "Slow"
+msgstr ""
+
 msgid "Small caps"
 msgstr "Kiskapitális"
 
 msgid "Small change"
 msgstr "Kis változás"
+
+msgid "Smaller Thumbnails"
+msgstr ""
 
 msgid "Smart quotes instead of straight quotes"
 msgstr "Tipográfiai idézőjelek az egyenesek helyett"
@@ -7164,6 +8304,12 @@ msgstr "Lágy szélek"
 msgid "Soft Glow"
 msgstr "Lágy ragyogás"
 
+msgid "Soft gray"
+msgstr ""
+
+msgid "Soft green"
+msgstr ""
+
 msgid "Solid Accent"
 msgstr "Teli kiemelőszín"
 
@@ -7173,11 +8319,17 @@ msgstr "Egyszínű kitöltés"
 msgid "Solid line"
 msgstr ""
 
+msgid "Some preferences were reset"
+msgstr ""
+
 msgid "Sometimes"
 msgstr "Néha"
 
 msgid "Sort by:"
 msgstr "Rendezés:"
+
+msgid "Sort by: {sort}"
+msgstr ""
 
 msgid "Sort order:"
 msgstr "Rendezés:"
@@ -7338,6 +8490,9 @@ msgstr "Indítás"
 msgid "State"
 msgstr "Megye vagy állam"
 
+msgid "Statement"
+msgstr ""
+
 msgid "Statement   5.50\" × 8.50\""
 msgstr ""
 
@@ -7348,6 +8503,9 @@ msgid "Status bar count:"
 msgstr ""
 
 msgid "Status count"
+msgstr ""
+
+msgid "Still rendering…"
 msgstr ""
 
 msgid "Still there? I can hear you thinking."
@@ -7437,11 +8595,17 @@ msgstr "Stílusok:"
 msgid "Subentry:"
 msgstr "Albejegyzés:"
 
+msgid "Subject:"
+msgstr ""
+
 msgid "Submit print job"
 msgstr "Nyomtatási feladat küldése"
 
 msgid "Submitting print job…"
 msgstr "Nyomtatási feladat küldése…"
+
+msgid "Subpixel (LCD)"
+msgstr ""
 
 msgid "Subscript-Superscript"
 msgstr "Alsó és felső index"
@@ -7457,6 +8621,9 @@ msgstr "Finoman hangsúlyos"
 
 msgid "Subtle Reference"
 msgstr "Finom hivatkozás"
+
+msgid "Success"
+msgstr ""
 
 msgid "Suggested"
 msgstr "Javaslatok"
@@ -7514,6 +8681,9 @@ msgstr "szuahéli"
 
 msgid "Swap footnotes and endnotes"
 msgstr "Láb- és végjegyzetek felcserélése"
+
+msgid "swatch, palette"
+msgstr ""
 
 msgid "Swedish"
 msgstr "Svéd"
@@ -7615,6 +8785,9 @@ msgstr "Táblázat tulajdonságai"
 msgid "Table Properties…"
 msgstr "Táblázat tulajdonságai…"
 
+msgid "Table Row Border"
+msgstr ""
+
 msgid "Table Row Height"
 msgstr "Táblázat sormagassága"
 
@@ -7623,6 +8796,9 @@ msgstr "Táblázat mérete"
 
 msgid "Table Style Options"
 msgstr "Táblázatstílus beállításai"
+
+msgid "Table style preview"
+msgstr ""
 
 msgid "Table Styles"
 msgstr "Táblázatstílusok"
@@ -7673,6 +8849,9 @@ msgid "Technology"
 msgstr "Technika"
 
 msgid "Tell me when a document's missing fonts can be downloaded"
+msgstr ""
+
+msgid "Telugu"
 msgstr ""
 
 msgid "Template"
@@ -7762,6 +8941,12 @@ msgstr "Szövegvízjel"
 msgid "Text Wrapping"
 msgstr "Szöveg körbefuttatása"
 
+msgid "Text wrapping"
+msgstr ""
+
+msgid "text, type"
+msgstr ""
+
 msgid "Text\nBox"
 msgstr "Szövegdoboz"
 
@@ -7778,6 +8963,9 @@ msgid "That password isn't right. Check it (passwords are case-sensitive) and tr
 msgstr "Hibás jelszó. Ellenőrizd (a kis- és nagybetű számít), és próbáld újra."
 
 msgid "That place is no longer in the document."
+msgstr ""
+
+msgid "The app"
 msgstr ""
 
 msgid "The clipboard is empty."
@@ -7813,6 +9001,21 @@ msgstr "A dokumentum jelszóval lesz mentve. A védelemhez mentsd."
 msgid "The document you are editing keeps the names and dates; only the saved file leaves them out."
 msgstr "A szerkesztett dokumentum megtartja a neveket és a dátumokat; csak a mentett fájlból maradnak ki."
 
+msgid "The expression is too big"
+msgstr ""
+
+msgid "The file is missing"
+msgstr ""
+
+msgid "The Find what text is longer than {max} characters"
+msgstr ""
+
+msgid "the first section has no section before it to link to"
+msgstr ""
+
+msgid "The font list is ready."
+msgstr ""
+
 msgid "The margins don't fit on a page this size; make the margins smaller first."
 msgstr "A margók nem férnek el ekkora oldalon; először csökkentse a margókat."
 
@@ -7821,6 +9024,9 @@ msgstr "A méretnek {min} és {max} között kell lennie."
 
 msgid "The new style takes the formatting of the current paragraph."
 msgstr "Az új stílus az aktuális bekezdés formázását veszi át."
+
+msgid "The newest {shown} of {total}"
+msgstr ""
 
 msgid "The Normal template couldn't be read, so this document uses WordCraft's built-in formatting."
 msgstr "A Normál sablon nem olvasható, ezért ez a dokumentum a WordCraft beépített formázását használja."
@@ -7843,7 +9049,16 @@ msgstr "A jelszó nem kötelező; nélküle bárki kikapcsolhatja a védelmet."
 msgid "The password is removed. Save the document to keep the change."
 msgstr "A jelszó eltávolítva. A módosítás megtartásához mentsd a dokumentumot."
 
+msgid "The picture could not be made"
+msgstr ""
+
+msgid "The picture could not be read"
+msgstr ""
+
 msgid "The picture on the clipboard couldn't be read: {error}"
+msgstr ""
+
+msgid "The preferences file held values {app} can't read for {paths}. Those settings are back to their defaults; the rest of your preferences loaded."
 msgstr ""
 
 msgid "The preview could not be drawn"
@@ -7873,8 +9088,20 @@ msgstr "A rendszer fájlpárbeszédablaka nem érhető el, ezért a WordCraft a 
 msgid "The text at the insertion point is marked Do not check spelling or grammar."
 msgstr "A beszúrási pontnál lévő szöveg jelölése: Nincs helyesírás- és nyelvhelyesség-ellenőrzés."
 
+msgid "The thumbnail could not be made"
+msgstr ""
+
 msgid "The time right now"
 msgstr "A jelenlegi időpont"
+
+msgid "The update check failed."
+msgstr ""
+
+msgid "The update could not be installed: {reason}"
+msgstr ""
+
+msgid "The update is installed. Close {app} to finish; it restarts by itself."
+msgstr ""
 
 msgid "The {language} dictionary couldn't be downloaded: {error}"
 msgstr ""
@@ -7924,6 +9151,12 @@ msgstr "Ezek a jelek akkor is látszanak, ha a Megjelenítés/elrejtés ¶ ki va
 msgid "These merge fields aren't in the recipient list:"
 msgstr "Ezek az egyesítési mezők hiányoznak a címzettlistából:"
 
+msgid "These settings aren't available yet."
+msgstr ""
+
+msgid "These settings can't be applied yet."
+msgstr ""
+
 msgid "These settings will be used for new documents."
 msgstr "Ezek a beállítások az új dokumentumokra lesznek érvényesek."
 
@@ -7966,11 +9199,17 @@ msgstr "Csak ebben a dokumentumban?"
 msgid "This field has no options."
 msgstr "Ennek a mezőnek nincsenek beállításai."
 
+msgid "This flag is not supported"
+msgstr ""
+
 msgid "This folder can't be read: {error}"
 msgstr "Ez a mappa nem olvasható: {error}"
 
 msgid "This font has no characters to show."
 msgstr "Ebben a betűtípusban nincs megjeleníthető karakter."
+
+msgid "This is not a valid regular expression"
+msgstr ""
 
 msgid "this item is already at the top level"
 msgstr "ez az elem már a legfelső szinten van"
@@ -7999,6 +9238,9 @@ msgstr "ez a SmartArt egy másik programban készült: a WordCraft megjeleníti,
 msgid "this text box is already linked: break the link first"
 msgstr "ez a szövegdoboz már csatolva van: előbb bontsa a csatolást"
 
+msgid "This wildcard pattern can't be searched for"
+msgstr ""
+
 msgid "Three"
 msgstr "Három"
 
@@ -8010,6 +9252,9 @@ msgstr "Szoros"
 
 msgid "Tilde"
 msgstr "Hullámvonal"
+
+msgid "Times"
+msgstr ""
 
 msgid "Tip"
 msgstr "Tipp"
@@ -8066,6 +9311,9 @@ msgstr "Felül és alul"
 msgid "Top Border"
 msgstr "Felső szegély"
 
+msgid "Top left"
+msgstr ""
+
 msgid "Top Left Cell"
 msgstr "Bal felső cella"
 
@@ -8078,6 +9326,9 @@ msgstr "Oldal teteje"
 msgid "Top of the Document"
 msgstr ""
 
+msgid "Top right"
+msgstr ""
+
 msgid "Top Right Cell"
 msgstr "Jobb felső cella"
 
@@ -8085,6 +9336,9 @@ msgid "Total Row"
 msgstr "Összegsor"
 
 msgid "Touchpad scroll speed:"
+msgstr ""
+
+msgid "trace, vectorize"
 msgstr ""
 
 msgid "Track Changes"
@@ -8240,6 +9494,9 @@ msgstr "Ukrajna"
 msgid "Ukrainian"
 msgstr "Ukrán"
 
+msgid "Unchecked"
+msgstr ""
+
 msgid "Unchecked symbol"
 msgstr "Bejelöletlen állapot szimbóluma"
 
@@ -8294,16 +9551,28 @@ msgstr "Unió indexben írt határokkal"
 msgid "Unions and Intersections"
 msgstr "Uniók és metszetek"
 
+msgid "Unit"
+msgstr ""
+
+msgid "unite, combine"
+msgstr ""
+
 msgid "United Kingdom"
 msgstr "Egyesült Királyság"
 
 msgid "United States"
 msgstr "Amerikai Egyesült Államok"
 
+msgid "Unknown author"
+msgstr ""
+
 #. {name} placeholders are filled in when the app runs: keep each one, in any order.
 msgctxt "@msg"
 msgid "unknown decorative text style `{id}`"
 msgstr "ismeretlen díszítő szövegstílus: `{id}`"
+
+msgid "Unlink Citations"
+msgstr ""
 
 msgid "Unlink Fields"
 msgstr "Mezők leválasztása"
@@ -8314,13 +9583,34 @@ msgstr "Hivatkozások\nleválasztása"
 msgid "Unlock Fields"
 msgstr "Mezők feloldása"
 
+msgid "Unpin"
+msgstr ""
+
+msgid "Unpin {name}"
+msgstr ""
+
+msgid "Unreadable"
+msgstr ""
+
 msgid "Up Diagonal Dots"
 msgstr "Felfelé mutató átlós pontok"
 
 msgid "Up one level"
 msgstr "Egy szinttel feljebb"
 
+msgid "Update and Restart"
+msgstr ""
+
+msgid "Update automatically"
+msgstr ""
+
+msgid "Update available"
+msgstr ""
+
 msgid "Update check is not supported in the web browser."
+msgstr ""
+
+msgid "Update checks are turned off in {app}."
 msgstr ""
 
 msgid "Update Field"
@@ -8329,8 +9619,14 @@ msgstr "Mező frissítése"
 msgid "Update fields before printing"
 msgstr "Mezők frissítése nyomtatás előtt"
 
+msgid "Update Generated Lists"
+msgstr ""
+
 msgid "Update Index"
 msgstr "Tárgymutató frissítése"
+
+msgid "Update ready. Close {app} to install it."
+msgstr ""
 
 msgid "Update Style to Match Selection"
 msgstr "Stílus frissítése a kijelölés alapján"
@@ -8353,6 +9649,9 @@ msgstr "Frissítés a kijelölés alapján"
 msgid "Updates are off in this window: WordCraft was started with another program's AppImage settings. Start WordCraft from its own menu entry to update it."
 msgstr ""
 
+msgid "Updates have not been checked yet."
+msgstr ""
+
 msgid "URGENT"
 msgstr "AZONNALI"
 
@@ -8361,6 +9660,9 @@ msgstr "URL"
 
 msgid "Uruguay"
 msgstr "Uruguay"
+
+msgid "US Business Card"
+msgstr ""
 
 msgid "Use \"a\" before a consonant sound"
 msgstr "Mássalhangzóval kezdődő szó előtt „a” áll"
@@ -8401,6 +9703,12 @@ msgstr "Felhasználónév:"
 msgid "User templates:"
 msgstr "Felhasználói sablonok:"
 
+msgid "Variable"
+msgstr ""
+
+msgid "Variable fonts"
+msgstr ""
+
 msgid "Vector A"
 msgstr "A vektor"
 
@@ -8427,6 +9735,9 @@ msgstr "Függőleges vonalak"
 
 msgid "Vertical Dots"
 msgstr "Függőleges pontok"
+
+msgid "Vertical guide"
+msgstr ""
 
 msgid "Vietnamese"
 msgstr "vietnami"
@@ -8458,6 +9769,9 @@ msgstr ""
 msgid "Views"
 msgstr "Nézetek"
 
+msgid "Visibility {row}"
+msgstr ""
+
 msgid "Visual effects"
 msgstr "Vizuális effektusok"
 
@@ -8476,6 +9790,9 @@ msgstr "Térfogati integrál határokkal"
 msgid "Volume Integral with Stacked Limits"
 msgstr "Térfogati integrál fölé és alá írt határokkal"
 
+msgid "v{running} to {version}"
+msgstr ""
+
 msgid "Wait for the print job to finish submitting before closing."
 msgstr ""
 
@@ -8484,6 +9801,9 @@ msgstr "Várakozás a mentés befejezésére…"
 
 msgid "Waiting for Zotero…"
 msgstr "Várakozás a Zoterora…"
+
+msgid "Warm cream"
+msgstr ""
 
 msgid "Warm Gradient with Outline"
 msgstr "Meleg színátmenet körvonallal"
@@ -8515,6 +9835,9 @@ msgstr "walesi"
 msgid "West"
 msgstr "Nyugat"
 
+msgid "What's New"
+msgstr ""
+
 msgid "When this document was first created"
 msgstr "A dokumentum létrehozásának ideje"
 
@@ -8523,6 +9846,9 @@ msgstr "A dokumentum legutóbbi nyomtatásának ideje"
 
 msgid "When this document was most recently saved"
 msgstr "A dokumentum legutóbbi mentésének ideje"
+
+msgid "When {app} is closed"
+msgstr ""
 
 msgid "White Space"
 msgstr "Üres karakter"
@@ -8544,6 +9870,9 @@ msgstr "Teljes táblázat"
 
 msgid "Whole words"
 msgstr "Csak teljes szavak"
+
+msgid "Whole words only"
+msgstr ""
 
 msgid "Wide"
 msgstr "Széles"
@@ -8611,6 +9940,9 @@ msgstr ""
 msgid "Words only"
 msgstr "Csak szavak"
 
+msgid "Work without a window"
+msgstr ""
+
 msgid "Wrap Text"
 msgstr "Szöveg körbefuttatása"
 
@@ -8631,6 +9963,9 @@ msgstr "Írói válság? Nekem a kurzor bámulása segít. Évek óta pislog rá
 
 msgid "x bar"
 msgstr "x felülvonással"
+
+msgid "Yards"
+msgstr ""
 
 msgid "Year"
 msgstr "Év"
@@ -8668,6 +10003,9 @@ msgstr "A rendszereden be vannak kapcsolva az animációs effektusok."
 msgid "Zoom to"
 msgstr ""
 
+msgid "zoom, magnify"
+msgstr ""
+
 msgid "Zotero"
 msgstr "Zotero"
 
@@ -8683,6 +10021,24 @@ msgstr "{added}; {count} nem olvasható: {names}"
 msgid "{added}; {n} skipped (limit {max})"
 msgstr "{added}; {n} kihagyva (korlát: {max})"
 
+msgid "{app} can't find “{text}”."
+msgstr ""
+
+msgid "{app} keeps retrying; until a save succeeds, preference changes are lost when it closes."
+msgstr ""
+
+msgid "{app} updated to {version}."
+msgstr ""
+
+msgid "{app} {running} follows the version chosen in the launcher, so it does not update itself."
+msgstr ""
+
+msgid "{app} {running} is the newest version."
+msgstr ""
+
+msgid "{app} {version} is available with the latest features and bug fixes."
+msgstr ""
+
 msgid "{chars} characters"
 msgstr ""
 
@@ -8692,8 +10048,14 @@ msgstr ""
 msgid "{cols}×{rows} Table"
 msgstr "{cols}×{rows} táblázat"
 
+msgid "{columns}x{rows} Table"
+msgstr ""
+
 msgid "{contributors} contributors · {commits} commits"
 msgstr "{contributors} közreműködő · {commits} commit"
+
+msgid "{count} is not a valid count"
+msgstr ""
 
 msgid "{count} items highlighted"
 msgstr "{count} elem kiemelve"
@@ -8703,6 +10065,24 @@ msgstr "Nyomtatandó oldalak: {count}/{total}"
 
 msgid "{count} of {total} recipients will be merged."
 msgstr "{total} címzettből {count} kerül egyesítésre."
+
+msgid "{c} of {n}{more}"
+msgstr ""
+
+msgid "{distance} above centre"
+msgstr ""
+
+msgid "{distance} below centre"
+msgstr ""
+
+msgid "{distance} left of centre"
+msgstr ""
+
+msgid "{distance} right of centre"
+msgstr ""
+
+msgid "{family} isn't installed on this computer, so its text is shown in {face}. Line breaks and page count can differ from where the document was made."
+msgstr ""
 
 msgid "{field} must be from {min} to {max}"
 msgstr ""
@@ -8743,6 +10123,12 @@ msgstr "{key}+kattintás: link megnyitása"
 msgid "{kind}, {columns} × {rows}, {size} ({paper})"
 msgstr "{kind}, {columns} × {rows}, {size} ({paper})"
 
+msgid "{label} label"
+msgstr ""
+
+msgid "{label} options"
+msgstr ""
+
 msgid "{language} (default)"
 msgstr "{language} (alapértelmezett)"
 
@@ -8782,17 +10168,41 @@ msgstr "{name}   {height} × {width} hüvelyk"
 msgid "{name}   {height} × {width} mm"
 msgstr "{name}   {height} × {width} mm"
 
+msgid "{name}  {size} all"
+msgstr ""
+
+msgid "{name} (missing)"
+msgstr ""
+
 msgid "{name} already exists. Choose Save again to replace it."
 msgstr "Már létezik: {name}. A felülírásához válaszd újra a Mentést."
+
+msgid "{name} in degrees"
+msgstr ""
 
 msgid "{name} is protected with a password."
 msgstr "Ez a dokumentum jelszóval védett: {name}"
 
+msgid "{name} margins"
+msgstr ""
+
+msgid "{name} opacity"
+msgstr ""
+
 msgid "{name} options"
 msgstr "{name} beállításai"
 
+msgid "{name} vertical"
+msgstr ""
+
 msgid "{name} wasn't found."
 msgstr "Nem található: {name}"
+
+msgid "{n} cm"
+msgstr ""
+
+msgid "{n} col"
+msgstr ""
 
 msgctxt "@plural"
 msgid "{n} day ago"
@@ -8802,6 +10212,9 @@ msgstr[1] ""
 
 msgid "{n} entries marked."
 msgstr "Megjelölt bejegyzések: {n}."
+
+msgid "{n} ft"
+msgstr ""
 
 #, fuzzy
 msgctxt "@plural"
@@ -8816,13 +10229,31 @@ msgid_plural "{n} hours ago"
 msgstr[0] ""
 msgstr[1] ""
 
+msgid "{n} hyphens"
+msgstr ""
+
+msgid "{n} in"
+msgstr ""
+
 msgid "{n} KB"
+msgstr ""
+
+msgid "{n} letters"
 msgstr ""
 
 msgid "{n} lines"
 msgstr "{n} sor"
 
+msgid "{n} match"
+msgstr ""
+
+msgid "{n} matches"
+msgstr ""
+
 msgid "{n} MB"
+msgstr ""
+
+msgid "{n} min"
 msgstr ""
 
 #, fuzzy
@@ -8838,11 +10269,23 @@ msgid_plural "{n} minutes ago"
 msgstr[0] ""
 msgstr[1] ""
 
+msgid "{n} mm"
+msgstr ""
+
 msgctxt "@plural"
 msgid "{n} month ago"
 msgid_plural "{n} months ago"
 msgstr[0] ""
 msgstr[1] ""
+
+msgid "{n} ms"
+msgstr ""
+
+msgid "{n} of {total}"
+msgstr ""
+
+msgid "{n} pica"
+msgstr ""
 
 msgid "{n} pt"
 msgstr "{n} pt"
@@ -8853,11 +10296,17 @@ msgid_plural "{n} replies"
 msgstr[0] ""
 msgstr[1] ""
 
+msgid "{n} yd"
+msgstr ""
+
 msgctxt "@plural"
 msgid "{n} year ago"
 msgid_plural "{n} years ago"
 msgstr[0] ""
 msgstr[1] ""
+
+msgid "{n}/in"
+msgstr ""
 
 msgid "{paper}   {width} × {height}"
 msgstr ""
@@ -8871,13 +10320,28 @@ msgstr ""
 msgid "{selected} of {words} words"
 msgstr "{selected}/{words} szó"
 
+msgid "{shown} of {n} results. Keep typing to narrow them."
+msgstr ""
+
 msgid "{size} pt"
 msgstr "{size} pt"
 
 msgid "{status} (not compared: {items})"
 msgstr ""
 
+msgid "{tab}, modified"
+msgstr ""
+
+msgid "{title} settings"
+msgstr ""
+
+msgid "{title} — Edited"
+msgstr ""
+
 msgid "{version} ({build})"
+msgstr ""
+
+msgid "{width} × {height} at {x}, {y}"
 msgstr ""
 
 msgid "{width} × {height} mm"
@@ -8898,8 +10362,17 @@ msgstr "{words} szó! Szórnék konfettit, de utána nekem kéne feltakarítani.
 msgid "{words} words. That's {words} more than I've written today."
 msgstr "{words} szó. Ez {words} szóval több, mint amennyit ma én írtam."
 
+msgid "ΔLOC"
+msgstr ""
+
 msgid "“{text}” ({row}, {series}) isn't a number."
 msgstr "„{text}” ({row}, {series}) nem szám."
+
+msgid "…and {n} more"
+msgstr ""
+
+msgid "−LOC"
+msgstr ""
 
 msgid "✓ None"
 msgstr "✓ Nincs"

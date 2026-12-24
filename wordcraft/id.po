@@ -28,8 +28,17 @@ msgstr "(gambar atau objek)"
 msgid "*Bold* and _italic_ as real formatting"
 msgstr ""
 
+msgid "+Bin"
+msgstr ""
+
+msgid "+LOC"
+msgstr ""
+
 msgid "0 or More Characters"
 msgstr "0 atau Lebih Karakter"
+
+msgid "0 picks a free port; AI apps find it by themselves"
+msgstr ""
 
 msgid "1. Formatting restrictions"
 msgstr "1. Pembatasan format"
@@ -91,6 +100,9 @@ msgstr "3D"
 msgid "3. Start enforcement"
 msgstr "3. Mulai penerapan"
 
+msgid "3D Models"
+msgstr ""
+
 msgid "3×1 Empty Matrix"
 msgstr "Matriks Kosong 3×1"
 
@@ -113,6 +125,27 @@ msgid "<< Remove"
 msgstr "<< Hapus"
 
 msgid "<<Selection in document>>"
+msgstr ""
+
+msgid "@{login}: {prs}, {commits}, +{added} / −{deleted} lines (Δ {delta}), +{binAdded} / −{binDeleted} binary assets, {first} – {last}"
+msgstr ""
+
+msgid "[ ] needs at least one character"
+msgstr ""
+
+msgid "[{from}-{to}] is not in ascending order"
+msgstr ""
+
+msgid "A ( needs a closing )"
+msgstr ""
+
+msgid "A ) has no ( before it"
+msgstr ""
+
+msgid "A [ needs a closing ]"
+msgstr ""
+
+msgid "A \\ must be followed by a character it can escape"
 msgstr ""
 
 msgid "A custom-word dictionary file (.dic or plain text) used in conjunction with the main dictionary. Empty uses custom-dictionary.txt."
@@ -138,8 +171,14 @@ msgstr "Editor kata gratis dan bersumber terbuka yang ditulis dari awal dalam ba
 msgid "a group holding Word ink can't be ungrouped yet"
 msgstr ""
 
+msgid "A group name must be a word, used once"
+msgstr ""
+
 msgid "A mail merge field"
 msgstr "Medan gabung surat"
+
+msgid "A number between {low} and {high} is required. Closest value inserted."
+msgstr ""
 
 msgid "A numbered sequence (figures, tables…)"
 msgstr "Urutan bernomor (gambar, tabel…)"
@@ -147,11 +186,20 @@ msgstr "Urutan bernomor (gambar, tabel…)"
 msgid "A password is required to open this document."
 msgstr "Kata sandi diperlukan untuk membuka dokumen ini."
 
+msgid "A range of a [ ] class must go up, as in [a-z]"
+msgstr ""
+
+msgid "A repeat count is a number, a number and a comma, or two numbers with the first not above the second"
+msgstr ""
+
 msgid "a shape inside a drawing canvas is placed by the canvas"
 msgstr ""
 
 msgid "A table of contents"
 msgstr "Daftar isi"
+
+msgid "A value between {low} and {high} is required. Closest value inserted."
+msgstr ""
 
 msgid "A window for “{name}” could not be opened, so that document has no window."
 msgstr ""
@@ -173,6 +221,9 @@ msgstr "AaBbYyZz"
 
 msgid "About WordCraft"
 msgstr "Tentang WordCraft"
+
+msgid "About {app}"
+msgstr ""
 
 msgid "Above Chart"
 msgstr "Di Atas Bagan"
@@ -216,6 +267,9 @@ msgstr ""
 msgid "Accept This Change"
 msgstr "Terima Perubahan Ini"
 
+msgid "Accepted"
+msgstr ""
+
 msgid "Accessed on"
 msgstr "Diakses pada"
 
@@ -241,6 +295,9 @@ msgid "Add a language…"
 msgstr "Tambah bahasa…"
 
 msgid "Add a period with double-space"
+msgstr ""
+
+msgid "Add a reply"
 msgstr ""
 
 msgid "Add a Table"
@@ -272,6 +329,9 @@ msgstr "Tambahkan penomoran baris"
 
 msgid "Add New Source…"
 msgstr "Tambah Sumber Baru…"
+
+msgid "Add Note"
+msgstr ""
 
 msgid "Add Object to Selection"
 msgstr "Tambahkan Objek ke Seleksi"
@@ -321,6 +381,12 @@ msgstr "Tambahkan ke Galeri Gaya"
 msgid "Add whether it is above or below"
 msgstr "Tambahkan apakah di atas atau di bawah"
 
+msgid "Add/Edit Bibliography"
+msgstr ""
+
+msgid "Add/Edit Citation"
+msgstr ""
+
 msgid "Add/Edit\nBibliography"
 msgstr "Tambah/Edit\nDaftar Pustaka"
 
@@ -366,6 +432,9 @@ msgstr "Alamat:"
 msgid "Address\nBlock"
 msgstr "Blok\nAlamat"
 
+msgid "Adjust spaces when pasting after punctuation"
+msgstr ""
+
 msgid "Advanced Find"
 msgstr "Pencarian Lanjutan"
 
@@ -390,6 +459,21 @@ msgstr "Setelah:"
 msgid "Agents"
 msgstr "Agen"
 
+msgid "Agents can connect on 127.0.0.1:{port}."
+msgstr ""
+
+msgid "Agents can't connect: Allow Agent Control is off in the preferences file."
+msgstr ""
+
+msgid "Agents can't connect: the control port {port} is outside 0 to 65535."
+msgstr ""
+
+msgid "Agents can't connect: the token file could not be written: {error}"
+msgstr ""
+
+msgid "Agents can't connect: {app} has no settings folder (no home folder)."
+msgstr ""
+
 msgid "Agents can't open or save files: there is no agent folder. Choose one below."
 msgstr ""
 
@@ -403,6 +487,12 @@ msgid "Ah, Latin. The language of deadlines."
 msgstr ""
 
 msgid "Ah, the editing phase. My favourite. Very decisive."
+msgstr ""
+
+msgid "AI apps on this computer connect through `wordcraft-cli mcp` given WordCraft's agent folders as its roots (Documents/ArtCraft/Agents/WordCraft, unless WordCraft's settings file names others), and open and save files only there."
+msgstr ""
+
+msgid "AI apps such as Claude can open, edit and save documents in this window while ArtCraft Launcher › Settings › AI agents › Let AI agents use Craft apps is on. Only programs on this computer can connect."
 msgstr ""
 
 msgid "Albanian"
@@ -450,10 +540,16 @@ msgstr "Semua Batas"
 msgid "All caps"
 msgstr "Huruf kapital"
 
+msgid "All Classes"
+msgstr ""
+
 msgid "All Commands"
 msgstr "Semua Perintah"
 
 msgid "All documents based on the Normal template?"
+msgstr ""
+
+msgid "All done. We made {n} replacements."
 msgstr ""
 
 msgid "All Fonts"
@@ -468,11 +564,20 @@ msgstr "Semua Tanda"
 msgid "All pages in the range"
 msgstr "Semua halaman dalam rentang"
 
+msgid "All releases are listed at"
+msgstr ""
+
+msgid "All Scripts"
+msgstr ""
+
 msgid "All symbol sets"
 msgstr "Semua kumpulan simbol"
 
 msgid "All system fonts are already available."
 msgstr "Semua font sistem sudah tersedia."
+
+msgid "Allow Agent Control"
+msgstr ""
 
 msgid "Allow hanging punctuation"
 msgstr "Izinkan tanda baca menggantung"
@@ -509,6 +614,15 @@ msgstr ""
 
 msgid "An installed Language pack is used after this folder."
 msgstr "Paket bahasa yang terpasang digunakan setelah folder ini."
+
+msgid "An integer between {low} and {high} is required. Closest value inserted."
+msgstr ""
+
+msgid "An opening brace needs a closing brace"
+msgstr ""
+
+msgid "An opening bracket needs a closing bracket"
+msgstr ""
 
 msgid "And"
 msgstr "Dan"
@@ -558,8 +672,17 @@ msgstr "Digit Apa Pun"
 msgid "Any field"
 msgstr "Medan apa pun"
 
+msgid "Any Kind"
+msgstr ""
+
 msgid "Any Letter"
 msgstr "Huruf Apa Pun"
+
+msgid "Any Number of Characters"
+msgstr ""
+
+msgid "Any Single Character"
+msgstr ""
 
 msgid "Anyone can open this document. Encrypt it with a password to keep it private."
 msgstr "Siapa pun dapat membuka dokumen ini. Enkripsikan dengan kata sandi agar tetap privat."
@@ -610,11 +733,17 @@ msgstr "Argentina"
 msgid "Armenian"
 msgstr "Armenia"
 
+msgid "Around"
+msgstr ""
+
 msgid "Arrange All"
 msgstr ""
 
 msgid "Arrange\nAll"
 msgstr "Atur\nSemua"
+
+msgid "artboard, canvas"
+msgstr ""
 
 msgid "Article I."
 msgstr "Artikel I."
@@ -636,6 +765,9 @@ msgstr "Font teks Asia:"
 
 msgid "Asian Typography"
 msgstr "Tipografi Asia"
+
+msgid "Ask to open {app}"
+msgstr ""
 
 msgid "Assistant"
 msgstr ""
@@ -671,6 +803,9 @@ msgid "Austria"
 msgstr "Austria"
 
 msgid "Auto orientation"
+msgstr ""
+
+msgid "Auto-Collapse Iconic Panels"
 msgstr ""
 
 msgid "AutoCorrect"
@@ -772,6 +907,18 @@ msgstr "B4 (JIS)   10.12\" × 14.33\""
 msgid "B5 (JIS)   7.17\" × 10.12\""
 msgstr "B5 (JIS)   7.17\" × 10.12\""
 
+msgid "Back"
+msgstr ""
+
+msgid "Back-references (\\1) work in Replace with, not in Find what"
+msgstr ""
+
+msgid "Back-references and look-around are not supported"
+msgstr ""
+
+msgid "background, bg"
+msgstr ""
+
 msgid "Balloons"
 msgstr "Balon"
 
@@ -847,6 +994,9 @@ msgstr "Di bawah teks"
 msgid "Below the item"
 msgstr "Di bawah item"
 
+msgid "Bengali"
+msgstr ""
+
 msgid "Between"
 msgstr "Antara"
 
@@ -865,6 +1015,9 @@ msgstr "Koefisien Binomial dengan Kurung Sudut"
 msgid "Binomial expansion of (x+a)ⁿ"
 msgstr "Ekspansi binomial (x+a)ⁿ"
 
+msgid "Blackletter"
+msgstr ""
+
 msgid "Blank"
 msgstr "Kosong"
 
@@ -876,6 +1029,9 @@ msgstr "Dokumen kosong"
 
 msgid "Blank Page"
 msgstr "Halaman Kosong"
+
+msgid "Block Authors"
+msgstr ""
 
 msgid "Block\nAuthors"
 msgstr "Blokir\nPenulis"
@@ -937,6 +1093,9 @@ msgstr "Batas dan Warna Latar"
 msgid "Borders and Shading…"
 msgstr "Batas dan Warna Latar…"
 
+msgid "Borders:"
+msgstr ""
+
 msgid "Bosnia and Herzegovina"
 msgstr "Bosnia dan Herzegovina"
 
@@ -949,6 +1108,9 @@ msgstr "Kedua Sisi"
 msgid "Bottom Border"
 msgstr "Batas Bawah"
 
+msgid "Bottom left"
+msgstr ""
+
 msgid "Bottom Left Cell"
 msgstr "Sel Kiri Bawah"
 
@@ -957,6 +1119,9 @@ msgstr "Margin Bawah"
 
 msgid "Bottom of Page"
 msgstr "Bawah Halaman"
+
+msgid "Bottom right"
+msgstr ""
 
 msgid "Bottom Right Cell"
 msgstr "Sel Kanan Bawah"
@@ -1045,6 +1210,9 @@ msgstr ""
 msgid "By author"
 msgstr "Menurut penulis"
 
+msgid "by {developer}"
+msgstr ""
+
 msgid "Cabo Verde"
 msgstr "Tanjung Verde"
 
@@ -1072,6 +1240,12 @@ msgstr ""
 msgid "Cancellation could not be confirmed here. The printer driver may still be processing the job. If it appears in the system's print queue, cancel it there."
 msgstr ""
 
+msgid "Cancelled"
+msgstr ""
+
+msgid "Cannot auto-update this installation type. Please download manually."
+msgstr ""
+
 msgid "Canvas Member"
 msgstr "Anggota Kanvas"
 
@@ -1093,6 +1267,9 @@ msgstr "Besarkan nama hari"
 msgid "Capitalize the first word of a sentence"
 msgstr "Besarkan huruf pertama di awal kalimat"
 
+msgid "Caps Only"
+msgstr ""
+
 msgid "Caption Numbering"
 msgstr "Penomoran Keterangan"
 
@@ -1111,8 +1288,14 @@ msgstr ""
 msgid "Caret Character"
 msgstr "Karakter Sisip"
 
+msgid "Case"
+msgstr ""
+
 msgid "Case changes"
 msgstr "Perubahan huruf besar/kecil"
+
+msgid "Case-sensitive"
+msgstr ""
 
 msgid "Cases (Three Conditions)"
 msgstr "Kasus (Tiga Kondisi)"
@@ -1153,8 +1336,17 @@ msgstr "Margin\nSel"
 msgid "Center Glow"
 msgstr "Cahaya Tengah"
 
+msgid "center, centre"
+msgstr ""
+
 msgid "Centered as Group"
 msgstr "Dipusatkan sebagai Grup"
+
+msgid "Centimetres"
+msgstr ""
+
+msgid "Centre"
+msgstr ""
 
 msgid "ch"
 msgstr ""
@@ -1228,6 +1420,9 @@ msgstr ""
 msgid "Change to:"
 msgstr ""
 
+msgid "Change view"
+msgstr ""
+
 msgid "Change\nChart Type"
 msgstr "Ubah Jenis\nBagan"
 
@@ -1288,6 +1483,9 @@ msgstr "Karakter (tanpa spasi)"
 msgid "Characters (with spaces)"
 msgstr "Karakter (dengan spasi)"
 
+msgid "Characters per line"
+msgstr ""
+
 msgid "Characters per line:"
 msgstr "Karakter per baris:"
 
@@ -1336,6 +1534,9 @@ msgstr "Periksa Kesalahan"
 msgid "Check for\nUpdates…"
 msgstr ""
 
+msgid "Check Now"
+msgstr ""
+
 msgid "Check Spelling as You Type"
 msgstr "Periksa Ejaan Saat Mengetik"
 
@@ -1345,6 +1546,9 @@ msgstr "Periksa ejaan saat mengetik"
 msgid "Check\nAccessibility"
 msgstr "Periksa\nAksesibilitas"
 
+msgid "Checked"
+msgstr ""
+
 msgid "Checked styles are allowed:"
 msgstr "Gaya yang dicentang diizinkan:"
 
@@ -1352,6 +1556,9 @@ msgid "Checked symbol"
 msgstr "Simbol centang"
 
 msgid "Checking for updates…"
+msgstr ""
+
+msgid "Checkmark"
 msgstr ""
 
 msgid "Chevron Down"
@@ -1380,6 +1587,9 @@ msgstr "Pilih perintah"
 
 msgid "Choose a shortcut"
 msgstr "Pilih pintasan"
+
+msgid "Choose a workspace"
+msgstr ""
 
 msgid "Choose date"
 msgstr ""
@@ -1429,8 +1639,17 @@ msgstr "Hapus Gaya Karakter"
 msgid "Clear Formatting Level"
 msgstr "Hapus Format Tingkat"
 
+msgid "Clear Highlighting"
+msgstr ""
+
 msgid "Clear Paragraph Formatting"
 msgstr "Hapus Format Paragraf"
+
+msgid "Clear search"
+msgstr ""
+
+msgid "Clear Similar Fonts"
+msgstr ""
 
 msgid "Click a border between two cells to merge them. Esc stops."
 msgstr "Klik batas antara dua sel untuk menggabungkannya. Esc menghentikan."
@@ -1444,6 +1663,9 @@ msgstr "Klik tingkat untuk diubah:"
 msgid "Click the empty text box the text should continue in (Esc cancels)"
 msgstr "Klik kotak teks kosong tempat teks dilanjutkan (Esc membatalkan)"
 
+msgid "Click to sort."
+msgstr ""
+
 msgid "Click to switch back to inserting"
 msgstr "Klik untuk kembali ke penyisipan"
 
@@ -1455,6 +1677,9 @@ msgstr "Item Papan Klip"
 
 msgid "Clipboard Pane"
 msgstr "Panel Papan Klip"
+
+msgid "Clipped to the layer below"
+msgstr ""
 
 msgid "Close Document"
 msgstr ""
@@ -1471,6 +1696,18 @@ msgstr "Tutup Tampilan Kerangka"
 msgid "Close Outline\nView"
 msgstr "Tutup Tampilan\nKerangka"
 
+msgid "Close panel window"
+msgstr ""
+
+msgid "Close Tab Group"
+msgstr ""
+
+msgid "Close {name}"
+msgstr ""
+
+msgid "Close {tab}"
+msgstr ""
+
 msgid "Close\nOutline View"
 msgstr ""
 
@@ -1486,8 +1723,29 @@ msgstr ""
 msgid "Col #:"
 msgstr "Kolom No.:"
 
+msgid "Collapse (Alt-click: all groups)"
+msgstr ""
+
+msgid "Collapse all pages"
+msgstr ""
+
+msgid "Collapse Class and Tag List"
+msgstr ""
+
+msgid "Collapse column to icons"
+msgstr ""
+
 msgid "Collapse Selection"
 msgstr "Lipat Seleksi"
+
+msgid "Collapse the Ribbon"
+msgstr ""
+
+msgid "Collapse to Icons"
+msgstr ""
+
+msgid "Collapse {row}"
+msgstr ""
 
 msgid "Collate copies"
 msgstr "Susun salinan"
@@ -1507,6 +1765,9 @@ msgstr "Model warna:"
 msgid "Color only"
 msgstr "Hanya warna"
 
+msgid "color, colour"
+msgstr ""
+
 msgid "Color: {color}"
 msgstr "Warna: {color}"
 
@@ -1518,6 +1779,9 @@ msgstr "Kolom"
 
 msgid "Column Break"
 msgstr "Pemisah Kolom"
+
+msgid "Column divider"
+msgstr ""
 
 msgid "Column Selection"
 msgstr "Seleksi Kolom"
@@ -1548,6 +1812,9 @@ msgstr "Komentar di samping setiap halaman dan perubahan terlacak pada PDF, ceta
 
 msgid "Comments Pane"
 msgstr "Panel Komentar"
+
+msgid "Comments {n}"
+msgstr ""
 
 msgid "Common Accent Objects"
 msgstr "Objek Aksen Umum"
@@ -1599,6 +1866,9 @@ msgstr "Membandingkan dengan berkas lain memerlukan aplikasi desktop."
 
 msgid "Comparison settings"
 msgstr "Pengaturan perbandingan"
+
+msgid "Completed"
+msgstr ""
 
 msgid "Compress Pictures"
 msgstr "Kompres Gambar"
@@ -1676,6 +1946,9 @@ msgstr "Integral Kontur dengan Batas Bertumpuk"
 msgid "Contour Integrals"
 msgstr "Integral Kontur"
 
+msgid "Control Port"
+msgstr ""
+
 msgid "Controls"
 msgstr "Kontrol"
 
@@ -1730,6 +2003,9 @@ msgstr "Salinan teks yang ditandai penanda"
 msgid "Copy Styles"
 msgstr "Salin Gaya"
 
+msgid "Copy text"
+msgstr ""
+
 msgid "Copy to"
 msgstr "Salin ke"
 
@@ -1778,13 +2054,22 @@ msgstr ""
 msgid "Couldn't install: {error}"
 msgstr ""
 
+msgid "Couldn't listen on 127.0.0.1:{port}: {error}"
+msgstr ""
+
 msgid "Couldn't make WordCraft the default: {error}"
 msgstr "Tidak dapat menjadikan WordCraft sebagai bawaan: {error}"
 
 msgid "Couldn't open {path}: {error}"
 msgstr "Tidak dapat membuka {path}: {error}"
 
+msgid "Couldn't publish the agent connection: {error}"
+msgstr ""
+
 msgid "Couldn't remove: {error}"
+msgstr ""
+
+msgid "Couldn't save preferences: {error}. Retrying…"
 msgstr ""
 
 msgid "Couldn't save {name}, so it is still open and nothing was lost: {error}"
@@ -1798,6 +2083,9 @@ msgstr "Hitung per:"
 
 msgid "Count words in text boxes and notes"
 msgstr "Hitung kata di kotak teks dan catatan"
+
+msgid "Counts go up to {max}"
+msgstr ""
 
 msgid "Courtesy Title"
 msgstr "Sapaan Kehormatan"
@@ -1820,11 +2108,20 @@ msgstr "Buat Grafik"
 msgid "Create Link"
 msgstr "Buat Tautan"
 
+msgid "Create New Document from Current State"
+msgstr ""
+
+msgid "Create New Snapshot"
+msgstr ""
+
 msgid "Create New Style"
 msgstr "Buat Gaya Baru"
 
 msgid "Create Source"
 msgstr "Buat Sumber"
+
+msgid "Created"
+msgstr ""
 
 msgid "Croatian"
 msgstr "Kroasia"
@@ -1988,8 +2285,14 @@ msgstr "Kontrol Konten Pemilih Tanggal"
 msgid "Day"
 msgstr "Hari"
 
+msgid "Decibels"
+msgstr ""
+
 msgid "Decimal"
 msgstr "Desimal"
+
+msgid "Decorative"
+msgstr ""
 
 msgid "Decorative objects only add visual interest: screen readers skip them."
 msgstr "Objek dekoratif hanya menambah daya tarik visual: pembaca layar melewatinya."
@@ -2009,10 +2312,16 @@ msgstr "Dalam"
 msgid "Default (field language)"
 msgstr ""
 
+msgid "Default font"
+msgstr ""
+
 msgid "Default format saved."
 msgstr ""
 
 msgid "Default formatting"
+msgstr ""
+
+msgid "Default local file location:"
 msgstr ""
 
 msgid "Default Paragraph Font"
@@ -2038,6 +2347,9 @@ msgstr "Tentukan Format Nomor Baru"
 
 msgid "Deflate"
 msgstr "Cekung"
+
+msgid "Degrees"
+msgstr ""
 
 msgid "Delete All Comments in Document"
 msgstr ""
@@ -2071,6 +2383,9 @@ msgstr "Hapus Kolom"
 
 msgid "Delete Comment"
 msgstr "Hapus Komentar"
+
+msgid "Delete Current State"
+msgstr ""
 
 msgid "Delete in Equation"
 msgstr "Hapus di Persamaan"
@@ -2117,6 +2432,9 @@ msgstr "Turunkan"
 msgid "Demote to Body Text"
 msgstr "Turunkan ke Teks Utama"
 
+msgid "Density:"
+msgstr ""
+
 msgid "Derivative as a limit"
 msgstr "Turunan sebagai limit"
 
@@ -2137,6 +2455,9 @@ msgstr "Lepaskan Templat"
 
 msgid "Detect language automatically"
 msgstr "Deteksi bahasa secara otomatis"
+
+msgid "Devanagari"
+msgstr ""
 
 msgid "Developer"
 msgstr "Pengembang"
@@ -2261,8 +2582,17 @@ msgstr ""
 msgid "Dock Right"
 msgstr ""
 
+msgid "Document background"
+msgstr ""
+
 msgid "Document End"
 msgstr "Akhir Dokumen"
+
+msgid "Document fitted to 1 page (font: -2.0 pt, spacing: 88%)."
+msgstr ""
+
+msgid "Document Fonts"
+msgstr ""
 
 msgid "Document Formatting"
 msgstr "Format Dokumen"
@@ -2276,11 +2606,20 @@ msgstr "Informasi Dokumen"
 msgid "Document name"
 msgstr "Nama dokumen"
 
+msgid "Document Preferences"
+msgstr ""
+
 msgid "Document Property"
 msgstr "Properti Dokumen"
 
+msgid "Document Setup"
+msgstr ""
+
 msgid "Document Start"
 msgstr "Awal Dokumen"
+
+msgid "Document Tabs"
+msgstr ""
 
 msgid "Document template:"
 msgstr "Templat dokumen:"
@@ -2317,6 +2656,12 @@ msgstr "Jangan Pemenggalan Kata"
 
 msgid "Don't read Zotero, Mendeley or EndNote citations and bibliographies"
 msgstr "Jangan baca sitasi dan daftar pustaka dari Zotero, Mendeley, atau EndNote"
+
+msgid "Don't Replace"
+msgstr ""
+
+msgid "Don't show again"
+msgstr ""
 
 msgid "Don't show me this tip again"
 msgstr ""
@@ -2420,6 +2765,12 @@ msgstr "DRAF"
 msgid "Drag a rectangle to draw a table, or a line across cells to split them. Esc stops."
 msgstr "Seret persegi panjang untuk menggambar tabel, atau garis melintasi sel untuk memisahkannya. Esc menghentikan."
 
+msgid "Drag its edge to resize it."
+msgstr ""
+
+msgid "Drag to move the column."
+msgstr ""
+
 msgid "Draw Ink"
 msgstr "Gambar Tinta"
 
@@ -2459,13 +2810,25 @@ msgstr "Di dalam teks"
 msgid "Drops all formatting and pastes plain text."
 msgstr "Membuang semua format dan menempelkan teks biasa."
 
+msgid "duplicate, clone"
+msgstr ""
+
 msgid "Dutch, Nederlands or nl"
 msgstr "Belanda, Nederlands atau nl"
+
+msgid "E-mail Address"
+msgstr ""
+
+msgid "E-mail address:"
+msgstr ""
 
 msgid "E-mail Messages"
 msgstr "Pesan Email"
 
 msgid "East"
+msgstr ""
+
+msgid "East Asian"
 msgstr ""
 
 msgid "Ecuador"
@@ -2494,6 +2857,9 @@ msgstr "Edit Footer"
 
 msgid "Edit Header"
 msgstr "Edit Header"
+
+msgid "Edit Hyperlink"
+msgstr ""
 
 msgid "Edit Individual Documents…"
 msgstr ""
@@ -2573,6 +2939,9 @@ msgstr "Enkripsi dengan Kata Sandi"
 msgid "Encrypt with Password…"
 msgstr "Enkripsi dengan Kata Sandi…"
 
+msgid "End"
+msgstr ""
+
 msgid "End of document"
 msgstr "Akhir dokumen"
 
@@ -2581,6 +2950,9 @@ msgstr "Akhir bagian"
 
 msgid "End of Word"
 msgstr "Akhir Kata"
+
+msgid "Endnote Mark"
+msgstr ""
 
 msgid "Endnote Reference"
 msgstr "Referensi Catatan Akhir"
@@ -2711,8 +3083,17 @@ msgstr "Guinea Khatulistiwa"
 msgid "Erase Ink"
 msgstr "Hapus Tinta"
 
+msgid "Error! Bookmark not defined."
+msgstr ""
+
+msgid "Error! Reference source not found."
+msgstr ""
+
 msgid "Errors ({n})"
 msgstr "Kesalahan ({n})"
+
+msgid "Escape"
+msgstr ""
 
 msgid "Esperanto"
 msgstr "Esperanto"
@@ -2756,6 +3137,9 @@ msgstr "Pengecualian (opsional)"
 msgid "Exceptions…"
 msgstr "Pengecualian…"
 
+msgid "Executive"
+msgstr ""
+
 msgid "Executive   7.25\" × 10.50\""
 msgstr "Executive   7.25\" × 10.50\""
 
@@ -2768,8 +3152,26 @@ msgstr ""
 msgid "Exit Focus (Esc)"
 msgstr ""
 
+msgid "Expand (Alt-click: all groups)"
+msgstr ""
+
+msgid "Expand all pages"
+msgstr ""
+
+msgid "Expand column"
+msgstr ""
+
 msgid "Expand or Collapse Heading"
 msgstr "Bentangkan atau Lipat Judul"
+
+msgid "Expand Panels"
+msgstr ""
+
+msgid "Expand Selection"
+msgstr ""
+
+msgid "Expand {row}"
+msgstr ""
 
 msgid "Exponential"
 msgstr "Eksponensial"
@@ -2792,13 +3194,28 @@ msgstr "Perluas Seleksi per Unit"
 msgid "Extra space"
 msgstr "Spasi berlebih"
 
+msgid "eyedropper, dropper"
+msgstr ""
+
 msgid "F4 repeats your last action. Formatting ten headings is suddenly one click and nine taps."
 msgstr ""
 
 msgid "F7 checks the spelling and grammar of the whole document."
 msgstr ""
 
+msgid "Facing Pages"
+msgstr ""
+
 msgid "Faster: {command} is {key} on the keyboard."
+msgstr ""
+
+msgid "Favorite {row}"
+msgstr ""
+
+msgid "Feet"
+msgstr ""
+
+msgid "Feet & Inches"
 msgstr ""
 
 msgid "Field Code"
@@ -2837,6 +3254,9 @@ msgstr "Medan…"
 msgid "Figure"
 msgstr "Gambar"
 
+msgid "Figures"
+msgstr ""
+
 msgid "File locations"
 msgstr "Lokasi berkas"
 
@@ -2846,8 +3266,14 @@ msgstr "Nama berkas:"
 msgid "File type"
 msgstr ""
 
+msgid "File type: {type}"
+msgstr ""
+
 msgid "File › New lists the .dotx and .dotm templates here under Personal; Save as Word Template starts here."
 msgstr "Berkas › Baru mencantumkan templat .dotx dan .dotm di sini, di bawah Pribadi; Simpan sebagai Templat Word dimulai dari sini."
+
+msgid "Files you open show here."
+msgstr ""
 
 msgid "Fill color:"
 msgstr "Warna isian:"
@@ -2861,8 +3287,17 @@ msgstr "Film"
 msgid "Filter and Sort"
 msgstr "Saring dan Urutkan"
 
+msgid "Filter by class"
+msgstr ""
+
+msgid "Filter comments"
+msgstr ""
+
 msgid "Filter Recipients"
 msgstr "Saring Penerima"
+
+msgid "Filtering {filters}"
+msgstr ""
 
 msgid "Find in list"
 msgstr ""
@@ -2873,11 +3308,17 @@ msgstr "Cari dalam daftar:"
 msgid "Find Next Editable Region"
 msgstr "Cari Wilayah yang Dapat Diedit Berikutnya"
 
+msgid "Find options"
+msgstr ""
+
 msgid "Find Previous"
 msgstr "Cari Sebelumnya"
 
 msgid "Find Recipient"
 msgstr "Cari Penerima"
+
+msgid "Find text"
+msgstr ""
 
 msgid "Find What Expression"
 msgstr "Ekspresi yang Dicari"
@@ -2887,6 +3328,9 @@ msgstr "Teks yang Dicari"
 
 msgid "Find what:"
 msgstr "Cari:"
+
+msgid "Find whole words only"
+msgstr ""
 
 msgid "Find “{text}” in the document"
 msgstr "Cari “{text}” di dokumen"
@@ -2948,11 +3392,23 @@ msgstr ""
 msgid "Floor"
 msgstr "Batas Bawah"
 
+msgid "Folder agents can open from"
+msgstr ""
+
+msgid "Folder agents can save to"
+msgstr ""
+
 msgid "Folder path"
+msgstr ""
+
+msgid "Folder unavailable"
 msgstr ""
 
 msgid "Follow number with:"
 msgstr "Ikuti nomor dengan:"
+
+msgid "font '{family}' is not installed; text may render using a fallback face"
+msgstr ""
 
 msgid "Font Color"
 msgstr "Warna Font"
@@ -2966,6 +3422,21 @@ msgstr "Warna font:"
 msgid "Font Dialog"
 msgstr "Dialog Font"
 
+msgid "Font information is loading."
+msgstr ""
+
+msgid "Font Preview Size"
+msgstr ""
+
+msgid "Font preview: {family}"
+msgstr ""
+
+msgid "Font Technology"
+msgstr ""
+
+msgid "font, typeface"
+msgstr ""
+
 msgid "Font: {font}"
 msgstr "Font: {font}"
 
@@ -2978,8 +3449,14 @@ msgstr "Font…"
 msgid "Footer"
 msgstr "Footer"
 
+msgid "Footer Margin"
+msgstr ""
+
 msgid "Footnote and Endnote"
 msgstr "Catatan Kaki dan Catatan Akhir"
+
+msgid "Footnote Mark"
+msgstr ""
 
 msgid "Footnote Reference"
 msgstr "Referensi Catatan Kaki"
@@ -3056,7 +3533,13 @@ msgstr "Pecahan"
 msgid "Fractions (1/2) as fraction characters (½)"
 msgstr "Pecahan (1/2) sebagai karakter pecahan (½)"
 
+msgid "Frames"
+msgstr ""
+
 msgid "Frames and effects"
+msgstr ""
+
+msgid "Frames/Second"
 msgstr ""
 
 msgid "France"
@@ -3090,6 +3573,9 @@ msgid "From {name}"
 msgstr ""
 
 msgid "From:"
+msgstr ""
+
+msgid "Fuchsia"
 msgstr ""
 
 msgid "Full page of the same label"
@@ -3128,6 +3614,9 @@ msgstr "Bahasa Jerman (Jerman)"
 msgid "Germany"
 msgstr "Jerman"
 
+msgid "Get Add-ins"
+msgstr ""
+
 msgid "Get the list of languages again"
 msgstr ""
 
@@ -3144,6 +3633,9 @@ msgid "Gets the list of Language packs, then this language's pack if there is on
 msgstr "Mengambil daftar paket bahasa, lalu paket bahasa ini jika ada."
 
 msgid "Getting the list of languages…"
+msgstr ""
+
+msgid "GitHub's request limit was reached. Try again later."
 msgstr ""
 
 msgid "Glow Colors"
@@ -3206,10 +3698,16 @@ msgstr "Grave"
 msgid "Gray 0%"
 msgstr ""
 
+msgid "gray, grey"
+msgstr ""
+
 msgid "Gray-25%"
 msgstr ""
 
 msgid "Gray-50%"
+msgstr ""
+
+msgid "grayscale, greyscale"
 msgstr ""
 
 msgid "Greater than"
@@ -3266,14 +3764,26 @@ msgstr "Guatemala"
 msgid "Gujarati"
 msgstr ""
 
+msgid "Gurmukhi"
+msgstr ""
+
+msgid "Gutter"
+msgstr ""
+
 msgid "H:"
 msgstr "T:"
+
+msgid "Handwritten"
+msgstr ""
 
 msgid "Hanging"
 msgstr ""
 
 msgid "Hanging Indent"
 msgstr "Indentasi Gantung"
+
+msgid "Hardness:"
+msgstr ""
 
 msgid "Harvard (Anglia)"
 msgstr "Harvard (Anglia)"
@@ -3286,6 +3796,9 @@ msgstr "Header"
 
 msgid "Header & Footer"
 msgstr "Header dan Footer"
+
+msgid "Header Margin"
+msgstr ""
 
 msgid "Header Row"
 msgstr "Baris Header"
@@ -3320,8 +3833,14 @@ msgstr "Teks judul"
 msgid "Heading {n}"
 msgstr "Judul {n}"
 
+msgid "Heavy"
+msgstr ""
+
 msgid "Hebrew"
 msgstr "Ibrani"
+
+msgid "Hex color"
+msgstr ""
 
 msgid "Hex:"
 msgstr "Heksadesimal:"
@@ -3335,8 +3854,14 @@ msgstr "Penanda tersembunyi"
 msgid "Hidden text is not shown unless you display it."
 msgstr ""
 
+msgid "Hide bar"
+msgstr ""
+
 msgid "Hide Codes"
 msgstr "Sembunyikan Kode"
+
+msgid "Hide Font Classes"
+msgstr ""
 
 msgid "Hide from style lists"
 msgstr "Sembunyikan dari daftar gaya"
@@ -3346,6 +3871,9 @@ msgstr "Sembunyikan Tinta"
 
 msgid "Hide Quick Access Toolbar"
 msgstr "Sembunyikan Bilah Alat Akses Cepat"
+
+msgid "Hide styles"
+msgstr ""
 
 msgid "Hide White Space"
 msgstr "Sembunyikan Ruang Kosong"
@@ -3358,6 +3886,12 @@ msgstr "Hierarki"
 
 msgid "Highlight"
 msgstr "Sorotan"
+
+msgid "Highlight All"
+msgstr ""
+
+msgid "Highlight click"
+msgstr ""
 
 msgid "Highlight Merge Fields"
 msgstr "Sorot Medan Gabungan"
@@ -3372,6 +3906,12 @@ msgctxt "numerals"
 msgid "Hindi"
 msgstr ""
 
+msgid "History Brush Source"
+msgstr ""
+
+msgid "Hold {chord}"
+msgstr ""
+
 msgid "Home folder"
 msgstr "Folder beranda"
 
@@ -3380,6 +3920,9 @@ msgstr "Honduras"
 
 msgid "Hong Kong SAR"
 msgstr "Hong Kong SAR"
+
+msgid "Horizontal guide"
+msgstr ""
 
 msgid "Horizontal Line"
 msgstr "Garis Horisontal"
@@ -3444,6 +3987,9 @@ msgstr "Opsi Pemenggalan Kata…"
 msgid "Hyphenation zone:"
 msgstr "Zona pemenggalan kata:"
 
+msgid "Hyphens"
+msgstr ""
+
 msgid "Hyphens (--) as dashes (—)"
 msgstr "Tanda hubung (--) sebagai tanda pisah (—)"
 
@@ -3477,6 +4023,9 @@ msgstr "Matriks Identitas"
 msgid "IEEE"
 msgstr "IEEE"
 
+msgid "If you have the font file, add it with Add Font… at the end of this list."
+msgstr ""
+
 msgid "If…Then…Else"
 msgstr "Jika…Maka…Jika tidak"
 
@@ -3503,6 +4052,9 @@ msgstr "Abaikan kata yang mengandung angka"
 
 msgid "Illustrations"
 msgstr "Ilustrasi"
+
+msgid "image, picture, photo, img, bitmap"
+msgstr ""
 
 msgid "Immersive"
 msgstr "Imersif"
@@ -3588,6 +4140,12 @@ msgstr "Indeks {n}"
 msgid "India"
 msgstr "India"
 
+msgid "Indic fonts"
+msgstr ""
+
+msgid "Indigo"
+msgstr ""
+
 msgid "Indonesian"
 msgstr "Indonesia"
 
@@ -3600,8 +4158,14 @@ msgstr "Inisial:"
 msgid "Ink"
 msgstr "Tinta"
 
+msgid "Ink Equation"
+msgstr ""
+
 msgid "Ink Replay"
 msgstr "Putar Ulang Tinta"
+
+msgid "Ink to Math"
+msgstr ""
 
 msgid "Ink to Shape"
 msgstr "Tinta ke Bentuk"
@@ -3786,6 +4350,9 @@ msgstr ""
 msgid "Installing turns on downloading of fonts and Language packs from GitHub."
 msgstr ""
 
+msgid "Installing…"
+msgstr ""
+
 msgid "Installing… {percent}%"
 msgstr ""
 
@@ -3839,6 +4406,15 @@ msgstr "Irisan dengan Batas Bawah"
 
 msgid "Intersection with Subscript-Superscript Limits"
 msgstr "Irisan dengan Batas Subskrip-Superskrip"
+
+msgid "Invalid numeric entry. A number between {low} and {high} is required. Previous value inserted."
+msgstr ""
+
+msgid "Invalid numeric entry. A value between {low} and {high} is required. Previous value inserted."
+msgstr ""
+
+msgid "Invalid numeric entry. An integer between {low} and {high} is required. Previous value inserted."
+msgstr ""
 
 msgid "Inverse"
 msgstr ""
@@ -3948,6 +4524,9 @@ msgstr "Jurnal"
 msgid "Journal article"
 msgstr ""
 
+msgid "Just now"
+msgstr ""
+
 msgid "Justification of a display equation"
 msgstr "Perataan persamaan tampilan"
 
@@ -3955,6 +4534,9 @@ msgid "Justified"
 msgstr "Rata Kiri Kanan"
 
 msgid "Justify low"
+msgstr ""
+
+msgid "Kannada"
 msgstr ""
 
 msgid "Kazakhstan"
@@ -4032,6 +4614,9 @@ msgstr ""
 msgid "Large\nOperator"
 msgstr "Operator\nBesar"
 
+msgid "Larger Thumbnails"
+msgstr ""
+
 msgid "Largest Only"
 msgstr "Hanya Terbesar"
 
@@ -4051,11 +4636,17 @@ msgstr "Terakhir Diubah"
 msgid "Last Name"
 msgstr "Nama Belakang"
 
+msgid "Last Opened"
+msgstr ""
+
 msgid "Last Record"
 msgstr ""
 
 msgid "Last, First; Last, First"
 msgstr "Belakang, Depan; Belakang, Depan"
+
+msgid "Latin"
+msgstr ""
 
 msgid "Latin text font:"
 msgstr "Font teks Latin:"
@@ -4147,6 +4738,9 @@ msgstr "Harpun ke Kiri di Atas"
 msgid "Legal   8.50\" × 14.00\""
 msgstr "Legal   8.50\" × 14.00\""
 
+msgid "Legal - Half"
+msgstr ""
+
 msgid "Legal style numbering"
 msgstr "Penomoran gaya hukum"
 
@@ -4162,12 +4756,18 @@ msgstr "Kurang dari"
 msgid "Less than or equal"
 msgstr "Kurang dari atau sama dengan"
 
+msgid "Let AI agents use this window"
+msgstr ""
+
 msgctxt "template"
 msgid "Letter"
 msgstr "Surat"
 
 msgid "Letter   8.50\" × 11.00\""
 msgstr "Letter   8.50\" × 11.00\""
+
+msgid "Letter - Half"
+msgstr ""
 
 msgid "Letter headings"
 msgstr "Judul huruf"
@@ -4203,6 +4803,12 @@ msgid "Levels:"
 msgstr "Tingkat:"
 
 msgid "Licence: {licence}. Source: {source}"
+msgstr ""
+
+msgid "License"
+msgstr ""
+
+msgid "Licenses"
 msgstr ""
 
 msgid "Liechtenstein"
@@ -4304,17 +4910,32 @@ msgstr "Baris dan karakter"
 msgid "Lines only"
 msgstr "Hanya baris"
 
+msgid "Lines per page"
+msgstr ""
+
 msgid "Lines per page:"
 msgstr "Baris per halaman:"
 
 msgid "Lines to drop:"
 msgstr "Tinggi baris:"
 
+msgid "Lines/Centimetre"
+msgstr ""
+
+msgid "Lines/Inch"
+msgstr ""
+
+msgid "Lining"
+msgstr ""
+
 msgid "Link entries to their headings"
 msgstr "Tautkan entri ke judulnya"
 
 msgid "Link level to style:"
 msgstr "Tautkan tingkat ke gaya:"
+
+msgid "Link Text Box"
+msgstr ""
 
 msgid "Link to Previous"
 msgstr "Tautkan ke Sebelumnya"
@@ -4370,6 +4991,9 @@ msgstr "Muat Font Sistem Terpasang…"
 msgid "Loaded {count} system fonts."
 msgstr "{count} font sistem dimuat."
 
+msgid "Loading fonts…"
+msgstr ""
+
 msgid "Local font access is not supported by your browser."
 msgstr "Akses font lokal tidak didukung oleh peramban Anda."
 
@@ -4387,6 +5011,9 @@ msgstr "Kunci rasio aspek"
 
 msgid "Lock Fields"
 msgstr "Kunci Medan"
+
+msgid "Lock {row}"
+msgstr ""
 
 msgid "Log"
 msgstr "Log"
@@ -4408,6 +5035,9 @@ msgstr "ATAU Logika"
 
 msgid "Logical OR with Limits"
 msgstr "ATAU Logika dengan Batas"
+
+msgid "Looking for files…"
+msgstr ""
 
 msgid "Lorem ipsum: because the real words are still at the café."
 msgstr ""
@@ -4451,6 +5081,9 @@ msgstr "Jadikan WordCraft bawaan untuk dokumen Word…"
 msgid "Makes the ribbon, menus and dialogs larger or smaller. Auto follows your system's display scaling; 100% is one screen pixel per point. Document zoom is separate."
 msgstr "Memperbesar atau memperkecil pita, menu, dan dialog. Otomatis mengikuti skala tampilan sistem Anda; 100% berarti satu piksel layar per poin. Zoom dokumen terpisah."
 
+msgid "Malayalam"
+msgstr ""
+
 msgid "Malaysia"
 msgstr "Malaysia"
 
@@ -4462,6 +5095,9 @@ msgstr "Kelola Gaya"
 
 msgid "Manage Styles…"
 msgstr "Kelola Gaya…"
+
+msgid "Managed by the launch options (--control)."
+msgstr ""
 
 msgid "Manual Hyphenation"
 msgstr "Pemenggalan Kata Manual"
@@ -4511,6 +5147,9 @@ msgstr "Tandai teks terpilih sebagai:"
 msgid "Mark the whole document as:"
 msgstr ""
 
+msgid "Mark with checkmark"
+msgstr ""
+
 msgid "Mark\nCitation"
 msgstr "Tandai\nSitasi"
 
@@ -4527,6 +5166,12 @@ msgid "Markdown Source"
 msgstr ""
 
 msgid "Markdown Source takes up to 2 MB of text"
+msgstr ""
+
+msgid "Markdown Source Text"
+msgstr ""
+
+msgid "Marked"
 msgstr ""
 
 msgid "Match case"
@@ -4553,6 +5198,9 @@ msgstr "Matriks dengan Kurung"
 msgid "Matrix"
 msgstr "Matriks"
 
+msgid "Maximize Frame"
+msgstr ""
+
 msgid "Maximum Example"
 msgstr "Contoh Maksimum"
 
@@ -4561,6 +5209,12 @@ msgstr "Diukur Oleh"
 
 msgid "Measurement units:"
 msgstr "Satuan ukuran:"
+
+msgid "Menu"
+msgstr ""
+
+msgid "Menu bar"
+msgstr ""
 
 msgid "Merge cells before split"
 msgstr "Gabungkan sel sebelum dipisah"
@@ -4571,8 +5225,17 @@ msgstr "Gabungkan Format"
 msgid "Merge Record #"
 msgstr "Nomor Rekaman Gabungan"
 
+msgid "Merge to New Document"
+msgstr ""
+
+msgid "Merge to Printer"
+msgstr ""
+
 msgid "Mesosphere"
 msgstr "Mesosfer"
+
+msgid "Metres"
+msgstr ""
 
 msgid "Mexico"
 msgstr "Meksiko"
@@ -4580,8 +5243,17 @@ msgstr "Meksiko"
 msgid "Midline Dots"
 msgstr "Titik Tengah"
 
+msgid "Millimetres"
+msgstr ""
+
+msgid "Milliseconds"
+msgstr ""
+
 msgid "Minus Equal"
 msgstr "Minus Sama Dengan"
+
+msgid "Minutes"
+msgstr ""
 
 msgid "Mirror indents"
 msgstr "Indentasi cermin"
@@ -4600,6 +5272,9 @@ msgstr ""
 
 msgid "MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors."
 msgstr "MIT atau Apache-2.0. Hak Cipta (c) 2026 ArtCraft Team dan para kontributor WordCraft."
+
+msgid "Mixed"
+msgstr ""
 
 msgid "MLA"
 msgstr "MLA"
@@ -4628,14 +5303,23 @@ msgstr "Sen"
 msgid "Monaco"
 msgstr "Monako"
 
+msgid "Monospace"
+msgstr ""
+
 msgid "Montenegro"
 msgstr "Montenegro"
 
 msgid "Month"
 msgstr "Bulan"
 
+msgid "More ({row})"
+msgstr ""
+
 msgid "More >>"
 msgstr "Lainnya >>"
+
+msgid "More actions"
+msgstr ""
 
 msgid "More Colors…"
 msgstr "Warna Lainnya…"
@@ -4676,6 +5360,9 @@ msgstr "Maroko"
 msgid "Mouse wheel scroll speed:"
 msgstr ""
 
+msgid "Move bar"
+msgstr ""
+
 msgid "Move in Equation"
 msgstr "Pindah di Persamaan"
 
@@ -4683,6 +5370,15 @@ msgid "Move or Resize"
 msgstr "Pindahkan atau Ubah Ukuran"
 
 msgid "Move Pane: {title}"
+msgstr ""
+
+msgid "Move panel column"
+msgstr ""
+
+msgid "Move Panel To"
+msgstr ""
+
+msgid "Move panel window"
 msgstr ""
 
 msgid "Move Paragraph Down"
@@ -4699,6 +5395,9 @@ msgstr "Lewati\nSitasi"
 
 msgid "Move Selected Ink"
 msgstr "Pindahkan Tinta Terpilih"
+
+msgid "Move tab group"
+msgstr ""
 
 msgid "Move Table by Dragging"
 msgstr "Pindahkan Tabel dengan Menyeret"
@@ -4859,6 +5558,12 @@ msgstr "Catatan Kaki Berikutnya"
 msgid "Next Record"
 msgstr "Rekaman Berikutnya"
 
+msgid "Next row"
+msgstr ""
+
+msgid "Next Screen"
+msgstr ""
+
 msgid "Next Section"
 msgstr "Bagian Berikutnya"
 
@@ -4889,6 +5594,15 @@ msgstr "Tanpa Batas"
 msgid "No changes (read only)"
 msgstr "Tanpa perubahan (hanya baca)"
 
+msgid "No color"
+msgstr ""
+
+msgid "No comments match."
+msgstr ""
+
+msgid "No comments yet."
+msgstr ""
+
 msgid "No contributor data was built into this copy."
 msgstr "Salinan ini tidak menyertakan data kontributor."
 
@@ -4898,14 +5612,29 @@ msgstr "Tidak ada dokumen yang terbuka. Buat atau buka dokumen terlebih dahulu."
 msgid "no equation at the caret"
 msgstr ""
 
+msgid "No errors"
+msgstr ""
+
 msgid "No errors found: every merge field is in the recipient list."
 msgstr "Tidak ditemukan kesalahan: setiap medan gabungan ada di daftar penerima."
+
+msgid "No favorite fonts yet: click the star beside a font to add it."
+msgstr ""
+
+msgid "No file picker is available here."
+msgstr ""
+
+msgid "No files"
+msgstr ""
 
 msgid "No Fill"
 msgstr "Tanpa Isian"
 
 msgid "No fill"
 msgstr "Tanpa Isian"
+
+msgid "No findings"
+msgstr ""
 
 msgid "No Glow"
 msgstr "Tanpa Cahaya"
@@ -4919,8 +5648,14 @@ msgstr "Tanpa kisi"
 msgid "No header row"
 msgstr "Tanpa baris header"
 
+msgid "No history"
+msgstr ""
+
 msgid "No icons match your search."
 msgstr "Tidak ada ikon yang cocok dengan pencarian Anda."
+
+msgid "No Indic preset"
+msgstr ""
 
 msgid "No items to show."
 msgstr "Tidak ada item untuk ditampilkan."
@@ -4936,6 +5671,15 @@ msgstr ""
 
 msgid "No Markup"
 msgstr "Tanpa Tanda"
+
+msgid "No matches"
+msgstr ""
+
+msgid "No matches found."
+msgstr ""
+
+msgid "No matching settings"
+msgstr ""
 
 msgid "No model credits were built into this copy."
 msgstr "Salinan ini tidak menyertakan kredit model."
@@ -4955,6 +5699,9 @@ msgstr "Tanpa Spasi Paragraf"
 msgid "No printers found. Configure a system printer or export a PDF."
 msgstr "Pencetak tidak ditemukan. Konfigurasikan pencetak sistem atau ekspor PDF."
 
+msgid "No properties"
+msgstr ""
+
 msgid "No recovery copies."
 msgstr ""
 
@@ -4966,6 +5713,9 @@ msgstr ""
 
 msgid "No Shadow"
 msgstr "Tanpa Bayangan"
+
+msgid "No similar fonts: the current font doesn't say what it looks like."
+msgstr ""
 
 msgid "No Soft Edges"
 msgstr "Tanpa Tepi Lembut"
@@ -5051,7 +5801,16 @@ msgstr ""
 msgid "Not equal to"
 msgstr "Tidak sama dengan"
 
+msgid "not in a protected document"
+msgstr ""
+
 msgid "Not in Dictionary"
+msgstr ""
+
+msgid "not in Read Mode"
+msgstr ""
+
+msgid "Not installed"
 msgstr ""
 
 msgid "Not installed — shown as"
@@ -5072,17 +5831,29 @@ msgstr "Belum disimpan"
 msgid "Not set"
 msgstr "Belum diatur"
 
+msgid "Not set: the system's choice"
+msgstr ""
+
 msgid "Not set: the system's usual places"
 msgstr "Belum diatur: lokasi biasa sistem"
 
 msgid "Not used by any command"
 msgstr "Tidak digunakan oleh perintah mana pun"
 
+msgid "not with tracked changes"
+msgstr ""
+
 msgid "Not {name}"
 msgstr "Bukan {name}"
 
+msgid "Note"
+msgstr ""
+
 msgid "Nothing"
 msgstr "Tidak Ada"
+
+msgid "Nothing before the repeat (*, +, ? or a count)"
+msgstr ""
 
 msgid "Nothing collected yet. Items you copy or cut appear here."
 msgstr "Belum ada yang terkumpul. Item yang Anda salin atau potong akan muncul di sini."
@@ -5091,6 +5862,24 @@ msgid "nothing is selected"
 msgstr "tidak ada yang dipilih"
 
 msgid "Nothing of this type in the document."
+msgstr ""
+
+msgid "Noto Sans - Devanagari"
+msgstr ""
+
+msgid "Noto Sans - Gujarati"
+msgstr ""
+
+msgid "Noto Sans - South Indian"
+msgstr ""
+
+msgid "Noto Serif - Devanagari"
+msgstr ""
+
+msgid "Noto Serif - Gujarati"
+msgstr ""
+
+msgid "Noto Serif - South Indian"
 msgstr ""
 
 msgid "Now used by {command}"
@@ -5113,6 +5902,9 @@ msgstr ""
 
 msgid "Number of columns:"
 msgstr "Jumlah kolom:"
+
+msgid "Number of Pages"
+msgstr ""
 
 msgid "Number of rows"
 msgstr ""
@@ -5168,6 +5960,12 @@ msgstr "Baris Selang-seling Ganjil"
 msgid "Odd Page"
 msgstr "Halaman Ganjil"
 
+msgid "Odia"
+msgstr ""
+
+msgid "Off: turn on AI agents in ArtCraft Launcher › Settings › AI agents."
+msgstr ""
+
 msgid "Office"
 msgstr "Kantor"
 
@@ -5210,6 +6008,9 @@ msgstr ""
 msgid "Old menu keys: Alt, {keys}. Keep typing, or press Esc to cancel."
 msgstr "Tombol menu lama: Alt, {keys}. Lanjutkan mengetik, atau tekan Esc untuk membatalkan."
 
+msgid "Oldstyle"
+msgstr ""
+
 msgid "On X11, the touchpad follows the mouse wheel speed."
 msgstr ""
 
@@ -5218,6 +6019,9 @@ msgstr "Aktif: kursor meluncur ke tempat baru saat Anda mengetik atau memakai to
 
 msgid "On: WordCraft opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document."
 msgstr "Aktif: WordCraft terbuka di Berkas › Beranda, dengan dokumen kosong, templat, dan dokumen terbaru Anda. Nonaktif: WordCraft membuka dokumen kosong."
+
+msgid "On: words pasted right after . ! or ? get the missing space in front of them. Turn it off to paste code, addresses or data exactly as copied."
+msgstr ""
 
 msgid "One"
 msgstr "Satu"
@@ -5237,17 +6041,32 @@ msgstr "Satu Halaman"
 msgid "One-sided"
 msgstr "Satu sisi"
 
+msgid "Online Pictures"
+msgstr ""
+
+msgid "Online Video"
+msgstr ""
+
 msgid "Only allow this kind of editing:"
 msgstr "Hanya izinkan jenis pengeditan ini:"
 
 msgid "Only comments can be added, except in regions marked editable."
 msgstr "Hanya komentar yang dapat ditambahkan, kecuali di wilayah yang ditandai dapat diedit."
 
+msgid "only floating connectors in the body text can be glued"
+msgstr ""
+
+msgid "only for Markdown (.md) files"
+msgstr ""
+
 msgid "Only for the selected text"
 msgstr "Hanya untuk teks terpilih"
 
 msgid "Only form fields can be filled in."
 msgstr "Hanya medan formulir yang dapat diisi."
+
+msgid "only in Markdown Source"
+msgstr ""
 
 msgid "only in Outline view"
 msgstr ""
@@ -5273,6 +6092,9 @@ msgstr "Hanya tautan web (http, https) dan email (mailto) yang dapat diikuti"
 msgid "Only you can turn on downloading: click the button yourself. Agents can install once it is on."
 msgstr ""
 
+msgid "opacity, transparency"
+msgstr ""
+
 msgctxt "spacing"
 msgid "Open"
 msgstr ""
@@ -5283,6 +6105,15 @@ msgstr ""
 msgid "Open a file with WordCraft's own browser when the system file dialog doesn't appear."
 msgstr "Buka berkas dengan penjelajah milik WordCraft saat dialog berkas sistem tidak muncul."
 
+msgid "Open path"
+msgstr ""
+
+msgid "Open {app}"
+msgstr ""
+
+msgid "Open, and Save As for a document you have not saved yet, start in this folder."
+msgstr ""
+
 msgid "OpenDocument Text (*.odt)"
 msgstr "Teks OpenDocument (*.odt)"
 
@@ -5291,6 +6122,9 @@ msgstr ""
 
 msgid "Opening print dialog…"
 msgstr "Membuka dialog cetak…"
+
+msgid "Opening {name}…"
+msgstr ""
 
 msgid "Opens .docx, .doc, .rtf and .odt files and Word templates with WordCraft from now on."
 msgstr "Mulai sekarang membuka berkas .docx, .doc, .rtf, .odt, dan templat Word dengan WordCraft."
@@ -5354,6 +6188,9 @@ msgstr "Lainnya:"
 
 msgid "Otherwise insert:"
 msgstr "Jika tidak, sisipkan:"
+
+msgid "Outline edges"
+msgstr ""
 
 msgid "Outline Level"
 msgstr "Tingkat Kerangka"
@@ -5466,6 +6303,9 @@ msgstr "Halaman tempat bagian yang ditandai penanda berada"
 msgid "Page Setup"
 msgstr "Pengaturan Halaman"
 
+msgid "Page text"
+msgstr ""
+
 msgid "Page title"
 msgstr "Judul halaman"
 
@@ -5481,8 +6321,14 @@ msgstr "Lebar halaman"
 msgid "Page X of Y"
 msgstr "Halaman X dari Y"
 
+msgid "Page {label}"
+msgstr ""
+
 msgid "Page {page}"
 msgstr "Halaman {page}"
+
+msgid "Page {page} of {count}"
+msgstr ""
 
 msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
 msgstr ""
@@ -5512,6 +6358,15 @@ msgid "Panama"
 msgstr "Panama"
 
 msgid "Pane Options"
+msgstr ""
+
+msgid "Pane options"
+msgstr ""
+
+msgid "Panel Menu"
+msgstr ""
+
+msgid "Paper size"
 msgstr ""
 
 msgid "Paper size:"
@@ -5565,6 +6420,9 @@ msgstr "Kurung"
 msgid "Parentheses with Separator"
 msgstr "Kurung dengan Pemisah"
 
+msgid "Part of"
+msgstr ""
+
 msgid "Partial Differential"
 msgstr "Diferensial Parsial"
 
@@ -5601,6 +6459,9 @@ msgstr "Tempel: Pertahankan Teks Saja"
 msgid "Paste: Merge Formatting"
 msgstr "Tempel: Gabungkan Format"
 
+msgid "Pasteboard"
+msgstr ""
+
 msgid "Pastes the clipboard's picture."
 msgstr "Menempelkan gambar dari papan klip."
 
@@ -5618,6 +6479,9 @@ msgstr "Pena"
 
 msgid "People"
 msgstr "Orang"
+
+msgid "Per Inch"
+msgstr ""
 
 msgid "Periodical"
 msgstr "Terbitan berkala"
@@ -5652,13 +6516,25 @@ msgstr "Pi per 2"
 msgid "Pick a custom group (New Group makes one)"
 msgstr "Pilih grup kustom (Grup Baru membuatnya)"
 
+msgid "Pick a date"
+msgstr ""
+
 msgid "Pick a field from the list"
 msgstr "Pilih medan dari daftar"
 
 msgid "Pick a template on the desktop app"
 msgstr ""
 
+msgid "Pick an annotation tool, or type above."
+msgstr ""
+
+msgid "Pick by"
+msgstr ""
+
 msgid "Pick the font files:"
+msgstr ""
+
+msgid "picked"
 msgstr ""
 
 msgid "Picked objects"
@@ -5679,6 +6555,9 @@ msgstr "Kontrol Konten Gambar"
 msgid "Picture Format"
 msgstr "Format Gambar"
 
+msgid "Picture right-click menu"
+msgstr ""
+
 msgid "Picture source"
 msgstr ""
 
@@ -5696,6 +6575,27 @@ msgstr "Gambar"
 
 msgid "Pie"
 msgstr "Pai"
+
+msgid "Pin bar position"
+msgstr ""
+
+msgid "Pin Folder…"
+msgstr ""
+
+msgid "Pin the folders you open often."
+msgstr ""
+
+msgid "Pinned folder"
+msgstr ""
+
+msgid "Pinned Folders"
+msgstr ""
+
+msgid "Pixels/Centimetre"
+msgstr ""
+
+msgid "Pixels/Inch"
+msgstr ""
 
 msgid "Place in This Document"
 msgstr "Tempat di Dokumen Ini"
@@ -5736,11 +6636,29 @@ msgstr "Bahasa Portugis (Portugal)"
 msgid "Possible spelling mistake"
 msgstr "Kemungkinan kesalahan ejaan"
 
+msgid "Post"
+msgstr ""
+
 msgid "Postal Code"
 msgstr "Kode Pos"
 
 msgid "Power series of (1+x)ⁿ"
 msgstr "Deret pangkat (1+x)ⁿ"
+
+msgid "Preferences can't be saved"
+msgstr ""
+
+msgid "Preferences saved"
+msgstr ""
+
+msgid "Preferences were reset; the unreadable file was kept as {path}."
+msgstr ""
+
+msgid "Preferences won't be saved: {reason}"
+msgstr ""
+
+msgid "preferences, settings, prefs"
+msgstr ""
 
 msgid "Preferred width"
 msgstr ""
@@ -5756,6 +6674,12 @@ msgstr "Gradien preset"
 
 msgid "Press a key combination"
 msgstr "Tekan kombinasi tombol"
+
+msgid "Prev"
+msgstr ""
+
+msgid "Preview failed"
+msgstr ""
 
 msgid "Preview Results"
 msgstr "Pratinjau Hasil"
@@ -5774,6 +6698,12 @@ msgstr "Medan Sebelumnya"
 
 msgid "Previous Record"
 msgstr "Rekaman Sebelumnya"
+
+msgid "Previous row"
+msgstr ""
+
+msgid "Previous Screen"
+msgstr ""
 
 msgid "Previous Section"
 msgstr "Bagian Sebelumnya"
@@ -5943,6 +6873,9 @@ msgstr "Akar"
 msgid "Raised/lowered"
 msgstr "Dinaikkan/diturunkan"
 
+msgid "Rating of {name}"
+msgstr ""
+
 msgid "Read Aloud"
 msgstr "Bacakan"
 
@@ -5991,6 +6924,9 @@ msgstr "Membaca konten web dari papan klip dan mempertahankan formatnya."
 msgid "Recent documents to show:"
 msgstr "Dokumen terbaru yang ditampilkan:"
 
+msgid "Recent file"
+msgstr ""
+
 msgid "Recently Used Fonts"
 msgstr "Font yang Baru Digunakan"
 
@@ -6020,6 +6956,9 @@ msgstr ""
 
 msgid "Record Macro"
 msgstr "Rekam Makro"
+
+msgid "Recording"
+msgstr ""
 
 msgid "Records"
 msgstr ""
@@ -6051,11 +6990,17 @@ msgstr "Jenis referensi:"
 msgid "References"
 msgstr "Referensi"
 
+msgid "reflect, flip"
+msgstr ""
+
 msgid "Reflection"
 msgstr "Pantulan"
 
 msgid "Refresh printers"
 msgstr "Segarkan pencetak"
+
+msgid "Refreshes generated caption lists for Figures, Tables, and Equations, plus the Bibliography, Index, and Table of Authorities. Heading-based Tables of Contents are updated separately."
+msgstr ""
 
 msgid "Region:"
 msgstr "Wilayah:"
@@ -6084,14 +7029,26 @@ msgstr ""
 msgid "Reject Change"
 msgstr "Tolak Perubahan"
 
+msgid "Rejected"
+msgstr ""
+
+msgid "rejected"
+msgstr ""
+
 msgid "Relationship"
 msgstr "Hubungan"
 
 msgid "Relative to original picture size"
 msgstr "Relatif terhadap ukuran gambar asli"
 
+msgid "Release Notes"
+msgstr ""
+
 msgid "Remove Added Font"
 msgstr "Hapus Font yang Ditambahkan"
+
+msgid "Remove checkmark"
+msgstr ""
 
 msgid "Remove condition"
 msgstr "Hapus kondisi"
@@ -6141,6 +7098,9 @@ msgstr ""
 msgid "Remove Line Breaks"
 msgstr ""
 
+msgid "Remove Link"
+msgstr ""
+
 msgid "Remove my name from comments, changes and file properties when saving"
 msgstr "Hapus nama saya dari komentar, perubahan, dan properti berkas saat menyimpan"
 
@@ -6174,6 +7134,12 @@ msgstr "Hapus spasi sebelum tanda baca"
 msgid "Remove Watermark"
 msgstr "Hapus Tanda Air"
 
+msgid "Remove {name} from Recent"
+msgstr ""
+
+msgid "remove, delete, erase, clear"
+msgstr ""
+
 msgid "Removed {count} documents from the recent list"
 msgstr ""
 
@@ -6182,6 +7148,9 @@ msgstr ""
 
 msgid "Rename Document"
 msgstr "Ganti Nama Dokumen"
+
+msgid "Rendering…"
+msgstr ""
 
 msgid "Reopen"
 msgstr "Buka Kembali"
@@ -6201,6 +7170,9 @@ msgstr ""
 msgid "Repeating Section Content Control"
 msgstr "Kontrol Konten Bagian Berulang"
 
+msgid "Replace & Find"
+msgstr ""
+
 msgid "Replace All"
 msgstr "Ganti Semua"
 
@@ -6210,11 +7182,20 @@ msgstr "Ganti saat mengetik"
 msgid "Replace Document Text"
 msgstr "Ganti Teks Dokumen"
 
+msgid "Replace Fonts"
+msgstr ""
+
 msgid "Replace text as you type"
 msgstr "Ganti teks saat mengetik"
 
+msgid "Replace With"
+msgstr ""
+
 msgid "Replace with:"
 msgstr "Ganti dengan:"
+
+msgid "Replace…"
+msgstr ""
 
 msgid "Replay"
 msgstr "Putar Ulang"
@@ -6231,6 +7212,9 @@ msgstr "Peneliti memerlukan layanan daring; WordCraft menyimpan dokumen Anda sec
 msgid "Reset All…"
 msgstr "Atur Ulang Semua…"
 
+msgid "Reset bar position"
+msgstr ""
+
 msgid "Reset Character Formatting"
 msgstr "Atur Ulang Format Karakter"
 
@@ -6243,13 +7227,25 @@ msgstr ""
 msgid "Reset Graphic"
 msgstr "Atur Ulang Grafik"
 
+msgid "Reset Interface Size"
+msgstr ""
+
 msgid "Reset Paragraph Formatting"
 msgstr "Atur Ulang Format Paragraf"
 
 msgid "Reset Picture"
 msgstr "Atur Ulang Gambar"
 
+msgid "Reset Section"
+msgstr ""
+
 msgid "Reset tips"
+msgstr ""
+
+msgid "Reset to default"
+msgstr ""
+
+msgid "Reset to default: {value}"
 msgstr ""
 
 msgid "Reset to Normal"
@@ -6281,6 +7277,12 @@ msgstr "Mulai Ulang Setiap Bagian"
 
 msgid "Restart list after:"
 msgstr "Mulai ulang daftar setelah:"
+
+msgid "Restart to Update"
+msgstr ""
+
+msgid "Restore Frame"
+msgstr ""
 
 msgid "Restore opens an unsaved copy. Your original file stays unchanged."
 msgstr ""
@@ -6323,6 +7325,9 @@ msgstr "Pita"
 
 msgid "Ribbon and Quick Access Toolbar:"
 msgstr "Pita dan Bilah Alat Akses Cepat:"
+
+msgid "Ribbon menu"
+msgstr ""
 
 msgid "Ribbon tabs"
 msgstr "Tab pita"
@@ -6402,6 +7407,9 @@ msgstr "Putar Kanan 90°"
 msgid "Rotate with shape"
 msgstr "Putar bersama bentuk"
 
+msgid "rotate, turn, spin"
+msgstr ""
+
 msgid "Rounded"
 msgstr ""
 
@@ -6438,7 +7446,13 @@ msgstr "Riwayat Hidup"
 msgid "SAMPLE"
 msgstr "CONTOH"
 
+msgid "Sample"
+msgstr ""
+
 msgid "Sample Text"
+msgstr ""
+
+msgid "Sans Serif"
 msgstr ""
 
 msgid "Sat:"
@@ -6450,11 +7464,17 @@ msgstr ""
 msgid "Save a copy in another format. Printing goes through a PDF you can print from any viewer."
 msgstr "Simpan salinan dalam format lain. Pencetakan melalui PDF yang dapat Anda cetak dari penampil mana pun."
 
+msgid "Save and Update"
+msgstr ""
+
 msgid "Save as Word Template…"
 msgstr "Simpan sebagai Templat Word…"
 
 msgid "Save documents"
 msgstr "Menyimpan dokumen"
+
+msgid "Save Embedded File As"
+msgstr ""
 
 msgid "Save the document to turn on AutoSave"
 msgstr "Simpan dokumen untuk mengaktifkan Simpan Otomatis"
@@ -6474,6 +7494,9 @@ msgstr ""
 msgid "Saves a .dotx template in your templates folder. It shows up in File › New under Personal."
 msgstr "Menyimpan templat .dotx di folder templat Anda. Templat muncul di Berkas › Baru di bawah Pribadi."
 
+msgid "Saving your work…"
+msgstr ""
+
 msgid "Saving {name} was cancelled, so it is still open and nothing was lost."
 msgstr "Penyimpanan {name} dibatalkan, jadi dokumen tetap terbuka dan tidak ada yang hilang."
 
@@ -6490,6 +7513,9 @@ msgid "Scale Font Sizes"
 msgstr ""
 
 msgid "Scale to paper size"
+msgstr ""
+
+msgid "scale, resize"
 msgstr ""
 
 msgid "Scatter"
@@ -6513,8 +7539,17 @@ msgstr ""
 msgid "Screen text smoothing:"
 msgstr ""
 
+msgid "Screenshot"
+msgstr ""
+
+msgid "ScreenTip:"
+msgstr ""
+
 msgid "Script"
 msgstr "Indeks"
+
+msgid "Scroll bars"
+msgstr ""
 
 msgid "Scroll ribbon left"
 msgstr "Gulir pita ke kiri"
@@ -6525,11 +7560,26 @@ msgstr "Gulir pita ke kanan"
 msgid "Scrolling"
 msgstr ""
 
+msgid "Seafoam"
+msgstr ""
+
+msgid "Search and select fonts"
+msgstr ""
+
 msgid "Search Commands"
 msgstr "Cari Perintah"
 
+msgid "Search commands"
+msgstr ""
+
 msgid "Search commands and help"
 msgstr "Cari perintah dan bantuan"
+
+msgid "Search commands, tools and panels…"
+msgstr ""
+
+msgid "Search comments"
+msgstr ""
 
 msgid "Search document"
 msgstr "Cari di dokumen"
@@ -6540,14 +7590,26 @@ msgstr "Cari templat"
 msgid "Search icons"
 msgstr "Cari ikon"
 
+msgid "Search menus"
+msgstr ""
+
 msgid "Search Options"
 msgstr "Opsi Pencarian"
+
+msgid "Search settings"
+msgstr ""
 
 msgid "Search:"
 msgstr "Cari:"
 
+msgid "Searching… {s}/{p}"
+msgstr ""
+
 msgid "Secant Function"
 msgstr "Fungsi Sekan"
+
+msgid "Seconds"
+msgstr ""
 
 msgid "Section 1.01"
 msgstr "Bagian 1.01"
@@ -6560,6 +7622,9 @@ msgstr "Pemisah Bagian"
 
 msgid "Section Character"
 msgstr "Karakter Bagian"
+
+msgid "Section direction"
+msgstr ""
 
 msgid "Section direction:"
 msgstr "Arah bagian:"
@@ -6636,6 +7701,9 @@ msgstr ""
 msgid "select a text box linked to another first"
 msgstr ""
 
+msgid "select an embedded object first"
+msgstr ""
+
 msgid "Select Canvas Member"
 msgstr ""
 
@@ -6702,6 +7770,9 @@ msgstr "pilih dua gambar atau bentuk atau lebih terlebih dahulu (Shift+klik)"
 msgid "Select Word"
 msgstr "Pilih Kata"
 
+msgid "Select {name}"
+msgstr ""
+
 msgid "Select\nRecipients"
 msgstr "Pilih\nPenerima"
 
@@ -6756,6 +7827,9 @@ msgstr "Nama seri"
 msgid "Series {n}"
 msgstr "Seri {n}"
 
+msgid "Serif"
+msgstr ""
+
 msgid "Set As Default"
 msgstr "Jadikan Bawaan"
 
@@ -6798,10 +7872,16 @@ msgstr "Tetapkan Format Paragraf"
 msgid "Set Proofing Language…"
 msgstr "Tetapkan Bahasa Pemeriksaan…"
 
+msgid "Set status"
+msgstr ""
+
 msgid "Set the colors in the Text Pane to use custom colors."
 msgstr ""
 
 msgid "set your name in File › Options"
+msgstr ""
+
+msgid "Set {row} as History Brush Source"
 msgstr ""
 
 msgid "Setting:"
@@ -6849,6 +7929,9 @@ msgstr "Tombol pintas:"
 msgid "Show alignment guides when moving pictures and shapes"
 msgstr "Tampilkan garis panduan perataan saat memindahkan gambar dan bentuk"
 
+msgid "Show all"
+msgstr ""
+
 msgid "Show all formatting marks"
 msgstr "Tampilkan semua tanda format"
 
@@ -6873,11 +7956,26 @@ msgstr "Tampilkan dokumen dengan warna terbalik, seperti Tampilan › Ganti Mode
 msgid "Show every bibliography field"
 msgstr "Tampilkan semua medan daftar pustaka"
 
+msgid "Show favorite fonts"
+msgstr ""
+
 msgid "Show First Line Only"
 msgstr "Tampilkan Hanya Baris Pertama"
 
+msgid "Show Font Classes"
+msgstr ""
+
+msgid "Show fonts similar to {row}"
+msgstr ""
+
+msgid "Show in one column"
+msgstr ""
+
 msgid "Show in the Styles gallery"
 msgstr "Tampilkan di galeri Gaya"
+
+msgid "Show in two columns"
+msgstr ""
 
 msgid "Show its list number"
 msgstr "Tampilkan nomor daftarnya"
@@ -6890,6 +7988,9 @@ msgstr "Tampilkan nomornya dengan semua tingkat yang lebih tinggi"
 
 msgid "Show KeyTips (Alt or F10)"
 msgstr "Tampilkan Petunjuk Tombol (Alt atau F10)"
+
+msgid "Show less"
+msgstr ""
 
 msgid "Show Level"
 msgstr "Tampilkan Tingkat"
@@ -6924,6 +8025,9 @@ msgstr "Tampilkan Tingkat 9"
 msgid "Show Markup"
 msgstr "Tampilkan Tanda"
 
+msgid "Show more"
+msgstr ""
+
 msgid "Show Notes"
 msgstr "Tampilkan Catatan"
 
@@ -6939,8 +8043,17 @@ msgstr "Tampilkan atau Sembunyikan Gaya"
 msgid "Show Quick Access Toolbar"
 msgstr "Tampilkan Bilah Alat Akses Cepat"
 
+msgid "Show replace"
+msgstr ""
+
 msgid "Show revisions in balloons"
 msgstr "Tampilkan revisi di balon"
+
+msgid "Show similar fonts"
+msgstr ""
+
+msgid "Show styles"
+msgstr ""
 
 msgid "Show Text Formatting"
 msgstr "Tampilkan Format Teks"
@@ -6967,6 +8080,12 @@ msgid "Show the Start screen when WordCraft starts"
 msgstr "Tampilkan layar Mulai saat WordCraft dijalankan"
 
 msgid "Show the tips you asked not to see again."
+msgstr ""
+
+msgid "Show Variable Fonts"
+msgstr ""
+
+msgid "Show variable fonts"
 msgstr ""
 
 msgid "Show {row}"
@@ -7034,6 +8153,9 @@ msgstr "Sisi-sisi segitiga siku-siku"
 
 msgid "Signature Line"
 msgstr "Baris Tanda Tangan"
+
+msgid "Similar fonts"
+msgstr ""
 
 msgid "Simple Frame"
 msgstr ""
@@ -7122,11 +8244,23 @@ msgstr "Lewati Rekaman Jika"
 msgid "Skip Record If…"
 msgstr "Lewati Rekaman Jika…"
 
+msgid "Skip Tour"
+msgstr ""
+
+msgid "Slab Serif"
+msgstr ""
+
 msgid "Slant Down"
 msgstr "Miring ke Bawah"
 
 msgid "Slant Up"
 msgstr "Miring ke Atas"
+
+msgid "Slide {label}"
+msgstr ""
+
+msgid "Slider"
+msgstr ""
 
 msgid "Slovak"
 msgstr "Slovakia"
@@ -7134,11 +8268,17 @@ msgstr "Slovakia"
 msgid "Slovenian"
 msgstr "Slovenia"
 
+msgid "Slow"
+msgstr ""
+
 msgid "Small caps"
 msgstr "Huruf kapital kecil"
 
 msgid "Small change"
 msgstr "Perubahan Kecil"
+
+msgid "Smaller Thumbnails"
+msgstr ""
 
 msgid "Smart quotes instead of straight quotes"
 msgstr "Kutip pintar sebagai pengganti kutip lurus"
@@ -7164,6 +8304,12 @@ msgstr "Tepi Lembut"
 msgid "Soft Glow"
 msgstr "Cahaya Lembut"
 
+msgid "Soft gray"
+msgstr ""
+
+msgid "Soft green"
+msgstr ""
+
 msgid "Solid Accent"
 msgstr "Aksen Solid"
 
@@ -7173,11 +8319,17 @@ msgstr "Isian solid"
 msgid "Solid line"
 msgstr ""
 
+msgid "Some preferences were reset"
+msgstr ""
+
 msgid "Sometimes"
 msgstr ""
 
 msgid "Sort by:"
 msgstr "Urutkan menurut:"
+
+msgid "Sort by: {sort}"
+msgstr ""
 
 msgid "Sort order:"
 msgstr "Urutan pengurutan:"
@@ -7338,6 +8490,9 @@ msgstr "Saat Mulai"
 msgid "State"
 msgstr "Provinsi/Negara Bagian"
 
+msgid "Statement"
+msgstr ""
+
 msgid "Statement   5.50\" × 8.50\""
 msgstr "Statement   5.50\" × 8.50\""
 
@@ -7348,6 +8503,9 @@ msgid "Status bar count:"
 msgstr ""
 
 msgid "Status count"
+msgstr ""
+
+msgid "Still rendering…"
 msgstr ""
 
 msgid "Still there? I can hear you thinking."
@@ -7437,11 +8595,17 @@ msgstr "Gaya:"
 msgid "Subentry:"
 msgstr "Subentri:"
 
+msgid "Subject:"
+msgstr ""
+
 msgid "Submit print job"
 msgstr "Kirim tugas cetak"
 
 msgid "Submitting print job…"
 msgstr "Mengirim tugas cetak…"
+
+msgid "Subpixel (LCD)"
+msgstr ""
 
 msgid "Subscript-Superscript"
 msgstr "Subskrip-Superskrip"
@@ -7457,6 +8621,9 @@ msgstr "Penekanan Halus"
 
 msgid "Subtle Reference"
 msgstr "Referensi Halus"
+
+msgid "Success"
+msgstr ""
 
 msgid "Suggested"
 msgstr "Disarankan"
@@ -7514,6 +8681,9 @@ msgstr "Swahili"
 
 msgid "Swap footnotes and endnotes"
 msgstr "Tukar catatan kaki dan catatan akhir"
+
+msgid "swatch, palette"
+msgstr ""
 
 msgid "Swedish"
 msgstr "Swedia"
@@ -7615,6 +8785,9 @@ msgstr "Properti Tabel"
 msgid "Table Properties…"
 msgstr "Properti Tabel…"
 
+msgid "Table Row Border"
+msgstr ""
+
 msgid "Table Row Height"
 msgstr "Tinggi Baris Tabel"
 
@@ -7623,6 +8796,9 @@ msgstr "Ukuran tabel"
 
 msgid "Table Style Options"
 msgstr "Opsi Gaya Tabel"
+
+msgid "Table style preview"
+msgstr ""
 
 msgid "Table Styles"
 msgstr "Gaya Tabel"
@@ -7673,6 +8849,9 @@ msgid "Technology"
 msgstr "Teknologi"
 
 msgid "Tell me when a document's missing fonts can be downloaded"
+msgstr ""
+
+msgid "Telugu"
 msgstr ""
 
 msgid "Template"
@@ -7762,6 +8941,12 @@ msgstr "Tanda air teks"
 msgid "Text Wrapping"
 msgstr "Bungkus Teks"
 
+msgid "Text wrapping"
+msgstr ""
+
+msgid "text, type"
+msgstr ""
+
 msgid "Text\nBox"
 msgstr "Kotak\nTeks"
 
@@ -7778,6 +8963,9 @@ msgid "That password isn't right. Check it (passwords are case-sensitive) and tr
 msgstr "Kata sandi salah. Periksa kembali (kata sandi membedakan huruf besar/kecil) lalu coba lagi."
 
 msgid "That place is no longer in the document."
+msgstr ""
+
+msgid "The app"
 msgstr ""
 
 msgid "The clipboard is empty."
@@ -7813,6 +9001,21 @@ msgstr "Dokumen akan disimpan dengan kata sandi. Simpan untuk melindunginya."
 msgid "The document you are editing keeps the names and dates; only the saved file leaves them out."
 msgstr "Dokumen yang sedang Anda edit tetap menyimpan nama dan tanggal; hanya berkas tersimpan yang menghilangkannya."
 
+msgid "The expression is too big"
+msgstr ""
+
+msgid "The file is missing"
+msgstr ""
+
+msgid "The Find what text is longer than {max} characters"
+msgstr ""
+
+msgid "the first section has no section before it to link to"
+msgstr ""
+
+msgid "The font list is ready."
+msgstr ""
+
 msgid "The margins don't fit on a page this size; make the margins smaller first."
 msgstr "Margin tidak muat pada halaman seukuran ini; kecilkan margin terlebih dahulu."
 
@@ -7821,6 +9024,9 @@ msgstr "Ukuran harus antara {min} dan {max}."
 
 msgid "The new style takes the formatting of the current paragraph."
 msgstr "Gaya baru mengambil format paragraf saat ini."
+
+msgid "The newest {shown} of {total}"
+msgstr ""
 
 msgid "The Normal template couldn't be read, so this document uses WordCraft's built-in formatting."
 msgstr ""
@@ -7843,7 +9049,16 @@ msgstr "Kata sandi bersifat opsional; tanpanya siapa pun dapat menghentikan perl
 msgid "The password is removed. Save the document to keep the change."
 msgstr "Kata sandi telah dihapus. Simpan dokumen untuk menyimpan perubahan."
 
+msgid "The picture could not be made"
+msgstr ""
+
+msgid "The picture could not be read"
+msgstr ""
+
 msgid "The picture on the clipboard couldn't be read: {error}"
+msgstr ""
+
+msgid "The preferences file held values {app} can't read for {paths}. Those settings are back to their defaults; the rest of your preferences loaded."
 msgstr ""
 
 msgid "The preview could not be drawn"
@@ -7873,8 +9088,20 @@ msgstr "Dialog berkas sistem tidak tersedia, jadi WordCraft menampilkan miliknya
 msgid "The text at the insertion point is marked Do not check spelling or grammar."
 msgstr ""
 
+msgid "The thumbnail could not be made"
+msgstr ""
+
 msgid "The time right now"
 msgstr "Waktu saat ini"
+
+msgid "The update check failed."
+msgstr ""
+
+msgid "The update could not be installed: {reason}"
+msgstr ""
+
+msgid "The update is installed. Close {app} to finish; it restarts by itself."
+msgstr ""
 
 msgid "The {language} dictionary couldn't be downloaded: {error}"
 msgstr ""
@@ -7924,6 +9151,12 @@ msgstr "Tanda ini tetap tampil meskipun Tampilkan/Sembunyikan ¶ nonaktif."
 msgid "These merge fields aren't in the recipient list:"
 msgstr "Medan gabungan ini tidak ada di daftar penerima:"
 
+msgid "These settings aren't available yet."
+msgstr ""
+
+msgid "These settings can't be applied yet."
+msgstr ""
+
 msgid "These settings will be used for new documents."
 msgstr "Pengaturan ini akan digunakan untuk dokumen baru."
 
@@ -7966,11 +9199,17 @@ msgstr ""
 msgid "This field has no options."
 msgstr "Medan ini tidak memiliki opsi."
 
+msgid "This flag is not supported"
+msgstr ""
+
 msgid "This folder can't be read: {error}"
 msgstr "Folder ini tidak dapat dibaca: {error}"
 
 msgid "This font has no characters to show."
 msgstr "Font ini tidak memiliki karakter untuk ditampilkan."
+
+msgid "This is not a valid regular expression"
+msgstr ""
 
 msgid "this item is already at the top level"
 msgstr "item ini sudah berada di tingkat teratas"
@@ -7999,6 +9238,9 @@ msgstr ""
 msgid "this text box is already linked: break the link first"
 msgstr ""
 
+msgid "This wildcard pattern can't be searched for"
+msgstr ""
+
 msgid "Three"
 msgstr "Tiga"
 
@@ -8010,6 +9252,9 @@ msgstr "Rapat"
 
 msgid "Tilde"
 msgstr "Tilde"
+
+msgid "Times"
+msgstr ""
 
 msgid "Tip"
 msgstr ""
@@ -8066,6 +9311,9 @@ msgstr "Atas dan Bawah"
 msgid "Top Border"
 msgstr "Batas Atas"
 
+msgid "Top left"
+msgstr ""
+
 msgid "Top Left Cell"
 msgstr "Sel Kiri Atas"
 
@@ -8078,6 +9326,9 @@ msgstr "Atas Halaman"
 msgid "Top of the Document"
 msgstr ""
 
+msgid "Top right"
+msgstr ""
+
 msgid "Top Right Cell"
 msgstr "Sel Kanan Atas"
 
@@ -8085,6 +9336,9 @@ msgid "Total Row"
 msgstr "Baris Total"
 
 msgid "Touchpad scroll speed:"
+msgstr ""
+
+msgid "trace, vectorize"
 msgstr ""
 
 msgid "Track Changes"
@@ -8240,6 +9494,9 @@ msgstr "Ukraina"
 msgid "Ukrainian"
 msgstr "Ukraina"
 
+msgid "Unchecked"
+msgstr ""
+
 msgid "Unchecked symbol"
 msgstr "Simbol tidak dicentang"
 
@@ -8294,15 +9551,27 @@ msgstr "Gabungan dengan Batas Subskrip-Superskrip"
 msgid "Unions and Intersections"
 msgstr "Gabungan dan Irisan"
 
+msgid "Unit"
+msgstr ""
+
+msgid "unite, combine"
+msgstr ""
+
 msgid "United Kingdom"
 msgstr "Britania Raya"
 
 msgid "United States"
 msgstr "Amerika Serikat"
 
+msgid "Unknown author"
+msgstr ""
+
 #. {name} placeholders are filled in when the app runs: keep each one, in any order.
 msgctxt "@msg"
 msgid "unknown decorative text style `{id}`"
+msgstr ""
+
+msgid "Unlink Citations"
 msgstr ""
 
 msgid "Unlink Fields"
@@ -8314,13 +9583,34 @@ msgstr "Lepaskan\nSitasi"
 msgid "Unlock Fields"
 msgstr "Buka Kunci Medan"
 
+msgid "Unpin"
+msgstr ""
+
+msgid "Unpin {name}"
+msgstr ""
+
+msgid "Unreadable"
+msgstr ""
+
 msgid "Up Diagonal Dots"
 msgstr "Titik Diagonal Naik"
 
 msgid "Up one level"
 msgstr "Naik satu tingkat"
 
+msgid "Update and Restart"
+msgstr ""
+
+msgid "Update automatically"
+msgstr ""
+
+msgid "Update available"
+msgstr ""
+
 msgid "Update check is not supported in the web browser."
+msgstr ""
+
+msgid "Update checks are turned off in {app}."
 msgstr ""
 
 msgid "Update Field"
@@ -8329,8 +9619,14 @@ msgstr "Perbarui Medan"
 msgid "Update fields before printing"
 msgstr "Perbarui medan sebelum mencetak"
 
+msgid "Update Generated Lists"
+msgstr ""
+
 msgid "Update Index"
 msgstr "Perbarui Indeks"
+
+msgid "Update ready. Close {app} to install it."
+msgstr ""
 
 msgid "Update Style to Match Selection"
 msgstr "Perbarui Gaya agar Sesuai Seleksi"
@@ -8353,6 +9649,9 @@ msgstr "Perbarui agar Sesuai Seleksi"
 msgid "Updates are off in this window: WordCraft was started with another program's AppImage settings. Start WordCraft from its own menu entry to update it."
 msgstr ""
 
+msgid "Updates have not been checked yet."
+msgstr ""
+
 msgid "URGENT"
 msgstr "MENDESAK"
 
@@ -8361,6 +9660,9 @@ msgstr "URL"
 
 msgid "Uruguay"
 msgstr "Uruguay"
+
+msgid "US Business Card"
+msgstr ""
 
 msgid "Use \"a\" before a consonant sound"
 msgstr "Gunakan \"a\" sebelum bunyi konsonan"
@@ -8401,6 +9703,12 @@ msgstr "Nama pengguna:"
 msgid "User templates:"
 msgstr "Templat pengguna:"
 
+msgid "Variable"
+msgstr ""
+
+msgid "Variable fonts"
+msgstr ""
+
 msgid "Vector A"
 msgstr "Vektor A"
 
@@ -8427,6 +9735,9 @@ msgstr "Garis Vertikal"
 
 msgid "Vertical Dots"
 msgstr "Titik Vertikal"
+
+msgid "Vertical guide"
+msgstr ""
 
 msgid "Vietnamese"
 msgstr "Vietnam"
@@ -8458,6 +9769,9 @@ msgstr ""
 msgid "Views"
 msgstr "Tampilan"
 
+msgid "Visibility {row}"
+msgstr ""
+
 msgid "Visual effects"
 msgstr "Efek visual"
 
@@ -8476,6 +9790,9 @@ msgstr "Integral Volume dengan Batas"
 msgid "Volume Integral with Stacked Limits"
 msgstr "Integral Volume dengan Batas Bertumpuk"
 
+msgid "v{running} to {version}"
+msgstr ""
+
 msgid "Wait for the print job to finish submitting before closing."
 msgstr "Tunggu hingga pengiriman tugas cetak selesai sebelum menutup."
 
@@ -8484,6 +9801,9 @@ msgstr "Menunggu penyimpanan selesai…"
 
 msgid "Waiting for Zotero…"
 msgstr "Menunggu Zotero…"
+
+msgid "Warm cream"
+msgstr ""
 
 msgid "Warm Gradient with Outline"
 msgstr "Gradien Hangat dengan Kontur"
@@ -8515,6 +9835,9 @@ msgstr "Wales"
 msgid "West"
 msgstr "Barat"
 
+msgid "What's New"
+msgstr ""
+
 msgid "When this document was first created"
 msgstr "Saat dokumen ini pertama dibuat"
 
@@ -8523,6 +9846,9 @@ msgstr "Saat dokumen ini terakhir dicetak"
 
 msgid "When this document was most recently saved"
 msgstr "Saat dokumen ini terakhir disimpan"
+
+msgid "When {app} is closed"
+msgstr ""
 
 msgid "White Space"
 msgstr "Ruang Kosong"
@@ -8544,6 +9870,9 @@ msgstr "Seluruh Tabel"
 
 msgid "Whole words"
 msgstr "Seluruh kata"
+
+msgid "Whole words only"
+msgstr ""
 
 msgid "Wide"
 msgstr "Lebar"
@@ -8611,6 +9940,9 @@ msgstr ""
 msgid "Words only"
 msgstr "Kata saja"
 
+msgid "Work without a window"
+msgstr ""
+
 msgid "Wrap Text"
 msgstr "Bungkus Teks"
 
@@ -8631,6 +9963,9 @@ msgstr ""
 
 msgid "x bar"
 msgstr "x garis atas"
+
+msgid "Yards"
+msgstr ""
 
 msgid "Year"
 msgstr "Tahun"
@@ -8668,6 +10003,9 @@ msgstr "Efek animasi diaktifkan di sistem Anda."
 msgid "Zoom to"
 msgstr ""
 
+msgid "zoom, magnify"
+msgstr ""
+
 msgid "Zotero"
 msgstr "Zotero"
 
@@ -8683,6 +10021,24 @@ msgstr "{added}; {count} tidak dapat dibaca: {names}"
 msgid "{added}; {n} skipped (limit {max})"
 msgstr "{added}; {n} dilewati (batas {max})"
 
+msgid "{app} can't find “{text}”."
+msgstr ""
+
+msgid "{app} keeps retrying; until a save succeeds, preference changes are lost when it closes."
+msgstr ""
+
+msgid "{app} updated to {version}."
+msgstr ""
+
+msgid "{app} {running} follows the version chosen in the launcher, so it does not update itself."
+msgstr ""
+
+msgid "{app} {running} is the newest version."
+msgstr ""
+
+msgid "{app} {version} is available with the latest features and bug fixes."
+msgstr ""
+
 msgid "{chars} characters"
 msgstr ""
 
@@ -8692,8 +10048,14 @@ msgstr ""
 msgid "{cols}×{rows} Table"
 msgstr "Tabel {cols}×{rows}"
 
+msgid "{columns}x{rows} Table"
+msgstr ""
+
 msgid "{contributors} contributors · {commits} commits"
 msgstr "{contributors} kontributor · {commits} komit"
+
+msgid "{count} is not a valid count"
+msgstr ""
 
 msgid "{count} items highlighted"
 msgstr "{count} item disorot"
@@ -8703,6 +10065,24 @@ msgstr "{count} dari {total} halaman akan dicetak"
 
 msgid "{count} of {total} recipients will be merged."
 msgstr "{count} dari {total} penerima akan digabungkan."
+
+msgid "{c} of {n}{more}"
+msgstr ""
+
+msgid "{distance} above centre"
+msgstr ""
+
+msgid "{distance} below centre"
+msgstr ""
+
+msgid "{distance} left of centre"
+msgstr ""
+
+msgid "{distance} right of centre"
+msgstr ""
+
+msgid "{family} isn't installed on this computer, so its text is shown in {face}. Line breaks and page count can differ from where the document was made."
+msgstr ""
 
 msgid "{field} must be from {min} to {max}"
 msgstr ""
@@ -8743,6 +10123,12 @@ msgstr "{key}+Klik untuk mengikuti tautan"
 msgid "{kind}, {columns} × {rows}, {size} ({paper})"
 msgstr "{kind}, {columns} × {rows}, {size} ({paper})"
 
+msgid "{label} label"
+msgstr ""
+
+msgid "{label} options"
+msgstr ""
+
 msgid "{language} (default)"
 msgstr "{language} (default)"
 
@@ -8782,17 +10168,41 @@ msgstr "{name}   {height} × {width} in"
 msgid "{name}   {height} × {width} mm"
 msgstr "{name}   {height} × {width} mm"
 
+msgid "{name}  {size} all"
+msgstr ""
+
+msgid "{name} (missing)"
+msgstr ""
+
 msgid "{name} already exists. Choose Save again to replace it."
 msgstr "{name} sudah ada. Pilih Simpan lagi untuk menggantinya."
+
+msgid "{name} in degrees"
+msgstr ""
 
 msgid "{name} is protected with a password."
 msgstr "{name} dilindungi dengan kata sandi."
 
+msgid "{name} margins"
+msgstr ""
+
+msgid "{name} opacity"
+msgstr ""
+
 msgid "{name} options"
 msgstr "Opsi {name}"
 
+msgid "{name} vertical"
+msgstr ""
+
 msgid "{name} wasn't found."
 msgstr "{name} tidak ditemukan."
+
+msgid "{n} cm"
+msgstr ""
+
+msgid "{n} col"
+msgstr ""
 
 msgctxt "@plural"
 msgid "{n} day ago"
@@ -8801,6 +10211,9 @@ msgstr[0] ""
 
 msgid "{n} entries marked."
 msgstr "{n} entri ditandai."
+
+msgid "{n} ft"
+msgstr ""
 
 #, fuzzy
 msgctxt "@plural"
@@ -8813,13 +10226,31 @@ msgid "{n} hour ago"
 msgid_plural "{n} hours ago"
 msgstr[0] ""
 
+msgid "{n} hyphens"
+msgstr ""
+
+msgid "{n} in"
+msgstr ""
+
 msgid "{n} KB"
+msgstr ""
+
+msgid "{n} letters"
 msgstr ""
 
 msgid "{n} lines"
 msgstr "{n} baris"
 
+msgid "{n} match"
+msgstr ""
+
+msgid "{n} matches"
+msgstr ""
+
 msgid "{n} MB"
+msgstr ""
+
+msgid "{n} min"
 msgstr ""
 
 #, fuzzy
@@ -8833,10 +10264,22 @@ msgid "{n} minute ago"
 msgid_plural "{n} minutes ago"
 msgstr[0] ""
 
+msgid "{n} mm"
+msgstr ""
+
 msgctxt "@plural"
 msgid "{n} month ago"
 msgid_plural "{n} months ago"
 msgstr[0] ""
+
+msgid "{n} ms"
+msgstr ""
+
+msgid "{n} of {total}"
+msgstr ""
+
+msgid "{n} pica"
+msgstr ""
 
 msgid "{n} pt"
 msgstr "{n} pt"
@@ -8846,10 +10289,16 @@ msgid "{n} reply"
 msgid_plural "{n} replies"
 msgstr[0] ""
 
+msgid "{n} yd"
+msgstr ""
+
 msgctxt "@plural"
 msgid "{n} year ago"
 msgid_plural "{n} years ago"
 msgstr[0] ""
+
+msgid "{n}/in"
+msgstr ""
 
 msgid "{paper}   {width} × {height}"
 msgstr ""
@@ -8863,13 +10312,28 @@ msgstr ""
 msgid "{selected} of {words} words"
 msgstr "{selected} dari {words} kata"
 
+msgid "{shown} of {n} results. Keep typing to narrow them."
+msgstr ""
+
 msgid "{size} pt"
 msgstr "{size} pt"
 
 msgid "{status} (not compared: {items})"
 msgstr ""
 
+msgid "{tab}, modified"
+msgstr ""
+
+msgid "{title} settings"
+msgstr ""
+
+msgid "{title} — Edited"
+msgstr ""
+
 msgid "{version} ({build})"
+msgstr ""
+
+msgid "{width} × {height} at {x}, {y}"
 msgstr ""
 
 msgid "{width} × {height} mm"
@@ -8890,8 +10354,17 @@ msgstr ""
 msgid "{words} words. That's {words} more than I've written today."
 msgstr ""
 
+msgid "ΔLOC"
+msgstr ""
+
 msgid "“{text}” ({row}, {series}) isn't a number."
 msgstr "“{text}” ({row}, {series}) bukan angka."
+
+msgid "…and {n} more"
+msgstr ""
+
+msgid "−LOC"
+msgstr ""
 
 msgid "✓ None"
 msgstr "✓ Tidak Ada"

@@ -7,3782 +7,5026 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+#, fuzzy
 msgid "% of all commits"
-msgstr ""
+msgstr "सर्व कमिटपैकी %"
 
+#, fuzzy
 msgid "(Custom)"
-msgstr ""
+msgstr "(सानुकूल)"
 
+#, fuzzy
 msgid "(none)"
-msgstr ""
+msgstr "(काहीही नाही)"
 
+#, fuzzy
 msgid "1 file"
-msgstr ""
+msgstr "1 फाइल"
 
+#, fuzzy
 msgid "16 bit"
-msgstr ""
+msgstr "16 बिट"
 
+#, fuzzy
 msgid "24 bit"
-msgstr ""
+msgstr "24 बिट"
 
+#, fuzzy
 msgid "24 bits/pixel"
-msgstr ""
+msgstr "24 बिट/पिक्सेल"
 
+#, fuzzy
 msgid "32 bit"
-msgstr ""
+msgstr "32 बिट"
 
+#, fuzzy
 msgid "32 bits/pixel"
-msgstr ""
+msgstr "32 बिट/पिक्सेल"
 
+#, fuzzy
 msgid "8 bit"
-msgstr ""
+msgstr "8 बिट"
 
+#, fuzzy
 msgid "About"
-msgstr ""
+msgstr "बद्दल"
 
+#, fuzzy
 msgid "Absolute"
-msgstr ""
+msgstr "निरपेक्ष"
 
+#, fuzzy
 msgid "Absolute Colorimetric"
-msgstr ""
+msgstr "निरपेक्ष कलरिमेट्रिक"
 
+#, fuzzy
 msgid "Accented Edges"
-msgstr ""
+msgstr "उठावदार कडा"
 
+#, fuzzy
 msgid "Accessibility"
-msgstr ""
+msgstr "सुलभता"
 
+#, fuzzy
 msgid "Accurate"
-msgstr ""
+msgstr "अचूक"
 
+#, fuzzy
 msgid "Actions"
-msgstr ""
+msgstr "क्रिया"
 
+#, fuzzy
 msgid "Activate Panel"
-msgstr ""
+msgstr "पॅनेल सक्रिय करा"
 
+#, fuzzy
 msgid "Active"
-msgstr ""
+msgstr "सक्रिय"
 
+#, fuzzy
 msgid "Actual Size"
-msgstr ""
+msgstr "वास्तविक आकार"
 
+#, fuzzy
 msgid "Adaptive"
-msgstr ""
+msgstr "अनुकूली"
 
+#, fuzzy
 msgid "Add"
-msgstr ""
+msgstr "जोडा"
 
+#, fuzzy
 msgid "Add a comment"
-msgstr ""
+msgstr "टिप्पणी जोडा"
 
+#, fuzzy
 msgid "Add Guide"
-msgstr ""
+msgstr "मार्गदर्शक रेषा जोडा"
 
+#, fuzzy
 msgid "Add to Dictionary"
-msgstr ""
+msgstr "शब्दकोशात जोडा"
 
+#, fuzzy
 msgid "Add to favorites"
-msgstr ""
+msgstr "आवडत्यांमध्ये जोडा"
 
+#, fuzzy
 msgid "Add to Swatches"
-msgstr ""
+msgstr "स्वॉचमध्ये जोडा"
 
+#, fuzzy
 msgid "Adjust"
-msgstr ""
+msgstr "समायोजित करा"
 
+#, fuzzy
 msgid "Adjustments"
-msgstr ""
+msgstr "समायोजने"
 
+#, fuzzy
 msgid "Advanced"
-msgstr ""
+msgstr "प्रगत"
 
+#, fuzzy
 msgid "Align"
-msgstr ""
+msgstr "संरेखित करा"
 
+#, fuzzy
 msgid "Align center"
-msgstr ""
+msgstr "मध्यभागी संरेखित करा"
 
+#, fuzzy
 msgid "Align Left"
-msgstr ""
+msgstr "डावीकडे संरेखित करा"
 
+#, fuzzy
 msgid "Align left"
-msgstr ""
+msgstr "डावीकडे संरेखित करा"
 
+#, fuzzy
 msgid "Align Right"
-msgstr ""
+msgstr "उजवीकडे संरेखित करा"
 
+#, fuzzy
 msgid "Align right"
-msgstr ""
+msgstr "उजवीकडे संरेखित करा"
 
+#, fuzzy
 msgid "Align Text"
-msgstr ""
+msgstr "मजकूर संरेखित करा"
 
+#, fuzzy
 msgid "Align to Selection"
-msgstr ""
+msgstr "निवडीनुसार संरेखित करा"
 
+#, fuzzy
 msgid "Alignment"
-msgstr ""
+msgstr "संरेखन"
 
+#, fuzzy
 msgid "Alignment:"
-msgstr ""
+msgstr "संरेखन:"
 
+#, fuzzy
 msgid "All"
-msgstr ""
+msgstr "सर्व"
 
+#, fuzzy
 msgid "All Caps"
-msgstr ""
+msgstr "सर्व कॅपिटल अक्षरे"
 
+#, fuzzy
 msgid "All Categories"
-msgstr ""
+msgstr "सर्व वर्ग"
 
+#, fuzzy
 msgid "All files"
-msgstr ""
+msgstr "सर्व फाइल"
 
+#, fuzzy
 msgid "All Layers"
-msgstr ""
+msgstr "सर्व लेयर"
 
+#, fuzzy
 msgid "All pages"
-msgstr ""
+msgstr "सर्व पाने"
 
+#, fuzzy
 msgid "All Slices"
-msgstr ""
+msgstr "सर्व स्लाइस"
 
+#, fuzzy
 msgid "Alpha"
-msgstr ""
+msgstr "अल्फा"
 
 msgid "Alt"
 msgstr ""
 
+#, fuzzy
 msgid "Always"
-msgstr ""
+msgstr "नेहमी"
 
+#, fuzzy
 msgid "Amount"
-msgstr ""
+msgstr "प्रमाण"
 
+#, fuzzy
 msgid "Amount:"
-msgstr ""
+msgstr "प्रमाण:"
 
+#, fuzzy
 msgid "Angle"
-msgstr ""
+msgstr "कोन"
 
+#, fuzzy
 msgid "Angle:"
-msgstr ""
+msgstr "कोन:"
 
+#, fuzzy
 msgid "Angular"
-msgstr ""
+msgstr "कोनीय"
 
+#, fuzzy
 msgid "Animation"
-msgstr ""
+msgstr "ॲनिमेशन"
 
+#, fuzzy
 msgid "Animation effects"
-msgstr ""
+msgstr "ॲनिमेशन परिणाम"
 
+#, fuzzy
 msgid "Anti-Alias"
-msgstr ""
+msgstr "कडा गुळगुळीत करा"
 
+#, fuzzy
 msgid "Anti-alias"
-msgstr ""
+msgstr "कडा गुळगुळीत करा"
 
+#, fuzzy
 msgid "Any"
-msgstr ""
+msgstr "कोणतेही"
 
+#, fuzzy
 msgid "Appearance"
-msgstr ""
+msgstr "दर्शनी रूप"
 
+#, fuzzy
 msgctxt "theme"
 msgid "Appearance"
-msgstr ""
+msgstr "दर्शनी रूप"
 
+#, fuzzy
 msgid "Appearance Settings…"
-msgstr ""
+msgstr "दर्शनी रूपाची सेटिंग्ज…"
 
+#, fuzzy
 msgid "Application"
-msgstr ""
+msgstr "ॲप्लिकेशन"
 
+#, fuzzy
 msgid "Apply"
-msgstr ""
+msgstr "लागू करा"
 
+#, fuzzy
 msgid "Apply Character Style"
-msgstr ""
+msgstr "वर्ण शैली लागू करा"
 
+#, fuzzy
 msgid "Apply Data Set"
-msgstr ""
+msgstr "डेटा संच लागू करा"
 
+#, fuzzy
 msgid "Apply to:"
-msgstr ""
+msgstr "येथे लागू करा:"
 
+#, fuzzy
 msgid "Arc"
-msgstr ""
+msgstr "कंस रेषा"
 
+#, fuzzy
 msgid "Area"
-msgstr ""
+msgstr "क्षेत्र"
 
+#, fuzzy
 msgid "Arrange"
-msgstr ""
+msgstr "मांडणी करा"
 
+#, fuzzy
 msgid "Arrow"
-msgstr ""
+msgstr "बाण"
 
+#, fuzzy
 msgid "Arrows"
-msgstr ""
+msgstr "बाण"
 
+#, fuzzy
 msgid "Artboard"
-msgstr ""
+msgstr "आर्टबोर्ड"
 
+#, fuzzy
 msgid "Artboards"
-msgstr ""
+msgstr "आर्टबोर्ड"
 
 msgid "ArtCraft"
 msgstr ""
 
+#, fuzzy
 msgid "ArtCraft Website"
-msgstr ""
+msgstr "ArtCraft वेबसाइट"
 
+#, fuzzy
 msgid "ArtCraft website"
-msgstr ""
+msgstr "ArtCraft वेबसाइट"
 
+#, fuzzy
 msgid "Artistic"
-msgstr ""
+msgstr "कलात्मक"
 
+#, fuzzy
 msgid "Ascending"
-msgstr ""
+msgstr "चढता क्रम"
 
+#, fuzzy
 msgid "Aspect Ratio"
-msgstr ""
+msgstr "रुंदी-उंची गुणोत्तर"
 
+#, fuzzy
 msgid "Assign"
-msgstr ""
+msgstr "नेमून द्या"
 
+#, fuzzy
 msgid "Assign Profile…"
-msgstr ""
+msgstr "प्रोफाइल नेमून द्या…"
 
+#, fuzzy
 msgid "Audio"
-msgstr ""
+msgstr "ऑडिओ"
 
+#, fuzzy
 msgid "Author"
-msgstr ""
+msgstr "लेखक"
 
+#, fuzzy
 msgid "Author:"
-msgstr ""
+msgstr "लेखक:"
 
+#, fuzzy
 msgid "Auto"
-msgstr ""
+msgstr "आपोआप"
 
+#, fuzzy
 msgid "Auto ({percent}%)"
-msgstr ""
+msgstr "आपोआप ({percent}%)"
 
+#, fuzzy
 msgid "Auto Color"
-msgstr ""
+msgstr "स्वयंचलित रंग"
 
+#, fuzzy
 msgid "Automate"
-msgstr ""
+msgstr "स्वयंचलन"
 
+#, fuzzy
 msgid "Automatic"
-msgstr ""
+msgstr "स्वयंचलित"
 
+#, fuzzy
 msgid "Automatically"
-msgstr ""
+msgstr "आपोआप"
 
+#, fuzzy
 msgid "AutoSave"
-msgstr ""
+msgstr "स्वयं-जतन"
 
+#, fuzzy
 msgid "Available"
-msgstr ""
+msgstr "उपलब्ध"
 
+#, fuzzy
 msgid "Average"
-msgstr ""
+msgstr "सरासरी"
 
+#, fuzzy
 msgid "Background"
-msgstr ""
+msgstr "पार्श्वभूमी"
 
+#, fuzzy
 msgid "Background Color"
-msgstr ""
+msgstr "पार्श्वभूमीचा रंग"
 
+#, fuzzy
 msgid "Background Contents"
-msgstr ""
+msgstr "पार्श्वभूमीचा आशय"
 
+#, fuzzy
 msgid "Backspace"
-msgstr ""
+msgstr "बॅकस्पेस"
 
+#, fuzzy
 msgid "Balance"
-msgstr ""
+msgstr "संतुलन"
 
+#, fuzzy
 msgid "Bar"
-msgstr ""
+msgstr "बार"
 
+#, fuzzy
 msgid "Baseline"
-msgstr ""
+msgstr "आधाररेषा"
 
+#, fuzzy
 msgid "Baseline Shift"
-msgstr ""
+msgstr "आधाररेषेतील सरक"
 
+#, fuzzy
 msgid "Basic"
-msgstr ""
+msgstr "मूलभूत"
 
+#, fuzzy
 msgid "Basic Latin"
-msgstr ""
+msgstr "मूलभूत लॅटिन"
 
+#, fuzzy
 msgid "Batch"
-msgstr ""
+msgstr "बॅच"
 
+#, fuzzy
 msgid "Batch…"
-msgstr ""
+msgstr "बॅच…"
 
+#, fuzzy
 msgid "Bend:"
-msgstr ""
+msgstr "वाक:"
 
+#, fuzzy
 msgid "Bicubic"
-msgstr ""
+msgstr "बायक्यूबिक"
 
+#, fuzzy
 msgid "Binary assets added"
-msgstr ""
+msgstr "जोडलेल्या बायनरी फाइल"
 
+#, fuzzy
 msgid "Binary assets removed"
-msgstr ""
+msgstr "काढलेल्या बायनरी फाइल"
 
+#, fuzzy
 msgid "Bitmap"
-msgstr ""
+msgstr "बिटमॅप"
 
+#, fuzzy
 msgid "Black"
-msgstr ""
+msgstr "काळा"
 
+#, fuzzy
 msgid "Black & White"
-msgstr ""
+msgstr "कृष्णधवल"
 
+#, fuzzy
 msgid "Black and white"
-msgstr ""
+msgstr "कृष्णधवल"
 
+#, fuzzy
 msgid "Black Intensity"
-msgstr ""
+msgstr "काळ्या रंगाची तीव्रता"
 
+#, fuzzy
 msgid "Blacks"
-msgstr ""
+msgstr "गडद काळे भाग"
 
+#, fuzzy
 msgid "Blend Mode"
-msgstr ""
+msgstr "मिश्रण मोड"
 
+#, fuzzy
 msgid "Blending Mode"
-msgstr ""
+msgstr "मिश्रण मोड"
 
+#, fuzzy
 msgid "Block"
-msgstr ""
+msgstr "ब्लॉक"
 
+#, fuzzy
 msgid "Blocks"
-msgstr ""
+msgstr "ब्लॉक"
 
+#, fuzzy
 msgid "Blue"
-msgstr ""
+msgstr "निळा"
 
+#, fuzzy
 msgid "Blur"
-msgstr ""
+msgstr "धूसर करा"
 
+#, fuzzy
 msgid "Blur Angle"
-msgstr ""
+msgstr "धूसरतेचा कोन"
 
+#, fuzzy
 msgid "Bold"
-msgstr ""
+msgstr "ठळक"
 
+#, fuzzy
 msgid "Border"
-msgstr ""
+msgstr "किनार"
 
+#, fuzzy
 msgid "Border Thickness"
-msgstr ""
+msgstr "किनारीची जाडी"
 
+#, fuzzy
 msgid "Borders"
-msgstr ""
+msgstr "किनारी"
 
+#, fuzzy
 msgid "Both"
-msgstr ""
+msgstr "दोन्ही"
 
+#, fuzzy
 msgid "Both sides"
-msgstr ""
+msgstr "दोन्ही बाजू"
 
+#, fuzzy
 msgid "Bottom"
-msgstr ""
+msgstr "खाली"
 
+#, fuzzy
 msgid "Bottom Left"
-msgstr ""
+msgstr "खाली डावीकडे"
 
+#, fuzzy
 msgid "Bottom Right"
-msgstr ""
+msgstr "खाली उजवीकडे"
 
+#, fuzzy
 msgid "Bottom:"
-msgstr ""
+msgstr "खाली:"
 
+#, fuzzy
 msgid "Break Link"
-msgstr ""
+msgstr "दुवा तोडा"
 
+#, fuzzy
 msgid "Brick"
-msgstr ""
+msgstr "वीट"
 
+#, fuzzy
 msgid "Brightness"
-msgstr ""
+msgstr "उजळपणा"
 
+#, fuzzy
 msgid "Bring Forward"
-msgstr ""
+msgstr "पुढे आणा"
 
+#, fuzzy
 msgid "Bring to Front"
-msgstr ""
+msgstr "सर्वांत पुढे आणा"
 
+#, fuzzy
 msgid "Brown"
-msgstr ""
+msgstr "तपकिरी"
 
+#, fuzzy
 msgid "Browse"
-msgstr ""
+msgstr "ब्राउझ करा"
 
+#, fuzzy
 msgid "Browse…"
-msgstr ""
+msgstr "ब्राउझ करा…"
 
+#, fuzzy
 msgid "Brush Size"
-msgstr ""
+msgstr "ब्रशचा आकार"
 
+#, fuzzy
 msgid "Brush Strokes"
-msgstr ""
+msgstr "ब्रशचे फटकारे"
 
+#, fuzzy
 msgid "Brushes"
-msgstr ""
+msgstr "ब्रश"
 
+#, fuzzy
 msgid "Bulge"
-msgstr ""
+msgstr "फुगवटा"
 
+#, fuzzy
 msgid "Bullet"
-msgstr ""
+msgstr "बुलेट"
 
+#, fuzzy
 msgid "Burlap"
-msgstr ""
+msgstr "गोणपाट"
 
+#, fuzzy
 msgid "Calculate"
-msgstr ""
+msgstr "गणना करा"
 
+#, fuzzy
 msgid "Cancel"
-msgstr ""
+msgstr "रद्द करा"
 
+#, fuzzy
 msgid "Canvas"
-msgstr ""
+msgstr "कॅनव्हास"
 
+#, fuzzy
 msgid "Caption"
-msgstr ""
+msgstr "मथळाओळ"
 
+#, fuzzy
 msgid "Cascade"
-msgstr ""
+msgstr "एकावर एक मांडा"
 
+#, fuzzy
 msgid "Case Sensitive"
-msgstr ""
+msgstr "कॅपिटल/लहान अक्षरे जुळवा"
 
+#, fuzzy
 msgid "Category"
-msgstr ""
+msgstr "वर्ग"
 
+#, fuzzy
 msgid "Category:"
-msgstr ""
+msgstr "वर्ग:"
 
+#, fuzzy
 msgid "Cell Size"
-msgstr ""
+msgstr "सेलचा आकार"
 
+#, fuzzy
 msgid "Center"
-msgstr ""
+msgstr "मध्यभागी"
 
+#, fuzzy
 msgid "Center X"
-msgstr ""
+msgstr "केंद्र X"
 
+#, fuzzy
 msgid "Center Y"
-msgstr ""
+msgstr "केंद्र Y"
 
+#, fuzzy
 msgid "Centered"
-msgstr ""
+msgstr "मध्यभागी असलेले"
 
+#, fuzzy
 msgid "Centimeters"
-msgstr ""
+msgstr "सेंटिमीटर"
 
+#, fuzzy
 msgid "Chamfer"
-msgstr ""
+msgstr "तिरका कापलेला कोपरा"
 
+#, fuzzy
 msgid "Change"
-msgstr ""
+msgstr "बदला"
 
+#, fuzzy
 msgid "Change All"
-msgstr ""
+msgstr "सर्व बदला"
 
+#, fuzzy
 msgid "Change Case"
-msgstr ""
+msgstr "अक्षरांचा केस बदला"
 
+#, fuzzy
 msgid "Change Panel Layout"
-msgstr ""
+msgstr "पॅनेलची मांडणी बदला"
 
+#, fuzzy
 msgid "Channel"
-msgstr ""
+msgstr "चॅनेल"
 
+#, fuzzy
 msgid "Channel Mixer"
-msgstr ""
+msgstr "चॅनेल मिक्सर"
 
+#, fuzzy
 msgid "Channels"
-msgstr ""
+msgstr "चॅनेल"
 
+#, fuzzy
 msgid "Character"
-msgstr ""
+msgstr "वर्ण"
 
+#, fuzzy
 msgid "Character Styles"
-msgstr ""
+msgstr "वर्ण शैली"
 
+#, fuzzy
 msgid "Characters"
-msgstr ""
+msgstr "वर्ण"
 
+#, fuzzy
 msgid "Check for Updates"
-msgstr ""
+msgstr "अपडेट तपासा"
 
+#, fuzzy
 msgid "Check for updates"
-msgstr ""
+msgstr "अपडेट तपासा"
 
+#, fuzzy
 msgid "Check Spelling…"
-msgstr ""
+msgstr "शुद्धलेखन तपासा…"
 
+#, fuzzy
 msgid "Checkerboard"
-msgstr ""
+msgstr "चौकटींचा पट"
 
+#, fuzzy
 msgid "Choose…"
-msgstr ""
+msgstr "निवडा…"
 
+#, fuzzy
 msgid "Circle"
-msgstr ""
+msgstr "वर्तुळ"
 
+#, fuzzy
 msgid "City"
-msgstr ""
+msgstr "शहर"
 
+#, fuzzy
 msgid "Clarity"
-msgstr ""
+msgstr "स्पष्टता"
 
+#, fuzzy
 msgid "Classic"
-msgstr ""
+msgstr "क्लासिक"
 
+#, fuzzy
 msgid "Clear"
-msgstr ""
+msgstr "साफ करा"
 
+#, fuzzy
 msgid "Clear All"
-msgstr ""
+msgstr "सर्व साफ करा"
 
+#, fuzzy
 msgid "Clear Guides"
-msgstr ""
+msgstr "मार्गदर्शक रेषा साफ करा"
 
+#, fuzzy
 msgid "Clear History"
-msgstr ""
+msgstr "इतिहास साफ करा"
 
+#, fuzzy
 msgid "Clear Recent Files"
-msgstr ""
+msgstr "अलीकडील फाइल साफ करा"
 
+#, fuzzy
 msgid "Clipboard"
-msgstr ""
+msgstr "क्लिपबोर्ड"
 
+#, fuzzy
 msgid "Clipping Mask"
-msgstr ""
+msgstr "क्लिपिंग मास्क"
 
+#, fuzzy
 msgid "Clone"
-msgstr ""
+msgstr "क्लोन करा"
 
+#, fuzzy
 msgid "Close"
-msgstr ""
+msgstr "बंद करा"
 
+#, fuzzy
 msgid "Close (Esc)"
-msgstr ""
+msgstr "बंद करा (Esc)"
 
+#, fuzzy
 msgid "Close All"
-msgstr ""
+msgstr "सर्व बंद करा"
 
+#, fuzzy
 msgid "Close Panel"
-msgstr ""
+msgstr "पॅनेल बंद करा"
 
 msgid "Cmd"
 msgstr ""
 
+#, fuzzy
 msgid "CMYK Color"
-msgstr ""
+msgstr "CMYK रंग"
 
 msgid "CMYK:"
 msgstr ""
 
+#, fuzzy
 msgid "Coarse Dots"
-msgstr ""
+msgstr "मोठे ठिपके"
 
+#, fuzzy
 msgid "Collapse"
-msgstr ""
+msgstr "संकुचित करा"
 
+#, fuzzy
 msgid "Collate"
-msgstr ""
+msgstr "प्रती क्रमाने लावा"
 
+#, fuzzy
 msgid "Color"
-msgstr ""
+msgstr "रंग"
 
+#, fuzzy
 msgid "Color Balance"
-msgstr ""
+msgstr "रंग संतुलन"
 
+#, fuzzy
 msgid "Color Burn"
-msgstr ""
+msgstr "कलर बर्न"
 
+#, fuzzy
 msgid "Color Dodge"
-msgstr ""
+msgstr "कलर डॉज"
 
+#, fuzzy
 msgid "Color Management"
-msgstr ""
+msgstr "रंग व्यवस्थापन"
 
+#, fuzzy
 msgid "Color Mode"
-msgstr ""
+msgstr "रंग मोड"
 
+#, fuzzy
 msgid "Color Picker"
-msgstr ""
+msgstr "रंग निवडक"
 
+#, fuzzy
 msgid "Color Settings"
-msgstr ""
+msgstr "रंग सेटिंग्ज"
 
+#, fuzzy
 msgid "Color Settings…"
-msgstr ""
+msgstr "रंग सेटिंग्ज…"
 
+#, fuzzy
 msgid "Color Space"
-msgstr ""
+msgstr "रंग अवकाश"
 
+#, fuzzy
 msgid "Color Swatches"
-msgstr ""
+msgstr "रंग स्वॉच"
 
+#, fuzzy
 msgid "Color Table"
-msgstr ""
+msgstr "रंग सारणी"
 
+#, fuzzy
 msgid "Color:"
-msgstr ""
+msgstr "रंग:"
 
+#, fuzzy
 msgid "Colorize"
-msgstr ""
+msgstr "रंगीत करा"
 
+#, fuzzy
 msgid "Colors"
-msgstr ""
+msgstr "रंग"
 
+#, fuzzy
 msgid "Colors:"
-msgstr ""
+msgstr "रंग:"
 
+#, fuzzy
 msgid "Color…"
-msgstr ""
+msgstr "रंग…"
 
+#, fuzzy
 msgid "Colour"
-msgstr ""
+msgstr "रंग"
 
+#, fuzzy
 msgid "Column width"
-msgstr ""
+msgstr "स्तंभाची रुंदी"
 
+#, fuzzy
 msgid "Columns"
-msgstr ""
+msgstr "स्तंभ"
 
+#, fuzzy
 msgid "Columns:"
-msgstr ""
+msgstr "स्तंभ:"
 
+#, fuzzy
 msgid "Combine"
-msgstr ""
+msgstr "एकत्र करा"
 
+#, fuzzy
 msgid "Command"
-msgstr ""
+msgstr "आदेश"
 
+#, fuzzy
 msgid "Commands:"
-msgstr ""
+msgstr "आदेश:"
 
+#, fuzzy
 msgid "Comment"
-msgstr ""
+msgstr "टिप्पणी"
 
+#, fuzzy
 msgid "Comments"
-msgstr ""
+msgstr "टिप्पण्या"
 
+#, fuzzy
 msgid "Commits"
-msgstr ""
+msgstr "कमिट"
 
+#, fuzzy
 msgid "Community"
-msgstr ""
+msgstr "समुदाय"
 
+#, fuzzy
 msgid "Company"
-msgstr ""
+msgstr "कंपनी"
 
+#, fuzzy
 msgid "Compare"
-msgstr ""
+msgstr "तुलना करा"
 
+#, fuzzy
 msgid "Comparison"
-msgstr ""
+msgstr "तुलना"
 
+#, fuzzy
 msgid "Compatibility"
-msgstr ""
+msgstr "सुसंगतता"
 
+#, fuzzy
 msgid "Composite"
-msgstr ""
+msgstr "संमिश्र"
 
+#, fuzzy
 msgid "Compression"
-msgstr ""
+msgstr "कॉम्प्रेशन"
 
+#, fuzzy
 msgid "Cone"
-msgstr ""
+msgstr "शंकू"
 
+#, fuzzy
 msgid "Contains"
-msgstr ""
+msgstr "यात आहे"
 
+#, fuzzy
 msgid "Continue"
-msgstr ""
+msgstr "पुढे सुरू ठेवा"
 
+#, fuzzy
 msgid "Contrast"
-msgstr ""
+msgstr "कॉन्ट्रास्ट"
 
+#, fuzzy
 msgid "Contributors"
-msgstr ""
+msgstr "योगदानकर्ते"
 
+#, fuzzy
 msgid "Convert"
-msgstr ""
+msgstr "रूपांतरित करा"
 
+#, fuzzy
 msgid "Convert to Shape"
-msgstr ""
+msgstr "आकृतीत रूपांतरित करा"
 
+#, fuzzy
 msgid "Convert to sRGB"
-msgstr ""
+msgstr "sRGB मध्ये रूपांतरित करा"
 
+#, fuzzy
 msgid "Copies"
-msgstr ""
+msgstr "प्रती"
 
+#, fuzzy
 msgid "Copies:"
-msgstr ""
+msgstr "प्रती:"
 
+#, fuzzy
 msgid "Copy"
-msgstr ""
+msgstr "कॉपी करा"
 
+#, fuzzy
 msgid "Copyright"
-msgstr ""
+msgstr "कॉपीराइट"
 
+#, fuzzy
 msgid "Copyrighted"
-msgstr ""
+msgstr "कॉपीराइट असलेले"
 
+#, fuzzy
 msgid "Corner"
-msgstr ""
+msgstr "कोपरा"
 
+#, fuzzy
 msgid "Corners"
-msgstr ""
+msgstr "कोपरे"
 
+#, fuzzy
 msgid "Correction"
-msgstr ""
+msgstr "दुरुस्ती"
 
+#, fuzzy
 msgid "Couldn't open {name}: {e}"
-msgstr ""
+msgstr "{name} उघडता आले नाही: {e}"
 
 #. {name} placeholders are filled in when the app runs: keep each one, in any order.
+#, fuzzy
 msgctxt "@msg"
 msgid "Couldn't open {name}: {e}"
-msgstr ""
+msgstr "{name} उघडता आले नाही: {e}"
 
+#, fuzzy
 msgid "Country"
-msgstr ""
+msgstr "देश"
 
+#, fuzzy
 msgid "Crack Brightness"
-msgstr ""
+msgstr "भेगांचा उजळपणा"
 
+#, fuzzy
 msgid "Crack Depth"
-msgstr ""
+msgstr "भेगांची खोली"
 
+#, fuzzy
 msgid "Crack Spacing"
-msgstr ""
+msgstr "भेगांमधील अंतर"
 
+#, fuzzy
 msgid "Create"
-msgstr ""
+msgstr "तयार करा"
 
+#, fuzzy
 msgid "Create Clipping Mask"
-msgstr ""
+msgstr "क्लिपिंग मास्क तयार करा"
 
+#, fuzzy
 msgid "Crop"
-msgstr ""
+msgstr "क्रॉप करा"
 
+#, fuzzy
 msgid "Cross"
-msgstr ""
+msgstr "फुली"
 
+#, fuzzy
 msgid "Crosshatch"
-msgstr ""
+msgstr "आडव्या-उभ्या रेघा"
 
+#, fuzzy
 msgid "Crystallize"
-msgstr ""
+msgstr "स्फटिक परिणाम"
 
+#, fuzzy
 msgid "Crystallize…"
-msgstr ""
+msgstr "स्फटिक परिणाम…"
 
 msgid "Ctrl"
 msgstr ""
 
+#, fuzzy
 msgid "Current"
-msgstr ""
+msgstr "सध्याचे"
 
+#, fuzzy
 msgid "Current page"
-msgstr ""
+msgstr "सध्याचे पान"
 
+#, fuzzy
 msgid "Current Time"
-msgstr ""
+msgstr "सध्याची वेळ"
 
+#, fuzzy
 msgid "Curvature"
-msgstr ""
+msgstr "वक्रता"
 
+#, fuzzy
 msgid "Curve"
-msgstr ""
+msgstr "वक्र"
 
+#, fuzzy
 msgid "Curves"
-msgstr ""
+msgstr "वक्र"
 
+#, fuzzy
 msgid "Curves…"
-msgstr ""
+msgstr "वक्र…"
 
+#, fuzzy
 msgid "Custom"
-msgstr ""
+msgstr "सानुकूल"
 
+#, fuzzy
 msgid "Customize…"
-msgstr ""
+msgstr "सानुकूल करा…"
 
+#, fuzzy
 msgid "Cut"
-msgstr ""
+msgstr "कापा"
 
+#, fuzzy
 msgid "Cyan"
-msgstr ""
+msgstr "सायन"
 
+#, fuzzy
 msgid "Dark"
-msgstr ""
+msgstr "गडद"
 
+#, fuzzy
 msgid "Dark Gray"
-msgstr ""
+msgstr "गडद राखाडी"
 
+#, fuzzy
 msgid "Dark gray"
-msgstr ""
+msgstr "गडद राखाडी"
 
+#, fuzzy
 msgid "Dark Strokes"
-msgstr ""
+msgstr "गडद फटकारे"
 
+#, fuzzy
 msgid "Dark Theme"
-msgstr ""
+msgstr "गडद थीम"
 
+#, fuzzy
 msgid "Darken"
-msgstr ""
+msgstr "गडद करा"
 
+#, fuzzy
 msgid "Darkness"
-msgstr ""
+msgstr "गडदपणा"
 
+#, fuzzy
 msgid "Dashed"
-msgstr ""
+msgstr "तुटक"
 
+#, fuzzy
 msgid "Data"
-msgstr ""
+msgstr "डेटा"
 
+#, fuzzy
 msgid "Data Sets"
-msgstr ""
+msgstr "डेटा संच"
 
+#, fuzzy
 msgid "Date"
-msgstr ""
+msgstr "दिनांक"
 
+#, fuzzy
 msgid "Date and Time"
-msgstr ""
+msgstr "दिनांक आणि वेळ"
 
+#, fuzzy
 msgid "Date Created"
-msgstr ""
+msgstr "तयार केल्याचा दिनांक"
 
+#, fuzzy
 msgid "Date format"
-msgstr ""
+msgstr "दिनांक स्वरूप"
 
+#, fuzzy
 msgid "Dates"
-msgstr ""
+msgstr "दिनांक"
 
+#, fuzzy
 msgid "De-Interlace"
-msgstr ""
+msgstr "डी-इंटरलेस"
 
+#, fuzzy
 msgid "Decrease Font Size"
-msgstr ""
+msgstr "फॉन्ट आकार कमी करा"
 
+#, fuzzy
 msgid "Default"
-msgstr ""
+msgstr "डीफॉल्ट"
 
+#, fuzzy
 msgid "Delete"
-msgstr ""
+msgstr "हटवा"
 
+#, fuzzy
 msgid "Delete Brush"
-msgstr ""
+msgstr "ब्रश हटवा"
 
+#, fuzzy
 msgid "Delete Group"
-msgstr ""
+msgstr "गट हटवा"
 
+#, fuzzy
 msgid "Delete Layer"
-msgstr ""
+msgstr "लेयर हटवा"
 
+#, fuzzy
 msgid "Delete Mask"
-msgstr ""
+msgstr "मास्क हटवा"
 
+#, fuzzy
 msgid "Delete Style"
-msgstr ""
+msgstr "शैली हटवा"
 
+#, fuzzy
 msgid "Delete Workspace"
-msgstr ""
+msgstr "कार्यक्षेत्र हटवा"
 
+#, fuzzy
 msgid "Deleted"
-msgstr ""
+msgstr "हटवले"
 
+#, fuzzy
 msgid "Delete…"
-msgstr ""
+msgstr "हटवा…"
 
+#, fuzzy
 msgid "Depth"
-msgstr ""
+msgstr "खोली"
 
+#, fuzzy
 msgid "Desaturate"
-msgstr ""
+msgstr "रंगहीन करा"
 
+#, fuzzy
 msgid "Descending"
-msgstr ""
+msgstr "उतरता क्रम"
 
+#, fuzzy
 msgid "Description"
-msgstr ""
+msgstr "वर्णन"
 
+#, fuzzy
 msgid "Description:"
-msgstr ""
+msgstr "वर्णन:"
 
+#, fuzzy
 msgid "Deselect"
-msgstr ""
+msgstr "निवड रद्द करा"
 
+#, fuzzy
 msgid "Deselect All"
-msgstr ""
+msgstr "सर्व निवड रद्द करा"
 
+#, fuzzy
 msgid "Destination"
-msgstr ""
+msgstr "गंतव्य"
 
+#, fuzzy
 msgid "Destination:"
-msgstr ""
+msgstr "गंतव्य:"
 
+#, fuzzy
 msgid "Details"
-msgstr ""
+msgstr "तपशील"
 
+#, fuzzy
 msgid "Diagonal"
-msgstr ""
+msgstr "कर्णरेषा"
 
+#, fuzzy
 msgid "Diameter"
-msgstr ""
+msgstr "व्यास"
 
+#, fuzzy
 msgid "Diameter:"
-msgstr ""
+msgstr "व्यास:"
 
+#, fuzzy
 msgid "Diamond"
-msgstr ""
+msgstr "समभुज चौकोन"
 
+#, fuzzy
 msgid "Difference"
-msgstr ""
+msgstr "फरक"
 
+#, fuzzy
 msgid "Diffuse Glow"
-msgstr ""
+msgstr "पसरलेली चमक"
 
+#, fuzzy
 msgid "Diffusion"
-msgstr ""
+msgstr "प्रसरण"
 
+#, fuzzy
 msgid "Digits"
-msgstr ""
+msgstr "अंक"
 
+#, fuzzy
 msgid "Dimensions"
-msgstr ""
+msgstr "परिमाणे"
 
+#, fuzzy
 msgid "Direct Selection Tool"
-msgstr ""
+msgstr "थेट निवड साधन"
 
+#, fuzzy
 msgid "Direction"
-msgstr ""
+msgstr "दिशा"
 
+#, fuzzy
 msgid "Direction Balance"
-msgstr ""
+msgstr "दिशेचे संतुलन"
 
+#, fuzzy
 msgid "Direction:"
-msgstr ""
+msgstr "दिशा:"
 
+#, fuzzy
 msgid "Discard"
-msgstr ""
+msgstr "टाकून द्या"
 
 msgid "Discord"
 msgstr ""
 
+#, fuzzy
 msgid "Discretionary Ligatures"
-msgstr ""
+msgstr "ऐच्छिक जोडाक्षरे"
 
+#, fuzzy
 msgid "Dismiss"
-msgstr ""
+msgstr "बंद करा"
 
+#, fuzzy
 msgid "Display"
-msgstr ""
+msgstr "डिस्प्ले"
 
+#, fuzzy
 msgid "Display name"
-msgstr ""
+msgstr "दर्शवायचे नाव"
 
+#, fuzzy
 msgid "Distance"
-msgstr ""
+msgstr "अंतर"
 
+#, fuzzy
 msgid "Distort"
-msgstr ""
+msgstr "विरूपित करा"
 
+#, fuzzy
 msgid "Distortion"
-msgstr ""
+msgstr "विरूपण"
 
+#, fuzzy
 msgid "Distribute"
-msgstr ""
+msgstr "समान विभागा"
 
+#, fuzzy
 msgid "Divide"
-msgstr ""
+msgstr "भागाकार करा"
 
+#, fuzzy
 msgid "Dock Panel"
-msgstr ""
+msgstr "पॅनेल डॉक करा"
 
+#, fuzzy
 msgid "Document"
-msgstr ""
+msgstr "दस्तऐवज"
 
+#, fuzzy
 msgid "Document Title"
-msgstr ""
+msgstr "दस्तऐवजाचे शीर्षक"
 
+#, fuzzy
 msgid "Documents"
-msgstr ""
+msgstr "दस्तऐवज"
 
+#, fuzzy
 msgid "Don't Save"
-msgstr ""
+msgstr "जतन करू नका"
 
+#, fuzzy
 msgid "Done"
-msgstr ""
+msgstr "पूर्ण झाले"
 
+#, fuzzy
 msgid "Dot"
-msgstr ""
+msgstr "ठिपका"
 
+#, fuzzy
 msgid "Dots"
-msgstr ""
+msgstr "ठिपके"
 
+#, fuzzy
 msgid "Dotted"
-msgstr ""
+msgstr "ठिपक्यांची"
 
+#, fuzzy
 msgid "Double-click"
-msgstr ""
+msgstr "डबल-क्लिक"
 
+#, fuzzy
 msgid "Down"
-msgstr ""
+msgstr "खाली"
 
+#, fuzzy
 msgid "Download"
-msgstr ""
+msgstr "डाउनलोड करा"
 
+#, fuzzy
 msgid "Draft"
-msgstr ""
+msgstr "मसुदा"
 
+#, fuzzy
 msgid "Draw"
-msgstr ""
+msgstr "रेखाटा"
 
+#, fuzzy
 msgid "Drop Shadow"
-msgstr ""
+msgstr "पडछाया"
 
+#, fuzzy
 msgid "Drop Shadow…"
-msgstr ""
+msgstr "पडछाया…"
 
+#, fuzzy
 msgid "Duplicate"
-msgstr ""
+msgstr "प्रतिकृती बनवा"
 
+#, fuzzy
 msgid "Duplicate Layer"
-msgstr ""
+msgstr "लेयरची प्रतिकृती बनवा"
 
+#, fuzzy
 msgid "Duplicate…"
-msgstr ""
+msgstr "प्रतिकृती बनवा…"
 
+#, fuzzy
 msgid "Duplication"
-msgstr ""
+msgstr "प्रतिकृती"
 
+#, fuzzy
 msgid "Duration"
-msgstr ""
+msgstr "कालावधी"
 
+#, fuzzy
 msgid "Dutch"
-msgstr ""
+msgstr "डच"
 
+#, fuzzy
 msgid "Dynamic"
-msgstr ""
+msgstr "गतिमान"
 
+#, fuzzy
 msgid "Dynamics"
-msgstr ""
+msgstr "डायनॅमिक्स"
 
+#, fuzzy
 msgid "Edge"
-msgstr ""
+msgstr "कडा"
 
+#, fuzzy
 msgid "Edge Brightness"
-msgstr ""
+msgstr "कडांचा उजळपणा"
 
+#, fuzzy
 msgid "Edge Intensity"
-msgstr ""
+msgstr "कडांची तीव्रता"
 
+#, fuzzy
 msgid "Edge Only"
-msgstr ""
+msgstr "फक्त कडा"
 
+#, fuzzy
 msgid "Edge Simplicity"
-msgstr ""
+msgstr "कडांचा साधेपणा"
 
+#, fuzzy
 msgid "Edge Thickness"
-msgstr ""
+msgstr "कडांची जाडी"
 
+#, fuzzy
 msgid "Edge Width"
-msgstr ""
+msgstr "कडांची रुंदी"
 
+#, fuzzy
 msgid "Edit"
-msgstr ""
+msgstr "संपादन"
 
+#, fuzzy
 msgid "Edit Contents"
-msgstr ""
+msgstr "आशय संपादित करा"
 
+#, fuzzy
 msgid "Edit Original"
-msgstr ""
+msgstr "मूळ संपादित करा"
 
+#, fuzzy
 msgid "Edit Toolbar"
-msgstr ""
+msgstr "टूलबार संपादित करा"
 
+#, fuzzy
 msgid "Editing"
-msgstr ""
+msgstr "संपादन"
 
+#, fuzzy
 msgid "Edit…"
-msgstr ""
+msgstr "संपादित करा…"
 
+#, fuzzy
 msgid "Effect"
-msgstr ""
+msgstr "परिणाम"
 
+#, fuzzy
 msgid "Effects"
-msgstr ""
+msgstr "परिणाम"
 
+#, fuzzy
 msgid "Elevation"
-msgstr ""
+msgstr "उंचावणी"
 
+#, fuzzy
 msgid "Eliminate"
-msgstr ""
+msgstr "काढून टाका"
 
+#, fuzzy
 msgid "Ellipse"
-msgstr ""
+msgstr "लंबवर्तुळ"
 
+#, fuzzy
 msgid "Ellipse Tool"
-msgstr ""
+msgstr "लंबवर्तुळ साधन"
 
+#, fuzzy
 msgid "Ellipsis"
-msgstr ""
+msgstr "लोपचिन्ह"
 
+#, fuzzy
 msgid "Em Dash"
-msgstr ""
+msgstr "एम डॅश"
 
+#, fuzzy
 msgid "Em Space"
-msgstr ""
+msgstr "एम जागा"
 
+#, fuzzy
 msgid "Embed"
-msgstr ""
+msgstr "एम्बेड करा"
 
+#, fuzzy
 msgid "Emboss"
-msgstr ""
+msgstr "उठाव द्या"
 
+#, fuzzy
 msgid "En Dash"
-msgstr ""
+msgstr "एन डॅश"
 
+#, fuzzy
 msgid "En Space"
-msgstr ""
+msgstr "एन जागा"
 
+#, fuzzy
 msgid "Enable"
-msgstr ""
+msgstr "सक्षम करा"
 
+#, fuzzy
 msgid "Endpoint"
-msgstr ""
+msgstr "अंत्यबिंदू"
 
+#, fuzzy
 msgid "Enlarged"
-msgstr ""
+msgstr "मोठे केलेले"
 
+#, fuzzy
 msgid "Enter"
-msgstr ""
+msgstr "प्रविष्ट करा"
 
+#, fuzzy
 msgid "Entire Font"
-msgstr ""
+msgstr "संपूर्ण फॉन्ट"
 
+#, fuzzy
 msgid "Envelope DL"
-msgstr ""
+msgstr "लिफाफा DL"
 
+#, fuzzy
 msgid "Erase"
-msgstr ""
+msgstr "खोडा"
 
+#, fuzzy
 msgid "Eraser"
-msgstr ""
+msgstr "खोडरबर"
 
+#, fuzzy
 msgid "Eraser Tool"
-msgstr ""
+msgstr "खोडरबर साधन"
 
+#, fuzzy
 msgid "Error"
-msgstr ""
+msgstr "त्रुटी"
 
+#, fuzzy
 msgid "Even Fields"
-msgstr ""
+msgstr "सम फील्ड"
 
+#, fuzzy
 msgid "Even pages only"
-msgstr ""
+msgstr "फक्त सम पाने"
 
+#, fuzzy
 msgid "Exact"
-msgstr ""
+msgstr "नेमके"
 
+#, fuzzy
 msgid "Example: {sample}"
-msgstr ""
+msgstr "उदाहरण: {sample}"
 
+#, fuzzy
 msgid "Exclusion"
-msgstr ""
+msgstr "वगळणूक"
 
+#, fuzzy
 msgid "Exit"
-msgstr ""
+msgstr "बाहेर पडा"
 
+#, fuzzy
 msgid "Expand"
-msgstr ""
+msgstr "विस्तारा"
 
+#, fuzzy
 msgid "Export"
-msgstr ""
+msgstr "निर्यात करा"
 
+#, fuzzy
 msgid "Export As"
-msgstr ""
+msgstr "म्हणून निर्यात करा"
 
+#, fuzzy
 msgid "Export As…"
-msgstr ""
+msgstr "म्हणून निर्यात करा…"
 
+#, fuzzy
 msgid "Export Options"
-msgstr ""
+msgstr "निर्यात पर्याय"
 
+#, fuzzy
 msgid "Export PDF"
-msgstr ""
+msgstr "PDF निर्यात करा"
 
+#, fuzzy
 msgid "Export to"
-msgstr ""
+msgstr "येथे निर्यात करा"
 
+#, fuzzy
 msgid "Exported to {path}"
-msgstr ""
+msgstr "{path} येथे निर्यात केले"
 
+#, fuzzy
 msgid "Exported {path}"
-msgstr ""
+msgstr "{path} निर्यात केले"
 
+#, fuzzy
 msgid "Export…"
-msgstr ""
+msgstr "निर्यात करा…"
 
+#, fuzzy
 msgid "Exposure"
-msgstr ""
+msgstr "एक्सपोजर"
 
+#, fuzzy
 msgid "Expression"
-msgstr ""
+msgstr "पदावली"
 
+#, fuzzy
 msgid "Extract"
-msgstr ""
+msgstr "वेगळे काढा"
 
+#, fuzzy
 msgid "Eyedropper"
-msgstr ""
+msgstr "आयड्रॉपर"
 
+#, fuzzy
 msgid "Eyedropper Tool"
-msgstr ""
+msgstr "आयड्रॉपर साधन"
 
+#, fuzzy
 msgid "Faded Film"
-msgstr ""
+msgstr "फिकी फिल्म"
 
+#, fuzzy
 msgid "Fast"
-msgstr ""
+msgstr "जलद"
 
+#, fuzzy
 msgid "Favorites"
-msgstr ""
+msgstr "आवडते"
 
+#, fuzzy
 msgid "Feather"
-msgstr ""
+msgstr "कडा मऊ करा"
 
+#, fuzzy
 msgid "Field"
-msgstr ""
+msgstr "फील्ड"
 
+#, fuzzy
 msgid "Field properties"
-msgstr ""
+msgstr "फील्डचे गुणधर्म"
 
+#, fuzzy
 msgid "Fields"
-msgstr ""
+msgstr "फील्ड"
 
+#, fuzzy
 msgid "Fields:"
-msgstr ""
+msgstr "फील्ड:"
 
+#, fuzzy
 msgid "File"
-msgstr ""
+msgstr "फाइल"
 
+#, fuzzy
 msgid "File Format"
-msgstr ""
+msgstr "फाइल स्वरूप"
 
+#, fuzzy
 msgid "File Handling"
-msgstr ""
+msgstr "फाइल हाताळणी"
 
+#, fuzzy
 msgid "File Info…"
-msgstr ""
+msgstr "फाइलची माहिती…"
 
+#, fuzzy
 msgid "File Name"
-msgstr ""
+msgstr "फाइल नाव"
 
+#, fuzzy
 msgid "File Size"
-msgstr ""
+msgstr "फाइल आकार"
 
+#, fuzzy
 msgid "Files"
-msgstr ""
+msgstr "फाइल"
 
+#, fuzzy
 msgid "Fill"
-msgstr ""
+msgstr "भरा"
 
+#, fuzzy
 msgid "Fill:"
-msgstr ""
+msgstr "भरण:"
 
+#, fuzzy
 msgid "Filter"
-msgstr ""
+msgstr "फिल्टर"
 
+#, fuzzy
 msgid "Find"
-msgstr ""
+msgstr "शोधा"
 
+#, fuzzy
 msgid "Find and Replace"
-msgstr ""
+msgstr "शोधा आणि बदलून टाका"
 
+#, fuzzy
 msgid "Find Next"
-msgstr ""
+msgstr "पुढील शोधा"
 
+#, fuzzy
 msgid "Find:"
-msgstr ""
+msgstr "शोधा:"
 
+#, fuzzy
 msgid "Find…"
-msgstr ""
+msgstr "शोधा…"
 
+#, fuzzy
 msgid "Fine Dots"
-msgstr ""
+msgstr "बारीक ठिपके"
 
+#, fuzzy
 msgid "Finish"
-msgstr ""
+msgstr "समाप्त करा"
 
+#, fuzzy
 msgid "First"
-msgstr ""
+msgstr "पहिले"
 
+#, fuzzy
 msgid "First commit"
-msgstr ""
+msgstr "पहिला कमिट"
 
+#, fuzzy
 msgid "Fit"
-msgstr ""
+msgstr "बसवा"
 
+#, fuzzy
 msgid "Fit in View"
-msgstr ""
+msgstr "दृश्यात बसवा"
 
+#, fuzzy
 msgid "Fixed"
-msgstr ""
+msgstr "निश्चित"
 
+#, fuzzy
 msgid "Flash"
-msgstr ""
+msgstr "फ्लॅश"
 
+#, fuzzy
 msgid "Flatten"
-msgstr ""
+msgstr "सपाट करा"
 
+#, fuzzy
 msgid "Flip"
-msgstr ""
+msgstr "उलटवा"
 
+#, fuzzy
 msgid "Flip Horizontal"
-msgstr ""
+msgstr "आडवे उलटवा"
 
+#, fuzzy
 msgid "Flip Vertical"
-msgstr ""
+msgstr "उभे उलटवा"
 
+#, fuzzy
 msgid "Focus"
-msgstr ""
+msgstr "फोकस"
 
+#, fuzzy
 msgid "Folder"
-msgstr ""
+msgstr "फोल्डर"
 
+#, fuzzy
 msgid "Font"
-msgstr ""
+msgstr "फॉन्ट"
 
+#, fuzzy
 msgid "Font Size"
-msgstr ""
+msgstr "फॉन्ट आकार"
 
+#, fuzzy
 msgid "Font size"
-msgstr ""
+msgstr "फॉन्ट आकार"
 
+#, fuzzy
 msgid "Font Size:"
-msgstr ""
+msgstr "फॉन्ट आकार:"
 
+#, fuzzy
 msgid "Font:"
-msgstr ""
+msgstr "फॉन्ट:"
 
+#, fuzzy
 msgid "Fonts"
-msgstr ""
+msgstr "फॉन्ट"
 
+#, fuzzy
 msgid "Format"
-msgstr ""
+msgstr "स्वरूप"
 
+#, fuzzy
 msgid "Format:"
-msgstr ""
+msgstr "स्वरूप:"
 
+#, fuzzy
 msgid "Fractions"
-msgstr ""
+msgstr "अपूर्णांक"
 
+#, fuzzy
 msgid "Frame"
-msgstr ""
+msgstr "फ्रेम"
 
+#, fuzzy
 msgid "Free"
-msgstr ""
+msgstr "मुक्त"
 
+#, fuzzy
 msgid "Free Transform"
-msgstr ""
+msgstr "मुक्त रूपांतरण"
 
+#, fuzzy
 msgid "French"
-msgstr ""
+msgstr "फ्रेंच"
 
+#, fuzzy
 msgid "Frequency"
-msgstr ""
+msgstr "वारंवारता"
 
+#, fuzzy
 msgid "From"
-msgstr ""
+msgstr "पासून"
 
+#, fuzzy
 msgid "Frosted"
-msgstr ""
+msgstr "हिमाच्छादित"
 
+#, fuzzy
 msgid "Full"
-msgstr ""
+msgstr "पूर्ण"
 
+#, fuzzy
 msgid "Full Screen"
-msgstr ""
+msgstr "पूर्ण स्क्रीन"
 
+#, fuzzy
 msgid "Full Screen Mode"
-msgstr ""
+msgstr "पूर्ण स्क्रीन मोड"
 
+#, fuzzy
 msgid "Functions"
-msgstr ""
+msgstr "फंक्शन्स"
 
+#, fuzzy
 msgid "Gamma"
-msgstr ""
+msgstr "गॅमा"
 
+#, fuzzy
 msgid "Gamma Correction"
-msgstr ""
+msgstr "गॅमा दुरुस्ती"
 
+#, fuzzy
 msgid "Gamut Warning"
-msgstr ""
+msgstr "गॅमट इशारा"
 
+#, fuzzy
 msgid "Gaussian Blur"
-msgstr ""
+msgstr "गॉसियन धूसरता"
 
+#, fuzzy
 msgid "Gaussian Blur…"
-msgstr ""
+msgstr "गॉसियन धूसरता…"
 
+#, fuzzy
 msgid "General"
-msgstr ""
+msgstr "सर्वसाधारण"
 
+#, fuzzy
 msgid "General…"
-msgstr ""
+msgstr "सर्वसाधारण…"
 
+#, fuzzy
 msgid "Generate"
-msgstr ""
+msgstr "व्युत्पन्न करा"
 
+#, fuzzy
 msgid "Geometry"
-msgstr ""
+msgstr "भूमिती"
 
+#, fuzzy
 msgid "German"
-msgstr ""
+msgstr "जर्मन"
 
 msgid "GitHub"
 msgstr ""
 
+#, fuzzy
 msgid "Glass"
-msgstr ""
+msgstr "काच"
 
+#, fuzzy
 msgid "Global"
-msgstr ""
+msgstr "जागतिक"
 
+#, fuzzy
 msgid "Glow"
-msgstr ""
+msgstr "चमक"
 
+#, fuzzy
 msgid "Glow Brightness"
-msgstr ""
+msgstr "चमकेचा उजळपणा"
 
+#, fuzzy
 msgid "Glow Size"
-msgstr ""
+msgstr "चमकेचा आकार"
 
+#, fuzzy
 msgid "Glyphs"
-msgstr ""
+msgstr "ग्लिफ"
 
+#, fuzzy
 msgid "Good"
-msgstr ""
+msgstr "चांगले"
 
+#, fuzzy
 msgid "Gradient"
-msgstr ""
+msgstr "ग्रेडियंट"
 
+#, fuzzy
 msgid "Gradient Tool"
-msgstr ""
+msgstr "ग्रेडियंट साधन"
 
+#, fuzzy
 msgid "Gradients"
-msgstr ""
+msgstr "ग्रेडियंट"
 
+#, fuzzy
 msgid "Grain"
-msgstr ""
+msgstr "दाणे"
 
+#, fuzzy
 msgid "Grain Type"
-msgstr ""
+msgstr "दाण्यांचा प्रकार"
 
+#, fuzzy
 msgid "Graininess"
-msgstr ""
+msgstr "दाणेदारपणा"
 
+#, fuzzy
 msgid "Grainy Dots"
-msgstr ""
+msgstr "दाणेदार ठिपके"
 
+#, fuzzy
 msgid "Graphic"
-msgstr ""
+msgstr "ग्राफिक"
 
+#, fuzzy
 msgid "Graphics"
-msgstr ""
+msgstr "ग्राफिक्स"
 
+#, fuzzy
 msgid "Gray"
-msgstr ""
+msgstr "राखाडी"
 
+#, fuzzy
 msgid "Gray Gamma 2.2"
-msgstr ""
+msgstr "ग्रे गॅमा 2.2"
 
+#, fuzzy
 msgid "Grayscale"
-msgstr ""
+msgstr "राखाडी छटा"
 
+#, fuzzy
 msgid "Green"
-msgstr ""
+msgstr "हिरवा"
 
+#, fuzzy
 msgid "Grid"
-msgstr ""
+msgstr "ग्रिड"
 
+#, fuzzy
 msgid "Grid Size:"
-msgstr ""
+msgstr "ग्रिडचा आकार:"
 
+#, fuzzy
 msgid "Grid view"
-msgstr ""
+msgstr "ग्रिड दृश्य"
 
+#, fuzzy
 msgid "Gridline every"
-msgstr ""
+msgstr "ग्रिडरेषांमधील अंतर"
 
+#, fuzzy
 msgid "Group"
-msgstr ""
+msgstr "गट करा"
 
+#, fuzzy
 msgid "Group with"
-msgstr ""
+msgstr "यासह गट करा"
 
+#, fuzzy
 msgid "Groups"
-msgstr ""
+msgstr "गट"
 
+#, fuzzy
 msgid "Grout Width"
-msgstr ""
+msgstr "सांध्यांची रुंदी"
 
+#, fuzzy
 msgid "Guides"
-msgstr ""
+msgstr "मार्गदर्शक रेषा"
 
+#, fuzzy
 msgid "Halftone Pattern"
-msgstr ""
+msgstr "हाफटोन नमुना"
 
+#, fuzzy
 msgid "Hand"
-msgstr ""
+msgstr "हात"
 
+#, fuzzy
 msgid "Hand Tool"
-msgstr ""
+msgstr "हात साधन"
 
+#, fuzzy
 msgid "Hard"
-msgstr ""
+msgstr "कठोर"
 
+#, fuzzy
 msgid "Hard Light"
-msgstr ""
+msgstr "कठोर प्रकाश"
 
+#, fuzzy
 msgid "Hard Mix"
-msgstr ""
+msgstr "कठोर मिश्रण"
 
+#, fuzzy
 msgid "Headings"
-msgstr ""
+msgstr "मथळे"
 
+#, fuzzy
 msgid "Heart"
-msgstr ""
+msgstr "हृदय"
 
+#, fuzzy
 msgid "Height"
-msgstr ""
+msgstr "उंची"
 
+#, fuzzy
 msgid "Height:"
-msgstr ""
+msgstr "उंची:"
 
+#, fuzzy
 msgid "Help"
-msgstr ""
+msgstr "मदत"
 
+#, fuzzy
 msgid "Hexagon"
-msgstr ""
+msgstr "षटकोन"
 
+#, fuzzy
 msgid "Hidden"
-msgstr ""
+msgstr "लपवलेले"
 
+#, fuzzy
 msgid "Hidden text"
-msgstr ""
+msgstr "लपवलेला मजकूर"
 
+#, fuzzy
 msgid "Hide"
-msgstr ""
+msgstr "लपवा"
 
+#, fuzzy
 msgid "Hide All"
-msgstr ""
+msgstr "सर्व लपवा"
 
+#, fuzzy
 msgid "Hide Grid"
-msgstr ""
+msgstr "ग्रिड लपवा"
 
+#, fuzzy
 msgid "Hide Others"
-msgstr ""
+msgstr "इतर लपवा"
 
+#, fuzzy
 msgid "High"
-msgstr ""
+msgstr "उच्च"
 
+#, fuzzy
 msgid "High Pass"
-msgstr ""
+msgstr "हाय पास"
 
+#, fuzzy
 msgid "High Resolution"
-msgstr ""
+msgstr "उच्च रिझोल्यूशन"
 
+#, fuzzy
 msgid "High resolution"
-msgstr ""
+msgstr "उच्च रिझोल्यूशन"
 
+#, fuzzy
 msgid "Highlight Area"
-msgstr ""
+msgstr "उजळ भागांची व्याप्ती"
 
+#, fuzzy
 msgid "Highlights"
-msgstr ""
+msgstr "उजळ भाग"
 
+#, fuzzy
 msgid "Hindi"
-msgstr ""
+msgstr "हिंदी"
 
+#, fuzzy
 msgid "Histogram"
-msgstr ""
+msgstr "हिस्टोग्राम"
 
+#, fuzzy
 msgid "History"
-msgstr ""
+msgstr "इतिहास"
 
+#, fuzzy
 msgid "Hollow"
-msgstr ""
+msgstr "पोकळ"
 
+#, fuzzy
 msgid "Home"
-msgstr ""
+msgstr "मुख्यपृष्ठ"
 
+#, fuzzy
 msgid "Horizontal"
-msgstr ""
+msgstr "आडवे"
 
+#, fuzzy
 msgid "Horizontal scale"
-msgstr ""
+msgstr "आडवे प्रमाण"
 
+#, fuzzy
 msgid "Horizontally"
-msgstr ""
+msgstr "आडव्या दिशेने"
 
+#, fuzzy
 msgid "Hue"
-msgstr ""
+msgstr "रंगछटा"
 
+#, fuzzy
 msgid "Hue Shift"
-msgstr ""
+msgstr "रंगछटेतील बदल"
 
+#, fuzzy
 msgid "Hue/Saturation…"
-msgstr ""
+msgstr "रंगछटा/संपृक्तता…"
 
+#, fuzzy
 msgid "Hyphenation"
-msgstr ""
+msgstr "हायफनेशन"
 
+#, fuzzy
 msgid "Icon"
-msgstr ""
+msgstr "आयकॉन"
 
+#, fuzzy
 msgid "Ignore"
-msgstr ""
+msgstr "दुर्लक्ष करा"
 
+#, fuzzy
 msgid "Ignore All"
-msgstr ""
+msgstr "सर्वांकडे दुर्लक्ष करा"
 
+#, fuzzy
 msgid "Image"
-msgstr ""
+msgstr "प्रतिमा"
 
+#, fuzzy
 msgid "Image Size"
-msgstr ""
+msgstr "प्रतिमेचा आकार"
 
+#, fuzzy
 msgid "Images"
-msgstr ""
+msgstr "प्रतिमा"
 
+#, fuzzy
 msgid "Import"
-msgstr ""
+msgstr "आयात करा"
 
+#, fuzzy
 msgid "Import…"
-msgstr ""
+msgstr "आयात करा…"
 
+#, fuzzy
 msgid "Inches"
-msgstr ""
+msgstr "इंच"
 
+#, fuzzy
 msgid "Increase Font Size"
-msgstr ""
+msgstr "फॉन्ट आकार वाढवा"
 
+#, fuzzy
 msgid "Index"
-msgstr ""
+msgstr "शब्दसूची"
 
+#, fuzzy
 msgid "Inflate"
-msgstr ""
+msgstr "फुगवा"
 
+#, fuzzy
 msgid "Info"
-msgstr ""
+msgstr "माहिती"
 
+#, fuzzy
 msgid "Inner Glow…"
-msgstr ""
+msgstr "आतील चमक…"
 
+#, fuzzy
 msgid "Input:"
-msgstr ""
+msgstr "इनपुट:"
 
+#, fuzzy
 msgid "Insert"
-msgstr ""
+msgstr "घाला"
 
+#, fuzzy
 msgid "Inside"
-msgstr ""
+msgstr "आत"
 
+#, fuzzy
 msgid "Inspect Document"
-msgstr ""
+msgstr "दस्तऐवज तपासा"
 
+#, fuzzy
 msgid "Install Plug-in"
-msgstr ""
+msgstr "प्लग-इन इन्स्टॉल करा"
 
+#, fuzzy
 msgid "Install Plug-in…"
-msgstr ""
+msgstr "प्लग-इन इन्स्टॉल करा…"
 
+#, fuzzy
 msgid "Intensity"
-msgstr ""
+msgstr "तीव्रता"
 
+#, fuzzy
 msgid "Interface"
-msgstr ""
+msgstr "इंटरफेस"
 
+#, fuzzy
 msgid "Interface Language"
-msgstr ""
+msgstr "इंटरफेस भाषा"
 
+#, fuzzy
 msgid "Interface language"
-msgstr ""
+msgstr "इंटरफेस भाषा"
 
+#, fuzzy
 msgid "Interface Theme"
-msgstr ""
+msgstr "इंटरफेस थीम"
 
+#, fuzzy
 msgid "Interlaced"
-msgstr ""
+msgstr "इंटरलेस केलेले"
 
+#, fuzzy
 msgid "Interpolation"
-msgstr ""
+msgstr "अंतर्वेशन"
 
+#, fuzzy
 msgid "Intersect"
-msgstr ""
+msgstr "छेद घ्या"
 
+#, fuzzy
 msgid "Intersection"
-msgstr ""
+msgstr "छेद"
 
+#, fuzzy
 msgid "Invert"
-msgstr ""
+msgstr "व्यस्त करा"
 
+#, fuzzy
 msgid "Invert Mask"
-msgstr ""
+msgstr "मास्क व्यस्त करा"
 
+#, fuzzy
 msgid "Isolate"
-msgstr ""
+msgstr "वेगळे करा"
 
+#, fuzzy
 msgid "Italian"
-msgstr ""
+msgstr "इटालियन"
 
+#, fuzzy
 msgid "Italic"
-msgstr ""
+msgstr "तिरपे"
 
+#, fuzzy
 msgid "Japanese"
-msgstr ""
+msgstr "जपानी"
 
+#, fuzzy
 msgid "Join"
-msgstr ""
+msgstr "जोडून एक करा"
 
+#, fuzzy
 msgid "Join our Discord"
-msgstr ""
+msgstr "आमच्या Discord मध्ये सामील व्हा"
 
+#, fuzzy
 msgid "Join the ArtCraft Discord"
-msgstr ""
+msgstr "ArtCraft Discord मध्ये सामील व्हा"
 
+#, fuzzy
 msgid "Join the ArtCraft Discord…"
-msgstr ""
+msgstr "ArtCraft Discord मध्ये सामील व्हा…"
 
+#, fuzzy
 msgid "Join us on Discord"
-msgstr ""
+msgstr "Discord वर आमच्यात सामील व्हा"
 
+#, fuzzy
 msgid "just now"
-msgstr ""
+msgstr "आत्ताच"
 
+#, fuzzy
 msgid "Justification"
-msgstr ""
+msgstr "दोन्ही बाजूंना समान संरेखन"
 
+#, fuzzy
 msgid "Justify"
-msgstr ""
+msgstr "दोन्ही बाजूंना समान"
 
+#, fuzzy
 msgid "Keep:"
-msgstr ""
+msgstr "ठेवा:"
 
+#, fuzzy
 msgid "Kerning"
-msgstr ""
+msgstr "कर्निंग"
 
+#, fuzzy
 msgid "Keyboard Shortcuts"
-msgstr ""
+msgstr "कीबोर्ड शॉर्टकट"
 
+#, fuzzy
 msgid "Keyboard Shortcuts…"
-msgstr ""
+msgstr "कीबोर्ड शॉर्टकट…"
 
+#, fuzzy
 msgid "Keywords"
-msgstr ""
+msgstr "कीवर्ड"
 
+#, fuzzy
 msgid "Kind"
-msgstr ""
+msgstr "प्रकार"
 
+#, fuzzy
 msgid "Korean"
-msgstr ""
+msgstr "कोरियन"
 
 msgid "Lab"
 msgstr ""
 
+#, fuzzy
 msgid "Label"
-msgstr ""
+msgstr "लेबल"
 
+#, fuzzy
 msgid "Labels"
-msgstr ""
+msgstr "लेबले"
 
+#, fuzzy
 msgid "Landscape"
-msgstr ""
+msgstr "आडवे"
 
+#, fuzzy
 msgid "Language"
-msgstr ""
+msgstr "भाषा"
 
+#, fuzzy
 msgid "Language Options"
-msgstr ""
+msgstr "भाषेचे पर्याय"
 
+#, fuzzy
 msgid "Language:"
-msgstr ""
+msgstr "भाषा:"
 
+#, fuzzy
 msgid "Large"
-msgstr ""
+msgstr "मोठे"
 
+#, fuzzy
 msgid "Lasso"
-msgstr ""
+msgstr "लॅसो"
 
+#, fuzzy
 msgid "Lasso Tool"
-msgstr ""
+msgstr "लॅसो साधन"
 
+#, fuzzy
 msgid "Last"
-msgstr ""
+msgstr "शेवटचे"
 
+#, fuzzy
 msgid "Last commit"
-msgstr ""
+msgstr "शेवटचा कमिट"
 
+#, fuzzy
 msgid "Later"
-msgstr ""
+msgstr "नंतर"
 
+#, fuzzy
 msgid "Layer"
-msgstr ""
+msgstr "लेयर"
 
+#, fuzzy
 msgid "Layers"
-msgstr ""
+msgstr "लेयर"
 
+#, fuzzy
 msgid "Layout"
-msgstr ""
+msgstr "मांडणी"
 
+#, fuzzy
 msgid "Layout:"
-msgstr ""
+msgstr "मांडणी:"
 
+#, fuzzy
 msgid "Leading"
-msgstr ""
+msgstr "लेडिंग"
 
+#, fuzzy
 msgid "Left"
-msgstr ""
+msgstr "डावीकडे"
 
+#, fuzzy
 msgid "Left Diagonal"
-msgstr ""
+msgstr "डावी कर्णरेषा"
 
+#, fuzzy
 msgid "Left to Right"
-msgstr ""
+msgstr "डावीकडून उजवीकडे"
 
+#, fuzzy
 msgid "Left:"
-msgstr ""
+msgstr "डावीकडे:"
 
+#, fuzzy
 msgid "Legal"
-msgstr ""
+msgstr "लीगल"
 
+#, fuzzy
 msgid "Length"
-msgstr ""
+msgstr "लांबी"
 
+#, fuzzy
 msgid "Length:"
-msgstr ""
+msgstr "लांबी:"
 
+#, fuzzy
 msgid "Lens Flare"
-msgstr ""
+msgstr "लेन्स फ्लेअर"
 
+#, fuzzy
 msgid "Less"
-msgstr ""
+msgstr "कमी"
 
+#, fuzzy
 msgid "Letter"
-msgstr ""
+msgstr "लेटर"
 
+#, fuzzy
 msgid "Level"
-msgstr ""
+msgstr "स्तर"
 
+#, fuzzy
 msgid "Level 1"
-msgstr ""
+msgstr "स्तर 1"
 
+#, fuzzy
 msgid "Level 2"
-msgstr ""
+msgstr "स्तर 2"
 
+#, fuzzy
 msgid "Level 3"
-msgstr ""
+msgstr "स्तर 3"
 
+#, fuzzy
 msgid "Level 4"
-msgstr ""
+msgstr "स्तर 4"
 
+#, fuzzy
 msgid "Levels"
-msgstr ""
+msgstr "स्तर"
 
+#, fuzzy
 msgid "Levels…"
-msgstr ""
+msgstr "स्तर…"
 
+#, fuzzy
 msgid "Libraries"
-msgstr ""
+msgstr "लायब्ररी"
 
+#, fuzzy
 msgid "Library"
-msgstr ""
+msgstr "लायब्ररी"
 
+#, fuzzy
 msgid "Light"
-msgstr ""
+msgstr "फिकट"
 
+#, fuzzy
 msgid "Light Blue"
-msgstr ""
+msgstr "फिकट निळा"
 
+#, fuzzy
 msgid "Light Direction"
-msgstr ""
+msgstr "प्रकाशाची दिशा"
 
+#, fuzzy
 msgid "Light Gray"
-msgstr ""
+msgstr "फिकट राखाडी"
 
+#, fuzzy
 msgid "Light gray"
-msgstr ""
+msgstr "फिकट राखाडी"
 
+#, fuzzy
 msgid "Light Intensity"
-msgstr ""
+msgstr "प्रकाशाची तीव्रता"
 
+#, fuzzy
 msgid "Light Theme"
-msgstr ""
+msgstr "फिकट थीम"
 
+#, fuzzy
 msgid "Light Type"
-msgstr ""
+msgstr "प्रकाशाचा प्रकार"
 
+#, fuzzy
 msgid "Lighten"
-msgstr ""
+msgstr "फिकट करा"
 
+#, fuzzy
 msgid "Lighter Color"
-msgstr ""
+msgstr "अधिक फिकट रंग"
 
+#, fuzzy
 msgid "Lighting"
-msgstr ""
+msgstr "प्रकाशयोजना"
 
+#, fuzzy
 msgid "Lighting Effects"
-msgstr ""
+msgstr "प्रकाश परिणाम"
 
+#, fuzzy
 msgid "Lightness"
-msgstr ""
+msgstr "फिकटपणा"
 
+#, fuzzy
 msgid "Line"
-msgstr ""
+msgstr "रेषा"
 
+#, fuzzy
 msgid "Line delta"
-msgstr ""
+msgstr "ओळींतील फरक"
 
+#, fuzzy
 msgid "Line spacing"
-msgstr ""
+msgstr "ओळींतील अंतर"
 
+#, fuzzy
 msgid "Linear"
-msgstr ""
+msgstr "रेषीय"
 
+#, fuzzy
 msgid "Linear Burn"
-msgstr ""
+msgstr "लिनियर बर्न"
 
+#, fuzzy
 msgid "Linear Gradient"
-msgstr ""
+msgstr "रेषीय ग्रेडियंट"
 
+#, fuzzy
 msgid "Linear Light"
-msgstr ""
+msgstr "रेषीय प्रकाश"
 
+#, fuzzy
 msgid "Lines"
-msgstr ""
+msgstr "ओळी"
 
+#, fuzzy
 msgid "Lines +/−"
-msgstr ""
+msgstr "ओळी +/−"
 
+#, fuzzy
 msgid "Lines added"
-msgstr ""
+msgstr "जोडलेल्या ओळी"
 
+#, fuzzy
 msgid "Lines deleted"
-msgstr ""
+msgstr "हटवलेल्या ओळी"
 
+#, fuzzy
 msgid "Link"
-msgstr ""
+msgstr "दुवा"
 
+#, fuzzy
 msgid "Links"
-msgstr ""
+msgstr "दुवे"
 
+#, fuzzy
 msgid "List"
-msgstr ""
+msgstr "सूची"
 
+#, fuzzy
 msgid "List View"
-msgstr ""
+msgstr "सूची दृश्य"
 
+#, fuzzy
 msgid "List view"
-msgstr ""
+msgstr "सूची दृश्य"
 
+#, fuzzy
 msgid "Location"
-msgstr ""
+msgstr "स्थान"
 
+#, fuzzy
 msgid "Location:"
-msgstr ""
+msgstr "स्थान:"
 
+#, fuzzy
 msgid "Lock"
-msgstr ""
+msgstr "लॉक करा"
 
+#, fuzzy
 msgid "Lock Guides"
-msgstr ""
+msgstr "मार्गदर्शक रेषा लॉक करा"
 
+#, fuzzy
 msgid "Lock Slices"
-msgstr ""
+msgstr "स्लाइस लॉक करा"
 
+#, fuzzy
 msgid "Locked"
-msgstr ""
+msgstr "लॉक केलेले"
 
+#, fuzzy
 msgid "Long Lines"
-msgstr ""
+msgstr "लांब रेषा"
 
+#, fuzzy
 msgid "Long Strokes"
-msgstr ""
+msgstr "लांब फटकारे"
 
+#, fuzzy
 msgid "Low"
-msgstr ""
+msgstr "कमी"
 
+#, fuzzy
 msgid "lowercase"
-msgstr ""
+msgstr "लहान अक्षरे"
 
+#, fuzzy
 msgid "Luminance"
-msgstr ""
+msgstr "प्रकाशमानता"
 
+#, fuzzy
 msgid "Luminosity"
-msgstr ""
+msgstr "तेजस्विता"
 
+#, fuzzy
 msgid "Magenta"
-msgstr ""
+msgstr "मॅजेंटा"
 
+#, fuzzy
 msgid "Magic Wand Tool"
-msgstr ""
+msgstr "जादूची कांडी साधन"
 
+#, fuzzy
 msgid "Magnification"
-msgstr ""
+msgstr "विशालन"
 
+#, fuzzy
 msgid "Margins"
-msgstr ""
+msgstr "समास"
 
+#, fuzzy
 msgid "Mask"
-msgstr ""
+msgstr "मास्क"
 
+#, fuzzy
 msgid "Masks"
-msgstr ""
+msgstr "मास्क"
 
+#, fuzzy
 msgid "Matte"
-msgstr ""
+msgstr "मॅट"
 
+#, fuzzy
 msgid "Maximize"
-msgstr ""
+msgstr "मोठे करा"
 
+#, fuzzy
 msgid "Maximum"
-msgstr ""
+msgstr "कमाल"
 
+#, fuzzy
 msgid "Measure"
-msgstr ""
+msgstr "मोजा"
 
+#, fuzzy
 msgid "Median"
-msgstr ""
+msgstr "मध्यक"
 
+#, fuzzy
 msgid "Medium"
-msgstr ""
+msgstr "मध्यम"
 
+#, fuzzy
 msgid "Medium Dots"
-msgstr ""
+msgstr "मध्यम ठिपके"
 
+#, fuzzy
 msgid "Medium Gray"
-msgstr ""
+msgstr "मध्यम राखाडी"
 
+#, fuzzy
 msgid "Medium Lines"
-msgstr ""
+msgstr "मध्यम रेषा"
 
+#, fuzzy
 msgid "Merge"
-msgstr ""
+msgstr "विलीन करा"
 
+#, fuzzy
 msgid "Merge Cells"
-msgstr ""
+msgstr "सेल विलीन करा"
 
+#, fuzzy
 msgid "Merge Layers"
-msgstr ""
+msgstr "लेयर विलीन करा"
 
+#, fuzzy
 msgid "Merged PRs"
-msgstr ""
+msgstr "विलीन केलेले PR"
 
+#, fuzzy
 msgid "Mesh"
-msgstr ""
+msgstr "जाळी"
 
+#, fuzzy
 msgid "Message:"
-msgstr ""
+msgstr "संदेश:"
 
+#, fuzzy
 msgid "Metadata"
-msgstr ""
+msgstr "मेटाडेटा"
 
+#, fuzzy
 msgid "Method"
-msgstr ""
+msgstr "पद्धत"
 
+#, fuzzy
 msgid "Method:"
-msgstr ""
+msgstr "पद्धत:"
 
+#, fuzzy
 msgid "Mezzotint"
-msgstr ""
+msgstr "मेझोटिंट"
 
+#, fuzzy
 msgid "Mezzotint…"
-msgstr ""
+msgstr "मेझोटिंट…"
 
+#, fuzzy
 msgid "Middle"
-msgstr ""
+msgstr "मध्ये"
 
+#, fuzzy
 msgid "Midpoint"
-msgstr ""
+msgstr "मध्यबिंदू"
 
+#, fuzzy
 msgid "Midtones"
-msgstr ""
+msgstr "मध्यम छटा"
 
+#, fuzzy
 msgid "Millimeters"
-msgstr ""
+msgstr "मिलिमीटर"
 
+#, fuzzy
 msgid "Minimize"
-msgstr ""
+msgstr "लहान करा"
 
+#, fuzzy
 msgid "Minimum"
-msgstr ""
+msgstr "किमान"
 
+#, fuzzy
 msgid "Mirror"
-msgstr ""
+msgstr "आरशासारखे करा"
 
+#, fuzzy
 msgid "Missing"
-msgstr ""
+msgstr "गहाळ"
 
+#, fuzzy
 msgid "Mobile"
-msgstr ""
+msgstr "मोबाइल"
 
+#, fuzzy
 msgid "Mode"
-msgstr ""
+msgstr "मोड"
 
+#, fuzzy
 msgid "Mode:"
-msgstr ""
+msgstr "मोड:"
 
+#, fuzzy
 msgid "Model"
-msgstr ""
+msgstr "मॉडेल"
 
+#, fuzzy
 msgid "Models"
-msgstr ""
+msgstr "मॉडेल्स"
 
+#, fuzzy
 msgid "Modern"
-msgstr ""
+msgstr "आधुनिक"
 
+#, fuzzy
 msgid "Modified"
-msgstr ""
+msgstr "शेवटचा बदल"
 
+#, fuzzy
 msgid "Modify"
-msgstr ""
+msgstr "बदल करा"
 
+#, fuzzy
 msgid "Monitor RGB"
-msgstr ""
+msgstr "मॉनिटर RGB"
 
+#, fuzzy
 msgid "Mono"
-msgstr ""
+msgstr "मोनो"
 
+#, fuzzy
 msgid "Monochrome"
-msgstr ""
+msgstr "एकरंगी"
 
+#, fuzzy
 msgid "More"
-msgstr ""
+msgstr "अधिक"
 
+#, fuzzy
 msgid "Mosaic"
-msgstr ""
+msgstr "मोझेक"
 
+#, fuzzy
 msgid "Mosaic Tiles"
-msgstr ""
+msgstr "मोझेक टाइल"
 
+#, fuzzy
 msgid "Motion"
-msgstr ""
+msgstr "गती"
 
+#, fuzzy
 msgid "Move"
-msgstr ""
+msgstr "हलवा"
 
+#, fuzzy
 msgid "Move Down"
-msgstr ""
+msgstr "खाली हलवा"
 
+#, fuzzy
 msgid "Move Panel"
-msgstr ""
+msgstr "पॅनेल हलवा"
 
+#, fuzzy
 msgid "Move Up"
-msgstr ""
+msgstr "वर हलवा"
 
+#, fuzzy
 msgid "Multiply"
-msgstr ""
+msgstr "गुणाकार करा"
 
+#, fuzzy
 msgid "Name"
-msgstr ""
+msgstr "नाव"
 
+#, fuzzy
 msgid "Name (A–Z)"
-msgstr ""
+msgstr "नाव (A–Z)"
 
+#, fuzzy
 msgid "Name:"
-msgstr ""
+msgstr "नाव:"
 
+#, fuzzy
 msgid "Navigation"
-msgstr ""
+msgstr "नेव्हिगेशन"
 
+#, fuzzy
 msgid "Navigator"
-msgstr ""
+msgstr "नेव्हिगेटर"
 
+#, fuzzy
 msgid "Neon Glow"
-msgstr ""
+msgstr "निऑन चमक"
 
+#, fuzzy
 msgid "Never"
-msgstr ""
+msgstr "कधीही नाही"
 
+#, fuzzy
 msgid "New"
-msgstr ""
+msgstr "नवीन"
 
+#, fuzzy
 msgid "New Document"
-msgstr ""
+msgstr "नवीन दस्तऐवज"
 
+#, fuzzy
 msgid "New document"
-msgstr ""
+msgstr "नवीन दस्तऐवज"
 
+#, fuzzy
 msgid "New from Template"
-msgstr ""
+msgstr "टेम्पलेटवरून नवीन"
 
+#, fuzzy
 msgid "New Group"
-msgstr ""
+msgstr "नवीन गट"
 
+#, fuzzy
 msgid "New Guide"
-msgstr ""
+msgstr "नवीन मार्गदर्शक रेषा"
 
+#, fuzzy
 msgid "New Layer"
-msgstr ""
+msgstr "नवीन लेयर"
 
+#, fuzzy
 msgid "New Layer…"
-msgstr ""
+msgstr "नवीन लेयर…"
 
+#, fuzzy
 msgid "New Style…"
-msgstr ""
+msgstr "नवीन शैली…"
 
+#, fuzzy
 msgid "New Swatch…"
-msgstr ""
+msgstr "नवीन स्वॉच…"
 
+#, fuzzy
 msgid "New Window"
-msgstr ""
+msgstr "नवीन विंडो"
 
+#, fuzzy
 msgid "New Workspace"
-msgstr ""
+msgstr "नवीन कार्यक्षेत्र"
 
+#, fuzzy
 msgid "New Workspace…"
-msgstr ""
+msgstr "नवीन कार्यक्षेत्र…"
 
+#, fuzzy
 msgid "New…"
-msgstr ""
+msgstr "नवीन…"
 
+#, fuzzy
 msgid "Next"
-msgstr ""
+msgstr "पुढील"
 
+#, fuzzy
 msgid "Next Appearance Mode"
-msgstr ""
+msgstr "पुढील दर्शनी मोड"
 
+#, fuzzy
 msgid "Next Change"
-msgstr ""
+msgstr "पुढील बदल"
 
+#, fuzzy
 msgid "Next Page"
-msgstr ""
+msgstr "पुढील पान"
 
+#, fuzzy
 msgid "Next page"
-msgstr ""
+msgstr "पुढील पान"
 
+#, fuzzy
 msgid "No"
-msgstr ""
+msgstr "नाही"
 
+#, fuzzy
 msgid "No Color"
-msgstr ""
+msgstr "रंग नाही"
 
+#, fuzzy
 msgid "No Dither"
-msgstr ""
+msgstr "डिदर नाही"
 
+#, fuzzy
 msgid "No Document"
-msgstr ""
+msgstr "दस्तऐवज नाही"
 
+#, fuzzy
 msgid "No document"
-msgstr ""
+msgstr "दस्तऐवज नाही"
 
+#, fuzzy
 msgid "No document open"
-msgstr ""
+msgstr "कोणताही दस्तऐवज उघडलेला नाही"
 
+#, fuzzy
 msgid "No limit"
-msgstr ""
+msgstr "मर्यादा नाही"
 
+#, fuzzy
 msgid "No matches."
-msgstr ""
+msgstr "काहीही जुळले नाही."
 
+#, fuzzy
 msgid "No matching commands"
-msgstr ""
+msgstr "जुळणारे आदेश नाहीत"
 
+#, fuzzy
 msgid "No recent files"
-msgstr ""
+msgstr "अलीकडील फाइल नाहीत"
 
+#, fuzzy
 msgid "No results"
-msgstr ""
+msgstr "कोणतेही निकाल नाहीत"
 
+#, fuzzy
 msgid "No Selection"
-msgstr ""
+msgstr "निवड नाही"
 
+#, fuzzy
 msgid "No selection"
-msgstr ""
+msgstr "निवड नाही"
 
+#, fuzzy
 msgid "Noise"
-msgstr ""
+msgstr "नॉइज"
 
+#, fuzzy
 msgid "Nonbreaking Space"
-msgstr ""
+msgstr "न तुटणारी जागा"
 
+#, fuzzy
 msgid "None"
-msgstr ""
+msgstr "काहीही नाही"
 
+#, fuzzy
 msgid "Normal"
-msgstr ""
+msgstr "सामान्य"
 
+#, fuzzy
 msgid "Not available"
-msgstr ""
+msgstr "उपलब्ध नाही"
 
+#, fuzzy
 msgid "NTSC Colors"
-msgstr ""
+msgstr "NTSC रंग"
 
+#, fuzzy
 msgid "Number"
-msgstr ""
+msgstr "संख्या"
 
+#, fuzzy
 msgid "Object"
-msgstr ""
+msgstr "ऑब्जेक्ट"
 
+#, fuzzy
 msgid "Octagon"
-msgstr ""
+msgstr "अष्टकोन"
 
+#, fuzzy
 msgid "Odd Fields"
-msgstr ""
+msgstr "विषम फील्ड"
 
+#, fuzzy
 msgid "Odd pages only"
-msgstr ""
+msgstr "फक्त विषम पाने"
 
+#, fuzzy
 msgid "Off"
-msgstr ""
+msgstr "बंद"
 
+#, fuzzy
 msgid "Offline"
-msgstr ""
+msgstr "ऑफलाइन"
 
+#, fuzzy
 msgid "Offset"
-msgstr ""
+msgstr "ऑफसेट"
 
+#, fuzzy
 msgid "Offset:"
-msgstr ""
+msgstr "ऑफसेट:"
 
+#, fuzzy
 msgid "OK"
-msgstr ""
+msgstr "ठीक आहे"
 
+#, fuzzy
 msgid "Omit"
-msgstr ""
+msgstr "वगळा"
 
+#, fuzzy
 msgid "On"
-msgstr ""
+msgstr "चालू"
 
+#, fuzzy
 msgid "Only Web Colors"
-msgstr ""
+msgstr "फक्त वेब रंग"
 
+#, fuzzy
 msgid "Opacity"
-msgstr ""
+msgstr "अपारदर्शकता"
 
+#, fuzzy
 msgid "Opacity:"
-msgstr ""
+msgstr "अपारदर्शकता:"
 
+#, fuzzy
 msgid "Open"
-msgstr ""
+msgstr "उघडा"
 
+#, fuzzy
 msgid "Open link"
-msgstr ""
+msgstr "दुवा उघडा"
 
+#, fuzzy
 msgid "Open Recent"
-msgstr ""
+msgstr "अलीकडील उघडा"
 
 msgid "OpenType"
 msgstr ""
 
+#, fuzzy
 msgid "Open…"
-msgstr ""
+msgstr "उघडा…"
 
+#, fuzzy
 msgid "Optimized"
-msgstr ""
+msgstr "ऑप्टिमाइझ केलेले"
 
+#, fuzzy
 msgid "Options"
-msgstr ""
+msgstr "पर्याय"
 
+#, fuzzy
 msgid "Options…"
-msgstr ""
+msgstr "पर्याय…"
 
+#, fuzzy
 msgid "Orange"
-msgstr ""
+msgstr "नारिंगी"
 
+#, fuzzy
 msgid "Ordinals"
-msgstr ""
+msgstr "क्रमवाचक"
 
+#, fuzzy
 msgid "Orientation"
-msgstr ""
+msgstr "दिशा"
 
+#, fuzzy
 msgid "Orientation:"
-msgstr ""
+msgstr "दिशा:"
 
+#, fuzzy
 msgid "Original"
-msgstr ""
+msgstr "मूळ"
 
+#, fuzzy
 msgid "Other"
-msgstr ""
+msgstr "इतर"
 
+#, fuzzy
 msgid "Outer Glow…"
-msgstr ""
+msgstr "बाहेरील चमक…"
 
+#, fuzzy
 msgid "Outline"
-msgstr ""
+msgstr "बाह्यरेखा"
 
+#, fuzzy
 msgid "Output"
-msgstr ""
+msgstr "आउटपुट"
 
+#, fuzzy
 msgid "Output:"
-msgstr ""
+msgstr "आउटपुट:"
 
+#, fuzzy
 msgid "Outside"
-msgstr ""
+msgstr "बाहेर"
 
+#, fuzzy
 msgid "Oval"
-msgstr ""
+msgstr "लंबवर्तुळ"
 
+#, fuzzy
 msgid "Overlap:"
-msgstr ""
+msgstr "ओव्हरलॅप:"
 
+#, fuzzy
 msgid "Overlay"
-msgstr ""
+msgstr "ओव्हरले"
 
+#, fuzzy
 msgid "Package…"
-msgstr ""
+msgstr "पॅकेज…"
 
+#, fuzzy
 msgid "Page"
-msgstr ""
+msgstr "पान"
 
+#, fuzzy
 msgid "Page {page} of {pages}"
-msgstr ""
+msgstr "पान {page} / {pages}"
 
+#, fuzzy
 msgid "Pages"
-msgstr ""
+msgstr "पाने"
 
+#, fuzzy
 msgid "Painting"
-msgstr ""
+msgstr "चित्रकला"
 
+#, fuzzy
 msgid "Panel"
-msgstr ""
+msgstr "पॅनेल"
 
+#, fuzzy
 msgid "Panel menu"
-msgstr ""
+msgstr "पॅनेल मेनू"
 
+#, fuzzy
 msgid "Panel Options…"
-msgstr ""
+msgstr "पॅनेल पर्याय…"
 
+#, fuzzy
 msgid "Panels"
-msgstr ""
+msgstr "पॅनेल"
 
+#, fuzzy
 msgid "Paper"
-msgstr ""
+msgstr "कागद"
 
+#, fuzzy
 msgid "Paragraph"
-msgstr ""
+msgstr "परिच्छेद"
 
+#, fuzzy
 msgid "Paragraph Styles"
-msgstr ""
+msgstr "परिच्छेद शैली"
 
+#, fuzzy
 msgid "Password"
-msgstr ""
+msgstr "पासवर्ड"
 
+#, fuzzy
 msgid "Paste"
-msgstr ""
+msgstr "पेस्ट करा"
 
+#, fuzzy
 msgid "Paste Special"
-msgstr ""
+msgstr "विशेष पेस्ट"
 
+#, fuzzy
 msgid "Patchwork"
-msgstr ""
+msgstr "ठिगळकाम"
 
+#, fuzzy
 msgid "Path"
-msgstr ""
+msgstr "पाथ"
 
+#, fuzzy
 msgid "Path:"
-msgstr ""
+msgstr "मार्ग:"
 
+#, fuzzy
 msgid "Paths"
-msgstr ""
+msgstr "पाथ"
 
+#, fuzzy
 msgid "Pattern"
-msgstr ""
+msgstr "नमुना"
 
+#, fuzzy
 msgid "Pattern Type"
-msgstr ""
+msgstr "नमुन्याचा प्रकार"
 
+#, fuzzy
 msgid "Pause"
-msgstr ""
+msgstr "थोडे थांबवा"
 
+#, fuzzy
 msgid "Pen"
-msgstr ""
+msgstr "पेन"
 
+#, fuzzy
 msgid "Pen Tool"
-msgstr ""
+msgstr "पेन साधन"
 
+#, fuzzy
 msgid "Pencil"
-msgstr ""
+msgstr "पेन्सिल"
 
+#, fuzzy
 msgid "Pencil Tool"
-msgstr ""
+msgstr "पेन्सिल साधन"
 
+#, fuzzy
 msgid "Pentagon"
-msgstr ""
+msgstr "पंचकोन"
 
+#, fuzzy
 msgid "Percent"
-msgstr ""
+msgstr "टक्के"
 
+#, fuzzy
 msgid "Percentage"
-msgstr ""
+msgstr "टक्केवारी"
 
+#, fuzzy
 msgid "Performance"
-msgstr ""
+msgstr "कार्यक्षमता"
 
+#, fuzzy
 msgid "Perimeter"
-msgstr ""
+msgstr "परिमिती"
 
+#, fuzzy
 msgid "Perspective"
-msgstr ""
+msgstr "परिप्रेक्ष्य"
 
+#, fuzzy
 msgid "Photo"
-msgstr ""
+msgstr "फोटो"
 
+#, fuzzy
 msgid "Photocopy"
-msgstr ""
+msgstr "फोटोकॉपी"
 
+#, fuzzy
 msgid "Picas"
-msgstr ""
+msgstr "पायका"
 
+#, fuzzy
 msgid "Pin Light"
-msgstr ""
+msgstr "पिन लाइट"
 
+#, fuzzy
 msgid "Pink"
-msgstr ""
+msgstr "गुलाबी"
 
+#, fuzzy
 msgid "Pixel"
-msgstr ""
+msgstr "पिक्सेल"
 
+#, fuzzy
 msgid "Pixelate"
-msgstr ""
+msgstr "पिक्सेलेट करा"
 
+#, fuzzy
 msgid "Pixels"
-msgstr ""
+msgstr "पिक्सेल"
 
+#, fuzzy
 msgid "Play"
-msgstr ""
+msgstr "चालवा"
 
+#, fuzzy
 msgid "Plug-ins"
-msgstr ""
+msgstr "प्लग-इन"
 
+#, fuzzy
 msgid "Point"
-msgstr ""
+msgstr "पॉइंट"
 
+#, fuzzy
 msgid "Pointillize"
-msgstr ""
+msgstr "ठिपके-चित्र परिणाम"
 
+#, fuzzy
 msgid "Pointillize…"
-msgstr ""
+msgstr "ठिपके-चित्र परिणाम…"
 
+#, fuzzy
 msgid "Points"
-msgstr ""
+msgstr "पॉइंट"
 
+#, fuzzy
 msgid "Polygon"
-msgstr ""
+msgstr "बहुभुज"
 
+#, fuzzy
 msgid "Polygon Tool"
-msgstr ""
+msgstr "बहुभुज साधन"
 
+#, fuzzy
 msgid "Polyline"
-msgstr ""
+msgstr "बहुरेषा"
 
+#, fuzzy
 msgid "Portrait"
-msgstr ""
+msgstr "उभे"
 
+#, fuzzy
 msgid "Portuguese"
-msgstr ""
+msgstr "पोर्तुगीज"
 
+#, fuzzy
 msgid "Position"
-msgstr ""
+msgstr "स्थान"
 
+#, fuzzy
 msgid "Position:"
-msgstr ""
+msgstr "स्थान:"
 
+#, fuzzy
 msgid "Postcard"
-msgstr ""
+msgstr "पोस्टकार्ड"
 
+#, fuzzy
 msgid "Poster"
-msgstr ""
+msgstr "पोस्टर"
 
+#, fuzzy
 msgid "Poster Edges"
-msgstr ""
+msgstr "पोस्टर कडा"
 
+#, fuzzy
 msgid "Posterization"
-msgstr ""
+msgstr "पोस्टरायझेशन"
 
+#, fuzzy
 msgid "Posterize"
-msgstr ""
+msgstr "पोस्टराइझ करा"
 
+#, fuzzy
 msgid "Preferences"
-msgstr ""
+msgstr "प्राधान्ये"
 
+#, fuzzy
 msgid "Preferences…"
-msgstr ""
+msgstr "प्राधान्ये…"
 
+#, fuzzy
 msgid "Prefix"
-msgstr ""
+msgstr "उपसर्ग"
 
+#, fuzzy
 msgid "Preserve"
-msgstr ""
+msgstr "जपून ठेवा"
 
+#, fuzzy
 msgid "Preserve Luminosity"
-msgstr ""
+msgstr "तेजस्विता जपून ठेवा"
 
+#, fuzzy
 msgid "Preset"
-msgstr ""
+msgstr "प्रीसेट"
 
+#, fuzzy
 msgid "Preset Manager"
-msgstr ""
+msgstr "प्रीसेट व्यवस्थापक"
 
+#, fuzzy
 msgid "Preset:"
-msgstr ""
+msgstr "प्रीसेट:"
 
+#, fuzzy
 msgid "Presets"
-msgstr ""
+msgstr "प्रीसेट"
 
+#, fuzzy
 msgid "Presets:"
-msgstr ""
+msgstr "प्रीसेट:"
 
+#, fuzzy
 msgid "Press keys…"
-msgstr ""
+msgstr "की दाबा…"
 
+#, fuzzy
 msgid "Pressure"
-msgstr ""
+msgstr "दाब"
 
+#, fuzzy
 msgid "Preview"
-msgstr ""
+msgstr "पूर्वावलोकन"
 
+#, fuzzy
 msgid "Previous"
-msgstr ""
+msgstr "मागील"
 
+#, fuzzy
 msgid "Previous Change"
-msgstr ""
+msgstr "मागील बदल"
 
+#, fuzzy
 msgid "Previous Page"
-msgstr ""
+msgstr "मागील पान"
 
+#, fuzzy
 msgid "Previous page"
-msgstr ""
+msgstr "मागील पान"
 
+#, fuzzy
 msgid "Print"
-msgstr ""
+msgstr "मुद्रित करा"
 
+#, fuzzy
 msgid "Printer"
-msgstr ""
+msgstr "प्रिंटर"
 
+#, fuzzy
 msgid "Printer:"
-msgstr ""
+msgstr "प्रिंटर:"
 
+#, fuzzy
 msgid "Printing"
-msgstr ""
+msgstr "मुद्रण"
 
+#, fuzzy
 msgid "Print…"
-msgstr ""
+msgstr "मुद्रित करा…"
 
+#, fuzzy
 msgid "Profile"
-msgstr ""
+msgstr "प्रोफाइल"
 
+#, fuzzy
 msgid "Progressive"
-msgstr ""
+msgstr "प्रोग्रेसिव्ह"
 
+#, fuzzy
 msgid "Proof Setup"
-msgstr ""
+msgstr "प्रूफ सेटअप"
 
+#, fuzzy
 msgid "Properties"
-msgstr ""
+msgstr "गुणधर्म"
 
+#, fuzzy
 msgid "Protect"
-msgstr ""
+msgstr "संरक्षित करा"
 
 msgid "PRs"
 msgstr ""
 
+#, fuzzy
 msgid "Public Domain"
-msgstr ""
+msgstr "सार्वजनिक मालकी"
 
+#, fuzzy
 msgid "Punctuation"
-msgstr ""
+msgstr "विरामचिन्हे"
 
+#, fuzzy
 msgid "Purple"
-msgstr ""
+msgstr "जांभळा"
 
+#, fuzzy
 msgid "Pyramid"
-msgstr ""
+msgstr "पिरॅमिड"
 
+#, fuzzy
 msgid "Quality"
-msgstr ""
+msgstr "गुणवत्ता"
 
+#, fuzzy
 msgid "Quick Actions"
-msgstr ""
+msgstr "झटपट क्रिया"
 
+#, fuzzy
 msgid "Radial"
-msgstr ""
+msgstr "त्रिज्यीय"
 
+#, fuzzy
 msgid "Radial Blur"
-msgstr ""
+msgstr "त्रिज्यीय धूसरता"
 
+#, fuzzy
 msgid "Radial Blur…"
-msgstr ""
+msgstr "त्रिज्यीय धूसरता…"
 
+#, fuzzy
 msgid "Radial Gradient"
-msgstr ""
+msgstr "त्रिज्यीय ग्रेडियंट"
 
+#, fuzzy
 msgid "Radius"
-msgstr ""
+msgstr "त्रिज्या"
 
+#, fuzzy
 msgid "Radius:"
-msgstr ""
+msgstr "त्रिज्या:"
 
+#, fuzzy
 msgid "Random"
-msgstr ""
+msgstr "यादृच्छिक"
 
+#, fuzzy
 msgid "Range"
-msgstr ""
+msgstr "श्रेणी"
 
+#, fuzzy
 msgid "Range:"
-msgstr ""
+msgstr "श्रेणी:"
 
+#, fuzzy
 msgid "Rasterize"
-msgstr ""
+msgstr "रास्टराइझ करा"
 
+#, fuzzy
 msgid "Ratio"
-msgstr ""
+msgstr "गुणोत्तर"
 
+#, fuzzy
 msgid "Rays"
-msgstr ""
+msgstr "किरणे"
 
+#, fuzzy
 msgid "Ready"
-msgstr ""
+msgstr "तयार"
 
+#, fuzzy
 msgid "Real name"
-msgstr ""
+msgstr "खरे नाव"
 
+#, fuzzy
 msgid "Recent"
-msgstr ""
+msgstr "अलीकडील"
 
+#, fuzzy
 msgid "Recent Colors"
-msgstr ""
+msgstr "अलीकडील रंग"
 
+#, fuzzy
 msgid "Recent Files"
-msgstr ""
+msgstr "अलीकडील फाइल"
 
+#, fuzzy
 msgid "Recover"
-msgstr ""
+msgstr "परत मिळवा"
 
+#, fuzzy
 msgid "Rectangle"
-msgstr ""
+msgstr "आयत"
 
+#, fuzzy
 msgid "Rectangle Tool"
-msgstr ""
+msgstr "आयत साधन"
 
+#, fuzzy
 msgid "Rectangular"
-msgstr ""
+msgstr "आयताकृती"
 
+#, fuzzy
 msgid "Red"
-msgstr ""
+msgstr "लाल"
 
+#, fuzzy
 msgid "Redo"
-msgstr ""
+msgstr "पुन्हा करा"
 
+#, fuzzy
 msgid "Reduce Noise"
-msgstr ""
+msgstr "नॉइज कमी करा"
 
+#, fuzzy
 msgid "Refine"
-msgstr ""
+msgstr "अधिक सुधारा"
 
+#, fuzzy
 msgid "Reflected"
-msgstr ""
+msgstr "परावर्तित"
 
+#, fuzzy
 msgid "Refresh"
-msgstr ""
+msgstr "रीफ्रेश करा"
 
+#, fuzzy
 msgid "Regular"
-msgstr ""
+msgstr "नेहमीचे"
 
+#, fuzzy
 msgid "Relative"
-msgstr ""
+msgstr "सापेक्ष"
 
+#, fuzzy
 msgid "Relative Colorimetric"
-msgstr ""
+msgstr "सापेक्ष कलरिमेट्रिक"
 
+#, fuzzy
 msgid "Relaxed"
-msgstr ""
+msgstr "सैलसर"
 
+#, fuzzy
 msgid "Relief"
-msgstr ""
+msgstr "उठाव"
 
+#, fuzzy
 msgid "Reload"
-msgstr ""
+msgstr "पुन्हा लोड करा"
 
+#, fuzzy
 msgid "Remove"
-msgstr ""
+msgstr "काढा"
 
+#, fuzzy
 msgid "Remove Background"
-msgstr ""
+msgstr "पार्श्वभूमी काढा"
 
+#, fuzzy
 msgid "Remove from favorites"
-msgstr ""
+msgstr "आवडत्यांमधून काढा"
 
+#, fuzzy
 msgid "Rename"
-msgstr ""
+msgstr "नाव बदला"
 
+#, fuzzy
 msgid "Rename Group…"
-msgstr ""
+msgstr "गटाचे नाव बदला…"
 
+#, fuzzy
 msgid "Rename Style"
-msgstr ""
+msgstr "शैलीचे नाव बदला"
 
+#, fuzzy
 msgid "Rename…"
-msgstr ""
+msgstr "नाव बदला…"
 
+#, fuzzy
 msgid "Repeat"
-msgstr ""
+msgstr "पुनरावृत्ती करा"
 
+#, fuzzy
 msgid "Replace"
-msgstr ""
+msgstr "बदलून टाका"
 
+#, fuzzy
 msgid "Replace:"
-msgstr ""
+msgstr "बदलून टाका:"
 
+#, fuzzy
 msgid "Reply"
-msgstr ""
+msgstr "उत्तर द्या"
 
+#, fuzzy
 msgid "Report"
-msgstr ""
+msgstr "अहवाल"
 
+#, fuzzy
 msgid "Report an Issue…"
-msgstr ""
+msgstr "समस्या कळवा…"
 
+#, fuzzy
 msgid "Reselect"
-msgstr ""
+msgstr "पुन्हा निवडा"
 
+#, fuzzy
 msgid "Reset"
-msgstr ""
+msgstr "रीसेट करा"
 
+#, fuzzy
 msgid "Reset Preferences"
-msgstr ""
+msgstr "प्राधान्ये रीसेट करा"
 
+#, fuzzy
 msgid "Reset…"
-msgstr ""
+msgstr "रीसेट करा…"
 
+#, fuzzy
 msgid "Resize panel window"
-msgstr ""
+msgstr "पॅनेल विंडोचा आकार बदला"
 
+#, fuzzy
 msgid "Resize panels"
-msgstr ""
+msgstr "पॅनेलचा आकार बदला"
 
+#, fuzzy
 msgid "Resolution"
-msgstr ""
+msgstr "रिझोल्यूशन"
 
+#, fuzzy
 msgid "Resolution:"
-msgstr ""
+msgstr "रिझोल्यूशन:"
 
+#, fuzzy
 msgid "Restore"
-msgstr ""
+msgstr "पुनर्संचयित करा"
 
+#, fuzzy
 msgid "Result"
-msgstr ""
+msgstr "निकाल"
 
+#, fuzzy
 msgid "Resume"
-msgstr ""
+msgstr "पुन्हा सुरू करा"
 
+#, fuzzy
 msgid "Reveal in Finder"
-msgstr ""
+msgstr "Finder मध्ये दाखवा"
 
+#, fuzzy
 msgid "Reverse"
-msgstr ""
+msgstr "उलट करा"
 
+#, fuzzy
 msgid "Reverse the order"
-msgstr ""
+msgstr "क्रम उलट करा"
 
+#, fuzzy
 msgid "Revert"
-msgstr ""
+msgstr "मूळ स्थितीत आणा"
 
+#, fuzzy
 msgid "Review"
-msgstr ""
+msgstr "पुनरावलोकन"
 
 msgid "RGB"
 msgstr ""
 
+#, fuzzy
 msgid "RGB Color"
-msgstr ""
+msgstr "RGB रंग"
 
 msgid "RGB:"
 msgstr ""
 
+#, fuzzy
 msgid "Right"
-msgstr ""
+msgstr "उजवीकडे"
 
+#, fuzzy
 msgid "Right Diagonal"
-msgstr ""
+msgstr "उजवी कर्णरेषा"
 
+#, fuzzy
 msgid "Right:"
-msgstr ""
+msgstr "उजवीकडे:"
 
+#, fuzzy
 msgid "Rotate"
-msgstr ""
+msgstr "फिरवा"
 
+#, fuzzy
 msgid "Rotate:"
-msgstr ""
+msgstr "फिरवा:"
 
+#, fuzzy
 msgid "Rotation"
-msgstr ""
+msgstr "परिभ्रमण"
 
+#, fuzzy
 msgid "Rotation:"
-msgstr ""
+msgstr "परिभ्रमण:"
 
+#, fuzzy
 msgid "Rounded Rectangle"
-msgstr ""
+msgstr "गोलाकार कोपऱ्यांचा आयत"
 
+#, fuzzy
 msgid "Roundness"
-msgstr ""
+msgstr "गोलाई"
 
+#, fuzzy
 msgid "Roundness:"
-msgstr ""
+msgstr "गोलाई:"
 
+#, fuzzy
 msgid "Rows"
-msgstr ""
+msgstr "ओळी"
 
+#, fuzzy
 msgid "Ruler"
-msgstr ""
+msgstr "मोजपट्टी"
 
+#, fuzzy
 msgid "Rulers"
-msgstr ""
+msgstr "मोजपट्ट्या"
 
+#, fuzzy
 msgid "Rulers & Grids"
-msgstr ""
+msgstr "मोजपट्ट्या आणि ग्रिड"
 
+#, fuzzy
 msgid "Russian"
-msgstr ""
+msgstr "रशियन"
 
+#, fuzzy
 msgid "Sample Size"
-msgstr ""
+msgstr "नमुन्याचा आकार"
 
+#, fuzzy
 msgid "Sandstone"
-msgstr ""
+msgstr "वालुकाश्म"
 
+#, fuzzy
 msgid "Saturation"
-msgstr ""
+msgstr "संपृक्तता"
 
+#, fuzzy
 msgid "Save"
-msgstr ""
+msgstr "जतन करा"
 
+#, fuzzy
 msgid "Save a Copy"
-msgstr ""
+msgstr "प्रत जतन करा"
 
+#, fuzzy
 msgid "Save a Copy…"
-msgstr ""
+msgstr "प्रत जतन करा…"
 
+#, fuzzy
 msgid "Save As"
-msgstr ""
+msgstr "म्हणून जतन करा"
 
+#, fuzzy
 msgid "Save as PDF"
-msgstr ""
+msgstr "PDF म्हणून जतन करा"
 
+#, fuzzy
 msgid "Save as Template"
-msgstr ""
+msgstr "टेम्पलेट म्हणून जतन करा"
 
+#, fuzzy
 msgid "Save as Template…"
-msgstr ""
+msgstr "टेम्पलेट म्हणून जतन करा…"
 
+#, fuzzy
 msgid "Save As…"
-msgstr ""
+msgstr "म्हणून जतन करा…"
 
+#, fuzzy
 msgid "Save Preset…"
-msgstr ""
+msgstr "प्रीसेट जतन करा…"
 
+#, fuzzy
 msgid "Save Selection"
-msgstr ""
+msgstr "निवड जतन करा"
 
+#, fuzzy
 msgid "Save Selection…"
-msgstr ""
+msgstr "निवड जतन करा…"
 
+#, fuzzy
 msgid "Saved"
-msgstr ""
+msgstr "जतन केले"
 
+#, fuzzy
 msgid "Save…"
-msgstr ""
+msgstr "जतन करा…"
 
+#, fuzzy
 msgid "Scale"
-msgstr ""
+msgstr "प्रमाण"
 
+#, fuzzy
 msgid "Scale:"
-msgstr ""
+msgstr "प्रमाण:"
 
+#, fuzzy
 msgid "Scaling"
-msgstr ""
+msgstr "प्रमाणबदल"
 
+#, fuzzy
 msgid "Scratch Disks"
-msgstr ""
+msgstr "स्क्रॅच डिस्क"
 
+#, fuzzy
 msgid "Scratch Disks…"
-msgstr ""
+msgstr "स्क्रॅच डिस्क…"
 
+#, fuzzy
 msgid "Screen"
-msgstr ""
+msgstr "स्क्रीन"
 
+#, fuzzy
 msgid "Screen Mode"
-msgstr ""
+msgstr "स्क्रीन मोड"
 
+#, fuzzy
 msgid "Scripts"
-msgstr ""
+msgstr "स्क्रिप्ट"
 
+#, fuzzy
 msgid "Search"
-msgstr ""
+msgstr "शोधा"
 
+#, fuzzy
 msgid "Security"
-msgstr ""
+msgstr "सुरक्षा"
 
+#, fuzzy
 msgid "Segments"
-msgstr ""
+msgstr "खंड"
 
+#, fuzzy
 msgid "Select"
-msgstr ""
+msgstr "निवडा"
 
+#, fuzzy
 msgid "Select All"
-msgstr ""
+msgstr "सर्व निवडा"
 
+#, fuzzy
 msgid "Select Objects"
-msgstr ""
+msgstr "ऑब्जेक्ट निवडा"
 
+#, fuzzy
 msgid "Select:"
-msgstr ""
+msgstr "निवडा:"
 
+#, fuzzy
 msgid "Selected pages"
-msgstr ""
+msgstr "निवडलेली पाने"
 
+#, fuzzy
 msgid "Selection"
-msgstr ""
+msgstr "निवड"
 
+#, fuzzy
 msgid "Selection Tool"
-msgstr ""
+msgstr "निवड साधन"
 
+#, fuzzy
 msgid "Selective"
-msgstr ""
+msgstr "निवडक"
 
+#, fuzzy
 msgid "Send Backward"
-msgstr ""
+msgstr "मागे पाठवा"
 
+#, fuzzy
 msgid "Send to Back"
-msgstr ""
+msgstr "सर्वांत मागे पाठवा"
 
+#, fuzzy
 msgid "Sensitivity"
-msgstr ""
+msgstr "संवेदनशीलता"
 
+#, fuzzy
 msgid "Sent to {printer}"
-msgstr ""
+msgstr "{printer} कडे पाठवले"
 
+#, fuzzy
 msgid "Services"
-msgstr ""
+msgstr "सेवा"
 
+#, fuzzy
 msgid "Set"
-msgstr ""
+msgstr "सेट करा"
 
+#, fuzzy
 msgid "Set as Default"
-msgstr ""
+msgstr "डीफॉल्ट म्हणून सेट करा"
 
+#, fuzzy
 msgid "Set:"
-msgstr ""
+msgstr "संच:"
 
+#, fuzzy
 msgid "Settings"
-msgstr ""
+msgstr "सेटिंग्ज"
 
+#, fuzzy
 msgid "Settings:"
-msgstr ""
+msgstr "सेटिंग्ज:"
 
+#, fuzzy
 msgid "Settings…"
-msgstr ""
+msgstr "सेटिंग्ज…"
 
+#, fuzzy
 msgid "Shadow"
-msgstr ""
+msgstr "सावली"
 
+#, fuzzy
 msgid "Shadows"
-msgstr ""
+msgstr "सावली"
 
+#, fuzzy
 msgid "Shape"
-msgstr ""
+msgstr "आकृती"
 
+#, fuzzy
 msgid "Shape Effects"
-msgstr ""
+msgstr "आकृती परिणाम"
 
+#, fuzzy
 msgid "Shape:"
-msgstr ""
+msgstr "आकृती:"
 
+#, fuzzy
 msgid "Shapes"
-msgstr ""
+msgstr "आकृत्या"
 
+#, fuzzy
 msgid "Share"
-msgstr ""
+msgstr "शेअर करा"
 
+#, fuzzy
 msgid "Sharpen"
-msgstr ""
+msgstr "रेखीव करा"
 
+#, fuzzy
 msgid "Sharpness"
-msgstr ""
+msgstr "रेखीवपणा"
 
 msgid "Shift"
 msgstr ""
 
+#, fuzzy
 msgid "Short Lines"
-msgstr ""
+msgstr "लहान रेषा"
 
+#, fuzzy
 msgid "Short Strokes"
-msgstr ""
+msgstr "लहान फटकारे"
 
+#, fuzzy
 msgid "Shortcut"
-msgstr ""
+msgstr "शॉर्टकट"
 
+#, fuzzy
 msgid "Shortcuts"
-msgstr ""
+msgstr "शॉर्टकट"
 
+#, fuzzy
 msgid "Show"
-msgstr ""
+msgstr "दाखवा"
 
+#, fuzzy
 msgid "Show All"
-msgstr ""
+msgstr "सर्व दाखवा"
 
+#, fuzzy
 msgid "Show Grid"
-msgstr ""
+msgstr "ग्रिड दाखवा"
 
+#, fuzzy
 msgid "Show Guides"
-msgstr ""
+msgstr "मार्गदर्शक रेषा दाखवा"
 
+#, fuzzy
 msgid "Show in Folder"
-msgstr ""
+msgstr "फोल्डरमध्ये दाखवा"
 
+#, fuzzy
 msgid "Show Mask"
-msgstr ""
+msgstr "मास्क दाखवा"
 
+#, fuzzy
 msgid "Show Mesh"
-msgstr ""
+msgstr "जाळी दाखवा"
 
+#, fuzzy
 msgid "Show Rulers"
-msgstr ""
+msgstr "मोजपट्ट्या दाखवा"
 
+#, fuzzy
 msgid "Show rulers"
-msgstr ""
+msgstr "मोजपट्ट्या दाखवा"
 
+#, fuzzy
 msgid "Show Tool Tips"
-msgstr ""
+msgstr "साधन सूचना दाखवा"
 
+#, fuzzy
 msgid "Show:"
-msgstr ""
+msgstr "दाखवा:"
 
+#, fuzzy
 msgid "Sides:"
-msgstr ""
+msgstr "बाजू:"
 
+#, fuzzy
 msgid "Simplify"
-msgstr ""
+msgstr "सोपे करा"
 
+#, fuzzy
 msgid "Size"
-msgstr ""
+msgstr "आकार"
 
+#, fuzzy
 msgid "Size:"
-msgstr ""
+msgstr "आकार:"
 
+#, fuzzy
 msgid "Sketch"
-msgstr ""
+msgstr "कच्चे रेखाचित्र"
 
+#, fuzzy
 msgid "Skew"
-msgstr ""
+msgstr "तिरके करा"
 
+#, fuzzy
 msgid "Slice"
-msgstr ""
+msgstr "स्लाइस"
 
+#, fuzzy
 msgid "Slice Options"
-msgstr ""
+msgstr "स्लाइस पर्याय"
 
+#, fuzzy
 msgid "Slice Options…"
-msgstr ""
+msgstr "स्लाइस पर्याय…"
 
+#, fuzzy
 msgid "Slice Tool"
-msgstr ""
+msgstr "स्लाइस साधन"
 
+#, fuzzy
 msgid "Slices"
-msgstr ""
+msgstr "स्लाइस"
 
+#, fuzzy
 msgid "Small"
-msgstr ""
+msgstr "लहान"
 
+#, fuzzy
 msgid "Small Caps"
-msgstr ""
+msgstr "लहान कॅपिटल अक्षरे"
 
+#, fuzzy
 msgid "Smart Blur"
-msgstr ""
+msgstr "स्मार्ट धूसरता"
 
+#, fuzzy
 msgid "Smart Blur…"
-msgstr ""
+msgstr "स्मार्ट धूसरता…"
 
+#, fuzzy
 msgid "Smart Guides"
-msgstr ""
+msgstr "स्मार्ट मार्गदर्शक रेषा"
 
+#, fuzzy
 msgid "Smart quotes"
-msgstr ""
+msgstr "स्मार्ट अवतरणचिन्हे"
 
+#, fuzzy
 msgid "Smoothness"
-msgstr ""
+msgstr "गुळगुळीतपणा"
 
+#, fuzzy
 msgid "Snap to Grid"
-msgstr ""
+msgstr "ग्रिडला जुळवा"
 
+#, fuzzy
 msgid "Soft"
-msgstr ""
+msgstr "मऊ"
 
+#, fuzzy
 msgid "Soft Light"
-msgstr ""
+msgstr "मऊ प्रकाश"
 
+#, fuzzy
 msgid "Soften"
-msgstr ""
+msgstr "मऊ करा"
 
+#, fuzzy
 msgid "Softness"
-msgstr ""
+msgstr "मऊपणा"
 
+#, fuzzy
 msgid "Solarize"
-msgstr ""
+msgstr "सोलराइझ करा"
 
+#, fuzzy
 msgid "Sort"
-msgstr ""
+msgstr "क्रमवारी लावा"
 
+#, fuzzy
 msgid "Sort by"
-msgstr ""
+msgstr "यानुसार क्रमवारी"
 
+#, fuzzy
 msgid "Source"
-msgstr ""
+msgstr "स्रोत"
 
+#, fuzzy
 msgid "Source code on GitHub"
-msgstr ""
+msgstr "GitHub वरील सोर्स कोड"
 
+#, fuzzy
 msgid "Spaces"
-msgstr ""
+msgstr "रिक्त जागा"
 
+#, fuzzy
 msgid "Spacing"
-msgstr ""
+msgstr "अंतर"
 
+#, fuzzy
 msgid "Spacing:"
-msgstr ""
+msgstr "अंतर:"
 
+#, fuzzy
 msgid "Spanish"
-msgstr ""
+msgstr "स्पॅनिश"
 
+#, fuzzy
 msgid "Spatter"
-msgstr ""
+msgstr "शिंतोडे"
 
+#, fuzzy
 msgid "Special"
-msgstr ""
+msgstr "विशेष"
 
+#, fuzzy
 msgid "Speckle"
-msgstr ""
+msgstr "बारीक ठिपक्यांची नक्षी"
 
+#, fuzzy
 msgid "Speed"
-msgstr ""
+msgstr "वेग"
 
+#, fuzzy
 msgid "Spelling"
-msgstr ""
+msgstr "शुद्धलेखन"
 
+#, fuzzy
 msgid "Spherize"
-msgstr ""
+msgstr "गोलाकार करा"
 
+#, fuzzy
 msgid "Split"
-msgstr ""
+msgstr "विभाजित करा"
 
+#, fuzzy
 msgid "Spot Color"
-msgstr ""
+msgstr "स्पॉट रंग"
 
+#, fuzzy
 msgid "Spray Radius"
-msgstr ""
+msgstr "फवाऱ्याची त्रिज्या"
 
+#, fuzzy
 msgid "Square"
-msgstr ""
+msgstr "चौरस"
 
+#, fuzzy
 msgid "Square Size"
-msgstr ""
+msgstr "चौरसाचा आकार"
 
 msgid "sRGB IEC61966-2.1"
 msgstr ""
 
+#, fuzzy
 msgid "Stacked"
-msgstr ""
+msgstr "रचित"
 
+#, fuzzy
 msgid "Stained Glass"
-msgstr ""
+msgstr "रंगीत काच"
 
+#, fuzzy
 msgid "Stamp"
-msgstr ""
+msgstr "शिक्का"
 
+#, fuzzy
 msgid "Standard"
-msgstr ""
+msgstr "प्रमाणित"
 
+#, fuzzy
 msgid "Standard Ligatures"
-msgstr ""
+msgstr "प्रमाणित जोडाक्षरे"
 
+#, fuzzy
 msgid "Star"
-msgstr ""
+msgstr "तारा"
 
+#, fuzzy
 msgid "Start at:"
-msgstr ""
+msgstr "येथून सुरू करा:"
 
+#, fuzzy
 msgid "Statistics"
-msgstr ""
+msgstr "आकडेवारी"
 
+#, fuzzy
 msgid "Status"
-msgstr ""
+msgstr "स्थिती"
 
+#, fuzzy
 msgid "Status Bar"
-msgstr ""
+msgstr "स्थिती पट्टी"
 
+#, fuzzy
 msgid "Stippled"
-msgstr ""
+msgstr "ठिपकेदार"
 
+#, fuzzy
 msgid "Stop"
-msgstr ""
+msgstr "थांबवा"
 
+#, fuzzy
 msgid "Strength"
-msgstr ""
+msgstr "प्रबलता"
 
+#, fuzzy
 msgid "Stretch"
-msgstr ""
+msgstr "ताणा"
 
+#, fuzzy
 msgid "Strikethrough"
-msgstr ""
+msgstr "खोडरेषा"
 
+#, fuzzy
 msgid "Stroke"
-msgstr ""
+msgstr "रेघ"
 
+#, fuzzy
 msgid "Stroke Color"
-msgstr ""
+msgstr "रेघेचा रंग"
 
+#, fuzzy
 msgid "Stroke Length"
-msgstr ""
+msgstr "फटकाऱ्याची लांबी"
 
+#, fuzzy
 msgid "Stroke Options"
-msgstr ""
+msgstr "रेघ पर्याय"
 
+#, fuzzy
 msgid "Stroke:"
-msgstr ""
+msgstr "रेघ:"
 
+#, fuzzy
 msgid "Studio"
-msgstr ""
+msgstr "स्टुडिओ"
 
+#, fuzzy
 msgid "Style"
-msgstr ""
+msgstr "शैली"
 
+#, fuzzy
 msgid "Style:"
-msgstr ""
+msgstr "शैली:"
 
+#, fuzzy
 msgid "Styles"
-msgstr ""
+msgstr "शैली"
 
+#, fuzzy
 msgid "Stylize"
-msgstr ""
+msgstr "शैलीबद्ध करा"
 
+#, fuzzy
 msgid "Subdivisions"
-msgstr ""
+msgstr "उपविभाग"
 
+#, fuzzy
 msgid "Subject"
-msgstr ""
+msgstr "विषय"
 
+#, fuzzy
 msgid "Subscript"
-msgstr ""
+msgstr "सबस्क्रिप्ट"
 
+#, fuzzy
 msgid "Subset"
-msgstr ""
+msgstr "उपसंच"
 
+#, fuzzy
 msgid "Subtitle"
-msgstr ""
+msgstr "उपशीर्षक"
 
+#, fuzzy
 msgid "Subtract"
-msgstr ""
+msgstr "वजाबाकी करा"
 
+#, fuzzy
 msgid "Sumi-e"
-msgstr ""
+msgstr "सुमी-ए"
 
+#, fuzzy
 msgid "Summary"
-msgstr ""
+msgstr "सारांश"
 
+#, fuzzy
 msgid "Superscript"
-msgstr ""
+msgstr "सुपरस्क्रिप्ट"
 
+#, fuzzy
 msgid "Swatches"
-msgstr ""
+msgstr "स्वॉच"
 
+#, fuzzy
 msgid "Symbol"
-msgstr ""
+msgstr "चिन्ह"
 
+#, fuzzy
 msgid "Symbols"
-msgstr ""
+msgstr "चिन्हे"
 
+#, fuzzy
 msgid "Sync with system"
-msgstr ""
+msgstr "सिस्टमनुसार ठेवा"
 
+#, fuzzy
 msgid "System"
-msgstr ""
+msgstr "सिस्टम"
 
+#, fuzzy
 msgid "Tab"
-msgstr ""
+msgstr "टॅब"
 
+#, fuzzy
 msgid "Table"
-msgstr ""
+msgstr "सारणी"
 
+#, fuzzy
 msgid "Table style"
-msgstr ""
+msgstr "सारणी शैली"
 
+#, fuzzy
 msgid "Tables"
-msgstr ""
+msgstr "सारण्या"
 
+#, fuzzy
 msgid "Tabloid"
-msgstr ""
+msgstr "टॅब्लॉइड"
 
+#, fuzzy
 msgid "Tabs"
-msgstr ""
+msgstr "टॅब"
 
+#, fuzzy
 msgid "Taper"
-msgstr ""
+msgstr "निमुळते करा"
 
+#, fuzzy
 msgid "Target"
-msgstr ""
+msgstr "लक्ष्य"
 
+#, fuzzy
 msgid "Target:"
-msgstr ""
+msgstr "लक्ष्य:"
 
+#, fuzzy
 msgid "Temperature"
-msgstr ""
+msgstr "तापमान"
 
+#, fuzzy
 msgid "Templates"
-msgstr ""
+msgstr "टेम्पलेट"
 
+#, fuzzy
 msgid "Text"
-msgstr ""
+msgstr "मजकूर"
 
+#, fuzzy
 msgid "Text color"
-msgstr ""
+msgstr "मजकुराचा रंग"
 
+#, fuzzy
 msgid "Text:"
-msgstr ""
+msgstr "मजकूर:"
 
+#, fuzzy
 msgid "Texture"
-msgstr ""
+msgstr "पोत"
 
+#, fuzzy
 msgid "The passwords don't match."
-msgstr ""
+msgstr "पासवर्ड जुळत नाहीत."
 
+#, fuzzy
 msgid "Theme"
-msgstr ""
+msgstr "थीम"
 
+#, fuzzy
 msgid "Thickness"
-msgstr ""
+msgstr "जाडी"
 
+#, fuzzy
 msgid "This document has no bookmarks."
-msgstr ""
+msgstr "या दस्तऐवजात कोणतेही बुकमार्क नाहीत."
 
+#, fuzzy
 msgid "Threshold"
-msgstr ""
+msgstr "उंबरठा मूल्य"
 
+#, fuzzy
 msgid "Thumbnails"
-msgstr ""
+msgstr "लघुप्रतिमा"
 
+#, fuzzy
 msgid "Tile"
-msgstr ""
+msgstr "टाइल"
 
+#, fuzzy
 msgid "Tile Size"
-msgstr ""
+msgstr "टाइलचा आकार"
 
+#, fuzzy
 msgid "Tilt"
-msgstr ""
+msgstr "कल"
 
+#, fuzzy
 msgid "Time"
-msgstr ""
+msgstr "वेळ"
 
+#, fuzzy
 msgid "Timecode"
-msgstr ""
+msgstr "टाइमकोड"
 
+#, fuzzy
 msgid "Timeline"
-msgstr ""
+msgstr "कालरेषा"
 
+#, fuzzy
 msgid "Tint"
-msgstr ""
+msgstr "फिकट छटा"
 
+#, fuzzy
 msgid "Tint Color"
-msgstr ""
+msgstr "छटेचा रंग"
 
+#, fuzzy
 msgid "Title"
-msgstr ""
+msgstr "शीर्षक"
 
+#, fuzzy
 msgid "To"
-msgstr ""
+msgstr "पर्यंत"
 
+#, fuzzy
 msgid "Tolerance"
-msgstr ""
+msgstr "सहनसीमा"
 
+#, fuzzy
 msgid "Tolerance:"
-msgstr ""
+msgstr "सहनसीमा:"
 
+#, fuzzy
 msgid "Tool"
-msgstr ""
+msgstr "साधन"
 
+#, fuzzy
 msgid "Toolbars"
-msgstr ""
+msgstr "टूलबार"
 
+#, fuzzy
 msgid "Tools"
-msgstr ""
+msgstr "साधने"
 
+#, fuzzy
 msgid "Top"
-msgstr ""
+msgstr "वर"
 
+#, fuzzy
 msgid "Top Left"
-msgstr ""
+msgstr "वर डावीकडे"
 
+#, fuzzy
 msgid "Top Right"
-msgstr ""
+msgstr "वर उजवीकडे"
 
+#, fuzzy
 msgid "Top:"
-msgstr ""
+msgstr "वर:"
 
+#, fuzzy
 msgid "Total"
-msgstr ""
+msgstr "एकूण"
 
+#, fuzzy
 msgid "Total:"
-msgstr ""
+msgstr "एकूण:"
 
+#, fuzzy
 msgid "Tracking"
-msgstr ""
+msgstr "ट्रॅकिंग"
 
+#, fuzzy
 msgid "Transform"
-msgstr ""
+msgstr "रूपांतरण"
 
+#, fuzzy
 msgid "Translate"
-msgstr ""
+msgstr "भाषांतर करा"
 
+#, fuzzy
 msgid "Transparency"
-msgstr ""
+msgstr "पारदर्शकता"
 
+#, fuzzy
 msgid "Transparent"
-msgstr ""
+msgstr "पारदर्शक"
 
+#, fuzzy
 msgid "Trap…"
-msgstr ""
+msgstr "ट्रॅप…"
 
+#, fuzzy
 msgid "Triangle"
-msgstr ""
+msgstr "त्रिकोण"
 
+#, fuzzy
 msgid "Turbulent"
-msgstr ""
+msgstr "खळबळयुक्त"
 
+#, fuzzy
 msgid "Twirl"
-msgstr ""
+msgstr "भोवरा"
 
+#, fuzzy
 msgid "Twist"
-msgstr ""
+msgstr "पिळा"
 
+#, fuzzy
 msgid "Type"
-msgstr ""
+msgstr "प्रकार"
 
+#, fuzzy
 msgid "Type Tool"
-msgstr ""
+msgstr "मजकूर साधन"
 
+#, fuzzy
 msgid "Type:"
-msgstr ""
+msgstr "प्रकार:"
 
+#, fuzzy
 msgid "Typewriter"
-msgstr ""
+msgstr "टाइपरायटर"
 
+#, fuzzy
 msgid "Type…"
-msgstr ""
+msgstr "मजकूर…"
 
+#, fuzzy
 msgid "Typing"
-msgstr ""
+msgstr "टायपिंग"
 
+#, fuzzy
 msgid "Underline"
-msgstr ""
+msgstr "अधोरेखित"
 
+#, fuzzy
 msgid "Undo"
-msgstr ""
+msgstr "पूर्ववत करा"
 
+#, fuzzy
 msgid "Undo {action}"
-msgstr ""
+msgstr "{action} पूर्ववत करा"
 
+#, fuzzy
 msgid "Ungroup"
-msgstr ""
+msgstr "गट रद्द करा"
 
+#, fuzzy
 msgid "Uniform"
-msgstr ""
+msgstr "एकसमान"
 
+#, fuzzy
 msgid "Union"
-msgstr ""
+msgstr "संयोग"
 
+#, fuzzy
 msgid "Units"
-msgstr ""
+msgstr "एकके"
 
+#, fuzzy
 msgid "Unknown"
-msgstr ""
+msgstr "अज्ञात"
 
+#, fuzzy
 msgid "Unlock"
-msgstr ""
+msgstr "अनलॉक करा"
 
+#, fuzzy
 msgid "Unsaved changes"
-msgstr ""
+msgstr "जतन न केलेले बदल"
 
+#, fuzzy
 msgid "Unsharp Mask"
-msgstr ""
+msgstr "अनशार्प मास्क"
 
+#, fuzzy
 msgid "Untitled"
-msgstr ""
+msgstr "शीर्षकहीन"
 
+#, fuzzy
 msgid "Up"
-msgstr ""
+msgstr "वर"
 
+#, fuzzy
 msgid "Update"
-msgstr ""
+msgstr "अपडेट करा"
 
+#, fuzzy
 msgid "Updates"
-msgstr ""
+msgstr "अपडेट"
 
+#, fuzzy
 msgid "UPPERCASE"
-msgstr ""
+msgstr "कॅपिटल अक्षरे"
 
+#, fuzzy
 msgid "Use Default"
-msgstr ""
+msgstr "डीफॉल्ट वापरा"
 
+#, fuzzy
 msgid "User"
-msgstr ""
+msgstr "वापरकर्ता"
 
+#, fuzzy
 msgid "Username"
-msgstr ""
+msgstr "वापरकर्ता नाव"
 
+#, fuzzy
 msgid "Value"
-msgstr ""
+msgstr "मूल्य"
 
+#, fuzzy
 msgid "Value:"
-msgstr ""
+msgstr "मूल्य:"
 
+#, fuzzy
 msgid "Variables"
-msgstr ""
+msgstr "चल"
 
+#, fuzzy
 msgid "Version"
-msgstr ""
+msgstr "आवृत्ती"
 
+#, fuzzy
 msgid "Version {version}"
-msgstr ""
+msgstr "आवृत्ती {version}"
 
+#, fuzzy
 msgid "Vertical"
-msgstr ""
+msgstr "उभे"
 
+#, fuzzy
 msgid "Vertical Alignment"
-msgstr ""
+msgstr "उभे संरेखन"
 
+#, fuzzy
 msgid "Vertical Type Tool"
-msgstr ""
+msgstr "उभा मजकूर साधन"
 
+#, fuzzy
 msgid "Vertically"
-msgstr ""
+msgstr "उभ्या दिशेने"
 
+#, fuzzy
 msgid "Very High"
-msgstr ""
+msgstr "अत्युच्च"
 
+#, fuzzy
 msgid "Vibrance"
-msgstr ""
+msgstr "रंगांचा जिवंतपणा"
 
+#, fuzzy
 msgid "Video"
-msgstr ""
+msgstr "व्हिडिओ"
 
+#, fuzzy
 msgid "View"
-msgstr ""
+msgstr "दृश्य"
 
+#, fuzzy
 msgid "Violet"
-msgstr ""
+msgstr "जांभळट निळा"
 
+#, fuzzy
 msgid "Visibility"
-msgstr ""
+msgstr "दृश्यमानता"
 
+#, fuzzy
 msgid "Vivid Light"
-msgstr ""
+msgstr "प्रखर प्रकाश"
 
+#, fuzzy
 msgid "Voice"
-msgstr ""
+msgstr "आवाज"
 
+#, fuzzy
 msgid "W:"
-msgstr ""
+msgstr "रुं:"
 
+#, fuzzy
 msgid "Warning"
-msgstr ""
+msgstr "इशारा"
 
+#, fuzzy
 msgid "Warnings"
-msgstr ""
+msgstr "इशारे"
 
+#, fuzzy
 msgid "Warp"
-msgstr ""
+msgstr "वळवा"
 
+#, fuzzy
 msgid "Watermark"
-msgstr ""
+msgstr "जलचिन्ह"
 
+#, fuzzy
 msgid "Wave"
-msgstr ""
+msgstr "लहर"
 
+#, fuzzy
 msgid "Wave…"
-msgstr ""
+msgstr "लहर…"
 
+#, fuzzy
 msgid "Web"
-msgstr ""
+msgstr "वेब"
 
+#, fuzzy
 msgid "Website"
-msgstr ""
+msgstr "वेबसाइट"
 
+#, fuzzy
 msgid "Weight"
-msgstr ""
+msgstr "जाडी"
 
+#, fuzzy
 msgid "Wet"
-msgstr ""
+msgstr "ओले"
 
+#, fuzzy
 msgid "White"
-msgstr ""
+msgstr "पांढरा"
 
+#, fuzzy
 msgid "White Intensity"
-msgstr ""
+msgstr "पांढऱ्या रंगाची तीव्रता"
 
+#, fuzzy
 msgid "White Is High"
-msgstr ""
+msgstr "पांढरा म्हणजे उच्च"
 
+#, fuzzy
 msgid "Whites"
-msgstr ""
+msgstr "उजळ पांढरे भाग"
 
+#, fuzzy
 msgid "Width"
-msgstr ""
+msgstr "रुंदी"
 
+#, fuzzy
 msgid "Width and Height"
-msgstr ""
+msgstr "रुंदी आणि उंची"
 
+#, fuzzy
 msgid "Width:"
-msgstr ""
+msgstr "रुंदी:"
 
+#, fuzzy
 msgid "Window"
-msgstr ""
+msgstr "विंडो"
 
+#, fuzzy
 msgid "Windows"
-msgstr ""
+msgstr "विंडो"
 
+#, fuzzy
 msgid "Words"
-msgstr ""
+msgstr "शब्द"
 
+#, fuzzy
 msgid "Working CMYK"
-msgstr ""
+msgstr "कार्यरत CMYK"
 
+#, fuzzy
 msgid "Workspace"
-msgstr ""
+msgstr "कार्यक्षेत्र"
 
+#, fuzzy
 msgid "Workspaces"
-msgstr ""
+msgstr "कार्यक्षेत्रे"
 
 msgid "X"
 msgstr ""
@@ -3790,54 +5034,67 @@ msgstr ""
 msgid "Y"
 msgstr ""
 
+#, fuzzy
 msgid "Yellow"
-msgstr ""
+msgstr "पिवळा"
 
+#, fuzzy
 msgid "Yes"
-msgstr ""
+msgstr "होय"
 
+#, fuzzy
 msgid "yesterday"
-msgstr ""
+msgstr "काल"
 
+#, fuzzy
 msgid "Your changes will be lost if you don't save them."
-msgstr ""
+msgstr "तुम्ही बदल जतन केले नाहीत, तर ते नष्ट होतील."
 
+#, fuzzy
 msgid "Zoom"
-msgstr ""
+msgstr "झूम"
 
+#, fuzzy
 msgid "Zoom In"
-msgstr ""
+msgstr "मोठे करून पाहा"
 
+#, fuzzy
 msgid "Zoom in"
-msgstr ""
+msgstr "मोठे करून पाहा"
 
+#, fuzzy
 msgid "Zoom Out"
-msgstr ""
+msgstr "लहान करून पाहा"
 
+#, fuzzy
 msgid "Zoom out"
-msgstr ""
+msgstr "लहान करून पाहा"
 
+#, fuzzy
 msgid "Zoom Tool"
-msgstr ""
+msgstr "झूम साधन"
 
 msgctxt "unit"
 msgid "{n} B"
 msgstr ""
 
+#, fuzzy
 msgctxt "@plural"
 msgid "{n} byte"
 msgid_plural "{n} bytes"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "{n} बाइट"
+msgstr[1] "{n} बाइट"
 
+#, fuzzy
 msgctxt "@plural"
 msgid "{n} commit"
 msgid_plural "{n} commits"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "{n} कमिट"
+msgstr[1] "{n} कमिट"
 
+#, fuzzy
 msgid "{n} files"
-msgstr ""
+msgstr "{n} फाइल"
 
 msgctxt "unit"
 msgid "{n} GB"
@@ -3847,14 +5104,16 @@ msgctxt "unit"
 msgid "{n} GiB"
 msgstr ""
 
+#, fuzzy
 msgid "{n} h ago"
-msgstr ""
+msgstr "{n} तासांपूर्वी"
 
+#, fuzzy
 msgctxt "@plural"
 msgid "{n} item"
 msgid_plural "{n} items"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "{n} घटक"
+msgstr[1] "{n} घटक"
 
 msgctxt "unit"
 msgid "{n} KB"
@@ -3864,11 +5123,12 @@ msgctxt "unit"
 msgid "{n} KiB"
 msgstr ""
 
+#, fuzzy
 msgctxt "@plural"
 msgid "{n} Layer"
 msgid_plural "{n} Layers"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "{n} लेयर"
+msgstr[1] "{n} लेयर"
 
 msgctxt "unit"
 msgid "{n} MB"
@@ -3878,14 +5138,16 @@ msgctxt "unit"
 msgid "{n} MiB"
 msgstr ""
 
+#, fuzzy
 msgid "{n} min ago"
-msgstr ""
+msgstr "{n} मिनिटांपूर्वी"
 
+#, fuzzy
 msgctxt "@plural"
 msgid "{n} step"
 msgid_plural "{n} steps"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "{n} पायरी"
+msgstr[1] "{n} पायऱ्या"
 
 msgctxt "unit"
 msgid "{n} TB"
@@ -3898,5 +5160,6 @@ msgstr ""
 msgid "−Bin"
 msgstr ""
 
+#, fuzzy
 msgid "● Recording"
-msgstr ""
+msgstr "● रेकॉर्डिंग सुरू आहे"
