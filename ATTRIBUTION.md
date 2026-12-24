@@ -960,3 +960,14 @@ this follow-up therefore adds 19 distinct wording corrections, for 74 in total i
 Physical packaging panels were distinguished from UI panels. All original credit, source keys,
 placeholders and draft entries are retained. No new coverage or native-speaker review is claimed;
 independent native-speaker and live RTL validation are pending.
+## FilmCraft: Hebrew camera RAW source settings and hardware encoder controls (2026-12-10)
+
+18 original Hebrew rows by @nocturney with ChatGPT assistance, written from the plain meaning of the English in FilmCraft at `a8cd4562540f1298bc172e3b51acac5076600852` (source: `crates/ui-egui/src/panels/menu_dialogs.rs` and `crates/ui-egui/src/panels/export_mode/settings.rs`). Coverage lead: craft-i18n#701; no wording from other locales was used. Existing Hebrew wording and credits retained. All added rows are listed as Drafts; independent native-speaker review and installed RTL verification remain pending.
+
+## FilmCraft: Hebrew effect selection recovery notices (2026-12-10)
+
+Two additional original Hebrew rows by @nocturney (ChatGPT-assisted), from FilmCraft at `a8cd4562540f1298bc172e3b51acac5076600852`: `crates/ui-egui/src/panels/eyedropper.rs` and `crates/ui-egui/src/panels/effect_controls/values.rs`. The app source establishes the meaning; no other locale wording was used. Existing rows retained. Both are listed as Drafts; native-speaker and installed RTL review pending.
+
+## FilmCraft: Hebrew stabilization controls and status (2026-12-11)
+
+Three original Hebrew rows by @nocturney with ChatGPT assistance, independently drafted from the English in FilmCraft at `649f2768dcfa3dfd41bbff4d8b8321d9b7393ab0`: `crates/ui-egui/src/panels/effect_controls.rs` and `crates/ui-egui/src/app/frame.rs`. Existing Hebrew rows and credits retained. All three are listed as Drafts; independent native-speaker and installed RTL review remain pending.
