@@ -971,3 +971,6 @@ Two additional original Hebrew rows by @nocturney (ChatGPT-assisted), from FilmC
 ## FilmCraft: Hebrew stabilization controls and status (2026-12-11)
 
 Three original Hebrew rows by @nocturney with ChatGPT assistance, independently drafted from the English in FilmCraft at `649f2768dcfa3dfd41bbff4d8b8321d9b7393ab0`: `crates/ui-egui/src/panels/effect_controls.rs` and `crates/ui-egui/src/app/frame.rs`. Existing Hebrew rows and credits retained. All three are listed as Drafts; independent native-speaker and installed RTL review remain pending.
+## PhotoCraft: Hebrew Character panel menu (2026-12-12)
+
+Eight original clean-room Hebrew translations by @nocturney with ChatGPT assistance, from the English command labels in the official PhotoCraft source at `b6fb933bda10fc95f1cb6a070247ee5380bcfd17` ([photocraft#20369](https://github.com/storytold/photocraft/pull/20369)), `crates/ui-egui/src/tools/type_tool/character_menu_ui.rs`. Existing translations are unchanged. Independent native-speaker review and live RTL validation are pending; new rows eligible for the Draft list are listed there.
