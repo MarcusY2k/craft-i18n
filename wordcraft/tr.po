@@ -37,6 +37,9 @@ msgstr "1. Biçimlendirme kısıtlamaları"
 msgid "1.5 Line Spacing"
 msgstr "1,5 Satır Aralığı"
 
+msgid "1.5 lines"
+msgstr ""
+
 msgid "1/4 Em Space"
 msgstr "1/4 Em Boşluk"
 
@@ -375,6 +378,9 @@ msgstr "Afrikanca"
 msgid "After"
 msgstr ""
 
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr "Sonra:"
 
@@ -634,6 +640,9 @@ msgstr "Asistan"
 msgid "Assistant Suggestions"
 msgstr "Asistan önerileri"
 
+msgid "At"
+msgstr ""
+
 msgid "At least"
 msgstr "En az"
 
@@ -806,6 +815,9 @@ msgid "Bayes' rule"
 msgstr "Bayes Kuralı"
 
 msgid "Before"
+msgstr ""
+
+msgid "Before text"
 msgstr ""
 
 msgid "Before:"
@@ -1023,6 +1035,9 @@ msgstr "Madde İşareti Kitaplığı"
 
 msgid "Bullets"
 msgstr "Madde İşaretleri"
+
+msgid "By"
+msgstr ""
 
 msgid "By author"
 msgstr "Yazara göre"
@@ -3248,6 +3263,9 @@ msgstr ""
 msgid "H:"
 msgstr "Y:"
 
+msgid "Hanging"
+msgstr ""
+
 msgid "Hanging Indent"
 msgstr "Asılı Girinti"
 
@@ -3929,6 +3947,9 @@ msgstr "Denklemin hizalaması"
 
 msgid "Justified"
 msgstr "İki yana yaslanmış"
+
+msgid "Justify low"
+msgstr ""
 
 msgid "Kazakhstan"
 msgstr "Kazakistan"
@@ -4702,6 +4723,9 @@ msgstr "Çok Düzeyli Liste"
 
 msgid "Multilevel List Library"
 msgstr "Çok Düzeyli Liste Kitaplığı"
+
+msgid "Multiple"
+msgstr ""
 
 msgid "Multiple Pages"
 msgstr "Birden Çok Sayfa"
@@ -6399,6 +6423,9 @@ msgstr "Özgeçmiş"
 msgid "SAMPLE"
 msgstr "ÖRNEK"
 
+msgid "Sample Text"
+msgstr ""
+
 msgid "Sat:"
 msgstr "Doygunluk:"
 
@@ -7181,6 +7208,12 @@ msgstr "Önce boşluk: {pt} pt"
 
 msgid "Spacing (pt):"
 msgstr "Aralık (pt):"
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
+msgstr ""
 
 msgid "Spain"
 msgstr "İspanya"
@@ -8655,6 +8688,9 @@ msgstr "{total} sayfadan {count} sayfa yazdırılacak"
 
 msgid "{count} of {total} recipients will be merged."
 msgstr "Birleştirilecek alıcılar: {count} / {total}."
+
+msgid "{field} must be from {min} to {max}"
+msgstr ""
 
 msgid "{field}, record {n}"
 msgstr ""

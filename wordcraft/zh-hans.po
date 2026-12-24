@@ -37,6 +37,9 @@ msgstr "1. 格式限制"
 msgid "1.5 Line Spacing"
 msgstr "1.5 倍行距"
 
+msgid "1.5 lines"
+msgstr ""
+
 msgid "1/4 Em Space"
 msgstr "1/4 全角空格"
 
@@ -375,6 +378,9 @@ msgstr "南非荷兰语"
 msgid "After"
 msgstr ""
 
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr "段后："
 
@@ -634,6 +640,9 @@ msgstr "助手"
 msgid "Assistant Suggestions"
 msgstr "助手建议"
 
+msgid "At"
+msgstr ""
+
 msgid "At least"
 msgstr "最小值"
 
@@ -806,6 +815,9 @@ msgid "Bayes' rule"
 msgstr ""
 
 msgid "Before"
+msgstr ""
+
+msgid "Before text"
 msgstr ""
 
 msgid "Before:"
@@ -1023,6 +1035,9 @@ msgstr "项目符号库"
 
 msgid "Bullets"
 msgstr "项目符号"
+
+msgid "By"
+msgstr ""
 
 msgid "By author"
 msgstr "按作者"
@@ -3248,6 +3263,9 @@ msgstr ""
 msgid "H:"
 msgstr "高："
 
+msgid "Hanging"
+msgstr ""
+
 msgid "Hanging Indent"
 msgstr "悬挂缩进"
 
@@ -3929,6 +3947,9 @@ msgstr ""
 
 msgid "Justified"
 msgstr "两端对齐"
+
+msgid "Justify low"
+msgstr ""
 
 msgid "Kazakhstan"
 msgstr "哈萨克斯坦"
@@ -4702,6 +4723,9 @@ msgstr "多级列表"
 
 msgid "Multilevel List Library"
 msgstr "多级列表库"
+
+msgid "Multiple"
+msgstr ""
 
 msgid "Multiple Pages"
 msgstr "多页"
@@ -6399,6 +6423,9 @@ msgstr "简历"
 msgid "SAMPLE"
 msgstr ""
 
+msgid "Sample Text"
+msgstr ""
+
 msgid "Sat:"
 msgstr "饱和度:"
 
@@ -7181,6 +7208,12 @@ msgstr "段前间距：{pt} 磅"
 
 msgid "Spacing (pt):"
 msgstr "间距（磅）："
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
+msgstr ""
 
 msgid "Spain"
 msgstr "西班牙"
@@ -8655,6 +8688,9 @@ msgstr "将打印 {total} 页中的 {count} 页"
 
 msgid "{count} of {total} recipients will be merged."
 msgstr "将合并 {total} 位收件人中的 {count} 位。"
+
+msgid "{field} must be from {min} to {max}"
+msgstr ""
 
 msgid "{field}, record {n}"
 msgstr ""

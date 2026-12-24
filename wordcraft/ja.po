@@ -37,6 +37,9 @@ msgstr "1. 書式の制限"
 msgid "1.5 Line Spacing"
 msgstr "1.5 行"
 
+msgid "1.5 lines"
+msgstr ""
+
 msgid "1/4 Em Space"
 msgstr "1/4 em スペース"
 
@@ -375,6 +378,9 @@ msgstr "アフリカーンス語"
 msgid "After"
 msgstr ""
 
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr "段落後:"
 
@@ -634,6 +640,9 @@ msgstr "アシスタント"
 msgid "Assistant Suggestions"
 msgstr "アシスタントの提案"
 
+msgid "At"
+msgstr ""
+
 msgid "At least"
 msgstr "最小値"
 
@@ -806,6 +815,9 @@ msgid "Bayes' rule"
 msgstr ""
 
 msgid "Before"
+msgstr ""
+
+msgid "Before text"
 msgstr ""
 
 msgid "Before:"
@@ -1023,6 +1035,9 @@ msgstr "行頭文字ライブラリ"
 
 msgid "Bullets"
 msgstr "箇条書き"
+
+msgid "By"
+msgstr ""
 
 msgid "By author"
 msgstr "校閲者別"
@@ -3248,6 +3263,9 @@ msgstr ""
 msgid "H:"
 msgstr "高さ:"
 
+msgid "Hanging"
+msgstr ""
+
 msgid "Hanging Indent"
 msgstr "ぶら下げインデント"
 
@@ -3929,6 +3947,9 @@ msgstr ""
 
 msgid "Justified"
 msgstr "両端揃え"
+
+msgid "Justify low"
+msgstr ""
 
 msgid "Kazakhstan"
 msgstr "カザフスタン"
@@ -4702,6 +4723,9 @@ msgstr "アウトライン"
 
 msgid "Multilevel List Library"
 msgstr "アウトライン ライブラリ"
+
+msgid "Multiple"
+msgstr ""
 
 msgid "Multiple Pages"
 msgstr "複数ページ"
@@ -6399,6 +6423,9 @@ msgstr "履歴書"
 msgid "SAMPLE"
 msgstr ""
 
+msgid "Sample Text"
+msgstr ""
+
 msgid "Sat:"
 msgstr "鮮やかさ:"
 
@@ -7181,6 +7208,12 @@ msgstr "前の間隔: {pt} pt"
 
 msgid "Spacing (pt):"
 msgstr "間隔 (pt):"
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
+msgstr ""
 
 msgid "Spain"
 msgstr "スペイン"
@@ -8655,6 +8688,9 @@ msgstr "{total} ページ中 {count} ページを印刷します"
 
 msgid "{count} of {total} recipients will be merged."
 msgstr "差し込む宛先: {total} 件中 {count} 件"
+
+msgid "{field} must be from {min} to {max}"
+msgstr ""
 
 msgid "{field}, record {n}"
 msgstr ""

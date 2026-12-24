@@ -37,6 +37,9 @@ msgstr "1. Pembatasan format"
 msgid "1.5 Line Spacing"
 msgstr "Spasi Baris 1,5"
 
+msgid "1.5 lines"
+msgstr ""
+
 msgid "1/4 Em Space"
 msgstr "Spasi 1/4 Em"
 
@@ -375,6 +378,9 @@ msgstr "Afrikaans"
 msgid "After"
 msgstr ""
 
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr "Setelah:"
 
@@ -634,6 +640,9 @@ msgstr ""
 msgid "Assistant Suggestions"
 msgstr ""
 
+msgid "At"
+msgstr ""
+
 msgid "At least"
 msgstr "Minimal"
 
@@ -806,6 +815,9 @@ msgid "Bayes' rule"
 msgstr "Aturan Bayes"
 
 msgid "Before"
+msgstr ""
+
+msgid "Before text"
 msgstr ""
 
 msgid "Before:"
@@ -1023,6 +1035,9 @@ msgstr "Pustaka Poin"
 
 msgid "Bullets"
 msgstr "Poin"
+
+msgid "By"
+msgstr ""
 
 msgid "By author"
 msgstr "Menurut penulis"
@@ -3248,6 +3263,9 @@ msgstr ""
 msgid "H:"
 msgstr "T:"
 
+msgid "Hanging"
+msgstr ""
+
 msgid "Hanging Indent"
 msgstr "Indentasi Gantung"
 
@@ -3929,6 +3947,9 @@ msgstr "Perataan persamaan tampilan"
 
 msgid "Justified"
 msgstr "Rata Kiri Kanan"
+
+msgid "Justify low"
+msgstr ""
 
 msgid "Kazakhstan"
 msgstr "Kazakhstan"
@@ -4702,6 +4723,9 @@ msgstr "Daftar Bertingkat"
 
 msgid "Multilevel List Library"
 msgstr "Pustaka Daftar Bertingkat"
+
+msgid "Multiple"
+msgstr ""
 
 msgid "Multiple Pages"
 msgstr "Beberapa Halaman"
@@ -6399,6 +6423,9 @@ msgstr "Riwayat Hidup"
 msgid "SAMPLE"
 msgstr "CONTOH"
 
+msgid "Sample Text"
+msgstr ""
+
 msgid "Sat:"
 msgstr "Sat:"
 
@@ -7181,6 +7208,12 @@ msgstr "Spasi sebelum: {pt} pt"
 
 msgid "Spacing (pt):"
 msgstr "Spasi (pt):"
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
+msgstr ""
 
 msgid "Spain"
 msgstr "Spanyol"
@@ -8655,6 +8688,9 @@ msgstr "{count} dari {total} halaman akan dicetak"
 
 msgid "{count} of {total} recipients will be merged."
 msgstr "{count} dari {total} penerima akan digabungkan."
+
+msgid "{field} must be from {min} to {max}"
+msgstr ""
 
 msgid "{field}, record {n}"
 msgstr ""

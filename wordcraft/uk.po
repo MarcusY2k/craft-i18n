@@ -37,6 +37,9 @@ msgstr "1. Обмеження форматування"
 msgid "1.5 Line Spacing"
 msgstr "Міжрядковий інтервал 1,5"
 
+msgid "1.5 lines"
+msgstr ""
+
 msgid "1/4 Em Space"
 msgstr "Пробіл 1/4 кегля"
 
@@ -375,6 +378,9 @@ msgstr "Африкаанс"
 msgid "After"
 msgstr ""
 
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr "Після:"
 
@@ -634,6 +640,9 @@ msgstr "Помічник"
 msgid "Assistant Suggestions"
 msgstr "Підказки помічника"
 
+msgid "At"
+msgstr ""
+
 msgid "At least"
 msgstr "Принаймні"
 
@@ -806,6 +815,9 @@ msgid "Bayes' rule"
 msgstr ""
 
 msgid "Before"
+msgstr ""
+
+msgid "Before text"
 msgstr ""
 
 msgid "Before:"
@@ -1023,6 +1035,9 @@ msgstr "Колекція маркерів"
 
 msgid "Bullets"
 msgstr "Маркери"
+
+msgid "By"
+msgstr ""
 
 msgid "By author"
 msgstr "За автором"
@@ -3248,6 +3263,9 @@ msgstr ""
 msgid "H:"
 msgstr "В:"
 
+msgid "Hanging"
+msgstr ""
+
 msgid "Hanging Indent"
 msgstr "Виступ першого рядка"
 
@@ -3929,6 +3947,9 @@ msgstr ""
 
 msgid "Justified"
 msgstr "За шириною"
+
+msgid "Justify low"
+msgstr ""
 
 msgid "Kazakhstan"
 msgstr "Казахстан"
@@ -4702,6 +4723,9 @@ msgstr "Багаторівневий список"
 
 msgid "Multilevel List Library"
 msgstr "Бібліотека багаторівневих списків"
+
+msgid "Multiple"
+msgstr ""
 
 msgid "Multiple Pages"
 msgstr "Кілька сторінок"
@@ -6399,6 +6423,9 @@ msgstr "Резюме"
 msgid "SAMPLE"
 msgstr ""
 
+msgid "Sample Text"
+msgstr ""
+
 msgid "Sat:"
 msgstr "Насиченість:"
 
@@ -7181,6 +7208,12 @@ msgstr "Інтервал перед: {pt} пт"
 
 msgid "Spacing (pt):"
 msgstr "Інтервал (пункти):"
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
+msgstr ""
 
 msgid "Spain"
 msgstr "Іспанія"
@@ -8655,6 +8688,9 @@ msgstr "Буде надруковано {count} зі сторінок: {total}"
 
 msgid "{count} of {total} recipients will be merged."
 msgstr "Одержувачів для злиття: {count} з {total}."
+
+msgid "{field} must be from {min} to {max}"
+msgstr ""
 
 msgid "{field}, record {n}"
 msgstr ""

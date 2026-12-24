@@ -37,6 +37,9 @@ msgstr "1. Περιορισμοί μορφοποίησης"
 msgid "1.5 Line Spacing"
 msgstr "Διάστιχο 1,5"
 
+msgid "1.5 lines"
+msgstr ""
+
 msgid "1/4 Em Space"
 msgstr "Κενό 1/4 em"
 
@@ -375,6 +378,9 @@ msgstr ""
 msgid "After"
 msgstr ""
 
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr "Μετά:"
 
@@ -634,6 +640,9 @@ msgstr "Βοηθός"
 msgid "Assistant Suggestions"
 msgstr "Προτάσεις βοηθού"
 
+msgid "At"
+msgstr ""
+
 msgid "At least"
 msgstr "Τουλάχιστον"
 
@@ -806,6 +815,9 @@ msgid "Bayes' rule"
 msgstr "Κανόνας Bayes"
 
 msgid "Before"
+msgstr ""
+
+msgid "Before text"
 msgstr ""
 
 msgid "Before:"
@@ -1023,6 +1035,9 @@ msgstr "Βιβλιοθήκη κουκκίδων"
 
 msgid "Bullets"
 msgstr "Κουκκίδες"
+
+msgid "By"
+msgstr ""
 
 msgid "By author"
 msgstr "Ανά συγγραφέα"
@@ -3248,6 +3263,9 @@ msgstr ""
 msgid "H:"
 msgstr "Υ:"
 
+msgid "Hanging"
+msgstr ""
+
 msgid "Hanging Indent"
 msgstr "Εκκρεμής εσοχή"
 
@@ -3929,6 +3947,9 @@ msgstr "Στοίχιση εξίσωσης σε δική της γραμμή"
 
 msgid "Justified"
 msgstr "Πλήρης στοίχιση"
+
+msgid "Justify low"
+msgstr ""
 
 msgid "Kazakhstan"
 msgstr ""
@@ -4702,6 +4723,9 @@ msgstr "Λίστα πολλών επιπέδων"
 
 msgid "Multilevel List Library"
 msgstr "Βιβλιοθήκη λιστών πολλών επιπέδων"
+
+msgid "Multiple"
+msgstr ""
 
 msgid "Multiple Pages"
 msgstr "Πολλές σελίδες"
@@ -6399,6 +6423,9 @@ msgstr "Βιογραφικό"
 msgid "SAMPLE"
 msgstr "ΔΕΙΓΜΑ"
 
+msgid "Sample Text"
+msgstr ""
+
 msgid "Sat:"
 msgstr "Σάβ:"
 
@@ -7181,6 +7208,12 @@ msgstr "Διάστημα πριν: {pt} pt"
 
 msgid "Spacing (pt):"
 msgstr "Απόσταση (pt):"
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
+msgstr ""
 
 msgid "Spain"
 msgstr ""
@@ -8655,6 +8688,9 @@ msgstr "{count} από {total} σελίδες θα εκτυπωθούν"
 
 msgid "{count} of {total} recipients will be merged."
 msgstr "{count} από {total} παραλήπτες θα συγχωνευτούν."
+
+msgid "{field} must be from {min} to {max}"
+msgstr ""
 
 msgid "{field}, record {n}"
 msgstr ""

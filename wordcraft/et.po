@@ -37,6 +37,9 @@ msgstr "1. Vormingupiirangud"
 msgid "1.5 Line Spacing"
 msgstr "Reavahe 1,5"
 
+msgid "1.5 lines"
+msgstr ""
+
 msgid "1/4 Em Space"
 msgstr "1/4 Em-tühik"
 
@@ -375,6 +378,9 @@ msgstr "afrikaani"
 msgid "After"
 msgstr ""
 
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr "Pärast:"
 
@@ -634,6 +640,9 @@ msgstr "Assistent"
 msgid "Assistant Suggestions"
 msgstr "Assistendi soovitused"
 
+msgid "At"
+msgstr ""
+
 msgid "At least"
 msgstr "Vähemalt"
 
@@ -806,6 +815,9 @@ msgid "Bayes' rule"
 msgstr ""
 
 msgid "Before"
+msgstr ""
+
+msgid "Before text"
 msgstr ""
 
 msgid "Before:"
@@ -1023,6 +1035,9 @@ msgstr "Täpitähiste kogu"
 
 msgid "Bullets"
 msgstr "Täpploend"
+
+msgid "By"
+msgstr ""
 
 msgid "By author"
 msgstr "Autori järgi"
@@ -3248,6 +3263,9 @@ msgstr ""
 msgid "H:"
 msgstr "K:"
 
+msgid "Hanging"
+msgstr ""
+
 msgid "Hanging Indent"
 msgstr "Eenduv taane"
 
@@ -3929,6 +3947,9 @@ msgstr ""
 
 msgid "Justified"
 msgstr "Rööpjoondatud"
+
+msgid "Justify low"
+msgstr ""
 
 msgid "Kazakhstan"
 msgstr "Kasahstan"
@@ -4702,6 +4723,9 @@ msgstr "Mitmetasemeline loend"
 
 msgid "Multilevel List Library"
 msgstr "Mitmetasemeliste loendite teek"
+
+msgid "Multiple"
+msgstr ""
 
 msgid "Multiple Pages"
 msgstr "Mitu lehte"
@@ -6399,6 +6423,9 @@ msgstr "Elulookirjeldus"
 msgid "SAMPLE"
 msgstr ""
 
+msgid "Sample Text"
+msgstr ""
+
 msgid "Sat:"
 msgstr "Küllastus:"
 
@@ -7181,6 +7208,12 @@ msgstr "Vahe enne: {pt} pt"
 
 msgid "Spacing (pt):"
 msgstr "Vahe (pt):"
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
+msgstr ""
 
 msgid "Spain"
 msgstr "Hispaania"
@@ -8655,6 +8688,9 @@ msgstr "Prinditakse {count} lehekülge {total}-st"
 
 msgid "{count} of {total} recipients will be merged."
 msgstr "Ühendatavaid adressaate: {count} / {total}."
+
+msgid "{field} must be from {min} to {max}"
+msgstr ""
 
 msgid "{field}, record {n}"
 msgstr ""

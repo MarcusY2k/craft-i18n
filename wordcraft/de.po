@@ -37,6 +37,9 @@ msgstr "1. Formatierungseinschränkungen"
 msgid "1.5 Line Spacing"
 msgstr "Zeilenabstand 1,5"
 
+msgid "1.5 lines"
+msgstr ""
+
 msgid "1/4 Em Space"
 msgstr "1/4-Geviert-Leerzeichen"
 
@@ -375,6 +378,9 @@ msgstr "Afrikaans"
 msgid "After"
 msgstr ""
 
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr "Nach:"
 
@@ -634,6 +640,9 @@ msgstr "Assistent"
 msgid "Assistant Suggestions"
 msgstr "Vorschläge des Assistenten"
 
+msgid "At"
+msgstr ""
+
 msgid "At least"
 msgstr "Mindestens"
 
@@ -806,6 +815,9 @@ msgid "Bayes' rule"
 msgstr ""
 
 msgid "Before"
+msgstr ""
+
+msgid "Before text"
 msgstr ""
 
 msgid "Before:"
@@ -1023,6 +1035,9 @@ msgstr "Aufzählungszeichen-Bibliothek"
 
 msgid "Bullets"
 msgstr "Aufzählungszeichen"
+
+msgid "By"
+msgstr ""
 
 msgid "By author"
 msgstr "Nach Autor"
@@ -3248,6 +3263,9 @@ msgstr ""
 msgid "H:"
 msgstr "H:"
 
+msgid "Hanging"
+msgstr ""
+
 msgid "Hanging Indent"
 msgstr "Hängender Einzug"
 
@@ -3929,6 +3947,9 @@ msgstr ""
 
 msgid "Justified"
 msgstr "Blocksatz"
+
+msgid "Justify low"
+msgstr ""
 
 msgid "Kazakhstan"
 msgstr "Kasachstan"
@@ -4702,6 +4723,9 @@ msgstr "Mehrstufige Liste"
 
 msgid "Multilevel List Library"
 msgstr "Bibliothek mehrstufiger Listen"
+
+msgid "Multiple"
+msgstr ""
 
 msgid "Multiple Pages"
 msgstr "Mehrere Seiten"
@@ -6399,6 +6423,9 @@ msgstr "Lebenslauf"
 msgid "SAMPLE"
 msgstr ""
 
+msgid "Sample Text"
+msgstr ""
+
 msgid "Sat:"
 msgstr "Sätt.:"
 
@@ -7181,6 +7208,12 @@ msgstr "Abstand vor: {pt} pt"
 
 msgid "Spacing (pt):"
 msgstr "Abstand (pt):"
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
+msgstr ""
 
 msgid "Spain"
 msgstr "Spanien"
@@ -8655,6 +8688,9 @@ msgstr "{count} von {total} Seiten werden gedruckt"
 
 msgid "{count} of {total} recipients will be merged."
 msgstr "{count} von {total} Empfängern werden zusammengeführt."
+
+msgid "{field} must be from {min} to {max}"
+msgstr ""
 
 msgid "{field}, record {n}"
 msgstr ""

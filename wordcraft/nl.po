@@ -37,6 +37,9 @@ msgstr "1. Opmaakbeperkingen"
 msgid "1.5 Line Spacing"
 msgstr "Regelafstand 1,5"
 
+msgid "1.5 lines"
+msgstr ""
+
 msgid "1/4 Em Space"
 msgstr "1/4 emspatie"
 
@@ -375,6 +378,9 @@ msgstr "Afrikaans"
 msgid "After"
 msgstr ""
 
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr "Na:"
 
@@ -634,6 +640,9 @@ msgstr "Assistent"
 msgid "Assistant Suggestions"
 msgstr "Suggesties van de Assistent"
 
+msgid "At"
+msgstr ""
+
 msgid "At least"
 msgstr "Minimaal"
 
@@ -806,6 +815,9 @@ msgid "Bayes' rule"
 msgstr "Bayesregel"
 
 msgid "Before"
+msgstr ""
+
+msgid "Before text"
 msgstr ""
 
 msgid "Before:"
@@ -1023,6 +1035,9 @@ msgstr "Opsommingstekensbibliotheek"
 
 msgid "Bullets"
 msgstr "Opsommingstekens"
+
+msgid "By"
+msgstr ""
 
 msgid "By author"
 msgstr "Op auteur"
@@ -3248,6 +3263,9 @@ msgstr ""
 msgid "H:"
 msgstr "H:"
 
+msgid "Hanging"
+msgstr ""
+
 msgid "Hanging Indent"
 msgstr "Hangende inspringing"
 
@@ -3929,6 +3947,9 @@ msgstr "Uitvullen van een weergegeven vergelijking"
 
 msgid "Justified"
 msgstr "Uitvullen"
+
+msgid "Justify low"
+msgstr ""
 
 msgid "Kazakhstan"
 msgstr "Kazachstan"
@@ -4702,6 +4723,9 @@ msgstr "Lijst met meerdere niveaus"
 
 msgid "Multilevel List Library"
 msgstr "Bibliotheek met lijsten met meerdere niveaus"
+
+msgid "Multiple"
+msgstr ""
 
 msgid "Multiple Pages"
 msgstr "Meerdere pagina's"
@@ -6399,6 +6423,9 @@ msgstr "Cv"
 msgid "SAMPLE"
 msgstr "VOORBEELD"
 
+msgid "Sample Text"
+msgstr ""
+
 msgid "Sat:"
 msgstr "Verz:"
 
@@ -7181,6 +7208,12 @@ msgstr "Ruimte voor: {pt} pt"
 
 msgid "Spacing (pt):"
 msgstr "Afstand (pt):"
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
+msgstr ""
 
 msgid "Spain"
 msgstr "Spanje"
@@ -8655,6 +8688,9 @@ msgstr "{count} van {total} pagina's worden afgedrukt"
 
 msgid "{count} of {total} recipients will be merged."
 msgstr "{count} van de {total} geadresseerden worden samengevoegd."
+
+msgid "{field} must be from {min} to {max}"
+msgstr ""
 
 msgid "{field}, record {n}"
 msgstr ""

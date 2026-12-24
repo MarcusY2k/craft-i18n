@@ -37,6 +37,9 @@ msgstr "1. Formateringsbegränsningar"
 msgid "1.5 Line Spacing"
 msgstr "Radavstånd 1,5"
 
+msgid "1.5 lines"
+msgstr ""
+
 msgid "1/4 Em Space"
 msgstr "Kvartsfyrkant"
 
@@ -375,6 +378,9 @@ msgstr "afrikaans"
 msgid "After"
 msgstr ""
 
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr "Efter:"
 
@@ -634,6 +640,9 @@ msgstr "Assistent"
 msgid "Assistant Suggestions"
 msgstr "Assistentens förslag"
 
+msgid "At"
+msgstr ""
+
 msgid "At least"
 msgstr "Minst"
 
@@ -806,6 +815,9 @@ msgid "Bayes' rule"
 msgstr "Bayes sats"
 
 msgid "Before"
+msgstr ""
+
+msgid "Before text"
 msgstr ""
 
 msgid "Before:"
@@ -1023,6 +1035,9 @@ msgstr "Punktbibliotek"
 
 msgid "Bullets"
 msgstr "Punktlista"
+
+msgid "By"
+msgstr ""
 
 msgid "By author"
 msgstr "Efter författare"
@@ -3248,6 +3263,9 @@ msgstr ""
 msgid "H:"
 msgstr "H:"
 
+msgid "Hanging"
+msgstr ""
+
 msgid "Hanging Indent"
 msgstr "Hängande indrag"
 
@@ -3929,6 +3947,9 @@ msgstr "Justering av en fristående ekvation"
 
 msgid "Justified"
 msgstr "Marginaljusterad"
+
+msgid "Justify low"
+msgstr ""
 
 msgid "Kazakhstan"
 msgstr "Kazakstan"
@@ -4702,6 +4723,9 @@ msgstr "Lista med flera nivåer"
 
 msgid "Multilevel List Library"
 msgstr "Bibliotek med listor med flera nivåer"
+
+msgid "Multiple"
+msgstr ""
 
 msgid "Multiple Pages"
 msgstr "Flera sidor"
@@ -6399,6 +6423,9 @@ msgstr "CV"
 msgid "SAMPLE"
 msgstr "EXEMPEL"
 
+msgid "Sample Text"
+msgstr ""
+
 msgid "Sat:"
 msgstr "Mättn.:"
 
@@ -7181,6 +7208,12 @@ msgstr "Avstånd före: {pt} pt"
 
 msgid "Spacing (pt):"
 msgstr "Avstånd (pt):"
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
+msgstr ""
 
 msgid "Spain"
 msgstr "Spanien"
@@ -8655,6 +8688,9 @@ msgstr "Sidor som skrivs ut: {count} av {total}"
 
 msgid "{count} of {total} recipients will be merged."
 msgstr "{count} av {total} mottagare kopplas."
+
+msgid "{field} must be from {min} to {max}"
+msgstr ""
 
 msgid "{field}, record {n}"
 msgstr "{field}, post {n}"

@@ -37,6 +37,9 @@ msgstr "1. Formatēšanas ierobežojumi"
 msgid "1.5 Line Spacing"
 msgstr "1,5 rindstarpa"
 
+msgid "1.5 lines"
+msgstr ""
+
 msgid "1/4 Em Space"
 msgstr "1/4 Em atstarpe"
 
@@ -375,6 +378,9 @@ msgstr "Afrikandu"
 msgid "After"
 msgstr ""
 
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr "Pēc:"
 
@@ -634,6 +640,9 @@ msgstr "Palīgs"
 msgid "Assistant Suggestions"
 msgstr "Palīga ieteikumi"
 
+msgid "At"
+msgstr ""
+
 msgid "At least"
 msgstr "Vismaz"
 
@@ -806,6 +815,9 @@ msgid "Bayes' rule"
 msgstr "Beijesa likums"
 
 msgid "Before"
+msgstr ""
+
+msgid "Before text"
 msgstr ""
 
 msgid "Before:"
@@ -1023,6 +1035,9 @@ msgstr "Aizzīmju bibliotēka"
 
 msgid "Bullets"
 msgstr "Aizzīmes"
+
+msgid "By"
+msgstr ""
 
 msgid "By author"
 msgstr "Pēc autora"
@@ -3248,6 +3263,9 @@ msgstr ""
 msgid "H:"
 msgstr "A:"
 
+msgid "Hanging"
+msgstr ""
+
 msgid "Hanging Indent"
 msgstr "Izkārta atkāpe"
 
@@ -3929,6 +3947,9 @@ msgstr "Atsevišķa vienādojuma izlīdzinājums"
 
 msgid "Justified"
 msgstr "Izlīdzināts abās malās"
+
+msgid "Justify low"
+msgstr ""
 
 msgid "Kazakhstan"
 msgstr "Kazahstāna"
@@ -4702,6 +4723,9 @@ msgstr "Vairāklīmeņu saraksts"
 
 msgid "Multilevel List Library"
 msgstr "Vairāklīmeņu sarakstu bibliotēka"
+
+msgid "Multiple"
+msgstr ""
 
 msgid "Multiple Pages"
 msgstr "Vairākas lapas"
@@ -6399,6 +6423,9 @@ msgstr "CV"
 msgid "SAMPLE"
 msgstr "PARAUGS"
 
+msgid "Sample Text"
+msgstr ""
+
 msgid "Sat:"
 msgstr "Piesāt.:"
 
@@ -7181,6 +7208,12 @@ msgstr "Atstarpe pirms: {pt} pt"
 
 msgid "Spacing (pt):"
 msgstr "Atstatums (pt):"
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
+msgstr ""
 
 msgid "Spain"
 msgstr "Spānija"
@@ -8655,6 +8688,9 @@ msgstr "Tiks drukātas {count} no {total} lapām"
 
 msgid "{count} of {total} recipients will be merged."
 msgstr "Tiks sapludināti {count} no {total} adresātiem."
+
+msgid "{field} must be from {min} to {max}"
+msgstr ""
 
 msgid "{field}, record {n}"
 msgstr "{field}, ieraksts {n}"

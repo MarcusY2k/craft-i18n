@@ -37,6 +37,9 @@ msgstr "1. Formateringsbegrænsninger"
 msgid "1.5 Line Spacing"
 msgstr "1,5 Linjeafstand"
 
+msgid "1.5 lines"
+msgstr ""
+
 msgid "1/4 Em Space"
 msgstr "1/4 em-mellemrum"
 
@@ -375,6 +378,9 @@ msgstr "afrikaans"
 msgid "After"
 msgstr ""
 
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr "Efter:"
 
@@ -634,6 +640,9 @@ msgstr "Assistent"
 msgid "Assistant Suggestions"
 msgstr "Forslag fra Assistenten"
 
+msgid "At"
+msgstr ""
+
 msgid "At least"
 msgstr "Mindst"
 
@@ -806,6 +815,9 @@ msgid "Bayes' rule"
 msgstr "Bayes' sætning"
 
 msgid "Before"
+msgstr ""
+
+msgid "Before text"
 msgstr ""
 
 msgid "Before:"
@@ -1023,6 +1035,9 @@ msgstr "Punktbibliotek"
 
 msgid "Bullets"
 msgstr "Punktnumre"
+
+msgid "By"
+msgstr ""
 
 msgid "By author"
 msgstr "Efter forfatter"
@@ -3248,6 +3263,9 @@ msgstr ""
 msgid "H:"
 msgstr "H:"
 
+msgid "Hanging"
+msgstr ""
+
 msgid "Hanging Indent"
 msgstr "Hængende indrykning"
 
@@ -3929,6 +3947,9 @@ msgstr "Justering af en displayformel"
 
 msgid "Justified"
 msgstr "Justeret"
+
+msgid "Justify low"
+msgstr ""
 
 msgid "Kazakhstan"
 msgstr "Kasakhstan"
@@ -4702,6 +4723,9 @@ msgstr "Liste med flere niveauer"
 
 msgid "Multilevel List Library"
 msgstr "Listebibliotek med flere niveauer"
+
+msgid "Multiple"
+msgstr ""
 
 msgid "Multiple Pages"
 msgstr "Flere sider"
@@ -6399,6 +6423,9 @@ msgstr "CV"
 msgid "SAMPLE"
 msgstr "PRØVE"
 
+msgid "Sample Text"
+msgstr ""
+
 msgid "Sat:"
 msgstr "Mætning:"
 
@@ -7181,6 +7208,12 @@ msgstr "Afstand før: {pt} pt"
 
 msgid "Spacing (pt):"
 msgstr "Afstand (pt):"
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
+msgstr ""
 
 msgid "Spain"
 msgstr "Spanien"
@@ -8655,6 +8688,9 @@ msgstr "{count} af {total} sider udskrives"
 
 msgid "{count} of {total} recipients will be merged."
 msgstr "{count} af {total} modtagere bliver flettet."
+
+msgid "{field} must be from {min} to {max}"
+msgstr ""
 
 msgid "{field}, record {n}"
 msgstr ""

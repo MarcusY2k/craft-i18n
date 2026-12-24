@@ -35,6 +35,9 @@ msgstr ""
 msgid "1.5 Line Spacing"
 msgstr ""
 
+msgid "1.5 lines"
+msgstr ""
+
 msgid "1/4 Em Space"
 msgstr ""
 
@@ -373,6 +376,9 @@ msgstr ""
 msgid "After"
 msgstr ""
 
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr ""
 
@@ -632,6 +638,9 @@ msgstr ""
 msgid "Assistant Suggestions"
 msgstr ""
 
+msgid "At"
+msgstr ""
+
 msgid "At least"
 msgstr ""
 
@@ -804,6 +813,9 @@ msgid "Bayes' rule"
 msgstr ""
 
 msgid "Before"
+msgstr ""
+
+msgid "Before text"
 msgstr ""
 
 msgid "Before:"
@@ -1020,6 +1032,9 @@ msgid "Bullet Library"
 msgstr ""
 
 msgid "Bullets"
+msgstr ""
+
+msgid "By"
 msgstr ""
 
 msgid "By author"
@@ -3246,6 +3261,9 @@ msgstr ""
 msgid "H:"
 msgstr ""
 
+msgid "Hanging"
+msgstr ""
+
 msgid "Hanging Indent"
 msgstr ""
 
@@ -3926,6 +3944,9 @@ msgid "Justification of a display equation"
 msgstr ""
 
 msgid "Justified"
+msgstr ""
+
+msgid "Justify low"
 msgstr ""
 
 msgid "Kazakhstan"
@@ -4698,6 +4719,9 @@ msgid "Multilevel List"
 msgstr ""
 
 msgid "Multilevel List Library"
+msgstr ""
+
+msgid "Multiple"
 msgstr ""
 
 msgid "Multiple Pages"
@@ -6396,6 +6420,9 @@ msgstr ""
 msgid "SAMPLE"
 msgstr ""
 
+msgid "Sample Text"
+msgstr ""
+
 msgid "Sat:"
 msgstr ""
 
@@ -7177,6 +7204,12 @@ msgid "Space before: {pt} pt"
 msgstr ""
 
 msgid "Spacing (pt):"
+msgstr ""
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
 msgstr ""
 
 msgid "Spain"
@@ -8651,6 +8684,9 @@ msgid "{count} of {total} pages will print"
 msgstr ""
 
 msgid "{count} of {total} recipients will be merged."
+msgstr ""
+
+msgid "{field} must be from {min} to {max}"
 msgstr ""
 
 msgid "{field}, record {n}"

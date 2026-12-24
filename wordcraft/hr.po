@@ -37,6 +37,9 @@ msgstr "1. Ograničenja oblikovanja"
 msgid "1.5 Line Spacing"
 msgstr "Razmak redaka 1,5"
 
+msgid "1.5 lines"
+msgstr ""
+
 msgid "1/4 Em Space"
 msgstr "Razmak od 1/4 em"
 
@@ -375,6 +378,9 @@ msgstr "afrikaans"
 msgid "After"
 msgstr ""
 
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr "Poslije:"
 
@@ -634,6 +640,9 @@ msgstr "Asistent"
 msgid "Assistant Suggestions"
 msgstr "Prijedlozi asistenta"
 
+msgid "At"
+msgstr ""
+
 msgid "At least"
 msgstr "Najmanje"
 
@@ -806,6 +815,9 @@ msgid "Bayes' rule"
 msgstr "Bayesovo pravilo"
 
 msgid "Before"
+msgstr ""
+
+msgid "Before text"
 msgstr ""
 
 msgid "Before:"
@@ -1023,6 +1035,9 @@ msgstr "Knjižnica oznaka"
 
 msgid "Bullets"
 msgstr "Oznake"
+
+msgid "By"
+msgstr ""
 
 msgid "By author"
 msgstr "Po autoru"
@@ -3248,6 +3263,9 @@ msgstr ""
 msgid "H:"
 msgstr "H:"
 
+msgid "Hanging"
+msgstr ""
+
 msgid "Hanging Indent"
 msgstr "Viseća uvlaka"
 
@@ -3929,6 +3947,9 @@ msgstr "Poravnanje istaknute jednadžbe"
 
 msgid "Justified"
 msgstr "Obostrano poravnato"
+
+msgid "Justify low"
+msgstr ""
 
 msgid "Kazakhstan"
 msgstr "Kazahstan"
@@ -4702,6 +4723,9 @@ msgstr "Višerazinski popis"
 
 msgid "Multilevel List Library"
 msgstr "Biblioteka višerazinskih popisa"
+
+msgid "Multiple"
+msgstr ""
 
 msgid "Multiple Pages"
 msgstr "Više stranica"
@@ -6399,6 +6423,9 @@ msgstr "Životopis"
 msgid "SAMPLE"
 msgstr "UZORAK"
 
+msgid "Sample Text"
+msgstr ""
+
 msgid "Sat:"
 msgstr "Sub:"
 
@@ -7181,6 +7208,12 @@ msgstr "Razmak prije: {pt} pt"
 
 msgid "Spacing (pt):"
 msgstr "Razmak (pt):"
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
+msgstr ""
 
 msgid "Spain"
 msgstr "Španjolska"
@@ -8655,6 +8688,9 @@ msgstr "Stranice za ispis: {count} od {total}"
 
 msgid "{count} of {total} recipients will be merged."
 msgstr "Spojit će se {count} od {total} primatelja."
+
+msgid "{field} must be from {min} to {max}"
+msgstr ""
 
 msgid "{field}, record {n}"
 msgstr ""

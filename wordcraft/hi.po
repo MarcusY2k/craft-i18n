@@ -37,6 +37,9 @@ msgstr "1. फ़ॉर्मेटिंग प्रतिबंध"
 msgid "1.5 Line Spacing"
 msgstr "1.5 पंक्ति-अंतर"
 
+msgid "1.5 lines"
+msgstr ""
+
 msgid "1/4 Em Space"
 msgstr "1/4 एम स्पेस"
 
@@ -375,6 +378,9 @@ msgstr "अफ़्रीकांस"
 msgid "After"
 msgstr "बाद में"
 
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr "बाद में:"
 
@@ -634,6 +640,9 @@ msgstr "असिस्टेंट"
 msgid "Assistant Suggestions"
 msgstr "असिस्टेंट के सुझाव"
 
+msgid "At"
+msgstr ""
+
 msgid "At least"
 msgstr "कम से कम"
 
@@ -807,6 +816,9 @@ msgstr "बेयस का नियम"
 
 msgid "Before"
 msgstr "पहले"
+
+msgid "Before text"
+msgstr ""
 
 msgid "Before:"
 msgstr "पहले:"
@@ -1023,6 +1035,9 @@ msgstr "बुलेट लाइब्रेरी"
 
 msgid "Bullets"
 msgstr "बुलेट"
+
+msgid "By"
+msgstr ""
 
 msgid "By author"
 msgstr "लेखक द्वारा"
@@ -3248,6 +3263,9 @@ msgstr "गुजराती"
 msgid "H:"
 msgstr ""
 
+msgid "Hanging"
+msgstr ""
+
 msgid "Hanging Indent"
 msgstr "हैंगिंग इंडेंट"
 
@@ -3929,6 +3947,9 @@ msgstr "डिस्प्ले समीकरण का संरेखण"
 
 msgid "Justified"
 msgstr "जस्टिफ़ाइड"
+
+msgid "Justify low"
+msgstr ""
 
 msgid "Kazakhstan"
 msgstr "कज़ाख़स्तान"
@@ -4702,6 +4723,9 @@ msgstr "मल्टीलेवल सूची"
 
 msgid "Multilevel List Library"
 msgstr "मल्टीलेवल सूची लाइब्रेरी"
+
+msgid "Multiple"
+msgstr ""
 
 msgid "Multiple Pages"
 msgstr "कई पृष्ठ"
@@ -6399,6 +6423,9 @@ msgstr "बायोडेटा"
 msgid "SAMPLE"
 msgstr "नमूना"
 
+msgid "Sample Text"
+msgstr ""
+
 msgid "Sat:"
 msgstr "संतृप्ति:"
 
@@ -7181,6 +7208,12 @@ msgstr "पहले स्पेस: {pt} pt"
 
 msgid "Spacing (pt):"
 msgstr "अंतराल (pt):"
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
+msgstr ""
 
 msgid "Spain"
 msgstr "स्पेन"
@@ -8655,6 +8688,9 @@ msgstr "{total} में से {count} पृष्ठ प्रिंट ह�
 
 msgid "{count} of {total} recipients will be merged."
 msgstr "{total} में से {count} प्राप्तकर्ता मर्ज होंगे।"
+
+msgid "{field} must be from {min} to {max}"
+msgstr ""
 
 msgid "{field}, record {n}"
 msgstr "{field}, रिकॉर्ड {n}"

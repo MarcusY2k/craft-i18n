@@ -37,6 +37,9 @@ msgstr "1. Restrições de formatação"
 msgid "1.5 Line Spacing"
 msgstr "Espaçamento de 1,5 linha"
 
+msgid "1.5 lines"
+msgstr ""
+
 msgid "1/4 Em Space"
 msgstr "Espaço de 1/4 de eme"
 
@@ -375,6 +378,9 @@ msgstr "Africâner"
 msgid "After"
 msgstr ""
 
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr "Depois:"
 
@@ -634,6 +640,9 @@ msgstr "Assistente"
 msgid "Assistant Suggestions"
 msgstr "Sugestões do assistente"
 
+msgid "At"
+msgstr ""
+
 msgid "At least"
 msgstr "Pelo menos"
 
@@ -806,6 +815,9 @@ msgid "Bayes' rule"
 msgstr "Regra de Bayes"
 
 msgid "Before"
+msgstr ""
+
+msgid "Before text"
 msgstr ""
 
 msgid "Before:"
@@ -1023,6 +1035,9 @@ msgstr "Biblioteca de marcadores"
 
 msgid "Bullets"
 msgstr "Marcadores"
+
+msgid "By"
+msgstr ""
 
 msgid "By author"
 msgstr "Por autor"
@@ -3248,6 +3263,9 @@ msgstr ""
 msgid "H:"
 msgstr "A:"
 
+msgid "Hanging"
+msgstr ""
+
 msgid "Hanging Indent"
 msgstr "Recuo deslocado"
 
@@ -3929,6 +3947,9 @@ msgstr "Alinhamento de uma equação destacada"
 
 msgid "Justified"
 msgstr "Justificado"
+
+msgid "Justify low"
+msgstr ""
 
 msgid "Kazakhstan"
 msgstr "Cazaquistão"
@@ -4702,6 +4723,9 @@ msgstr "Lista de vários níveis"
 
 msgid "Multilevel List Library"
 msgstr "Biblioteca de listas de vários níveis"
+
+msgid "Multiple"
+msgstr ""
 
 msgid "Multiple Pages"
 msgstr "Várias páginas"
@@ -6399,6 +6423,9 @@ msgstr "Currículo"
 msgid "SAMPLE"
 msgstr "EXEMPLO"
 
+msgid "Sample Text"
+msgstr ""
+
 msgid "Sat:"
 msgstr "Sat.:"
 
@@ -7181,6 +7208,12 @@ msgstr "Espaço antes: {pt} pt"
 
 msgid "Spacing (pt):"
 msgstr "Espaçamento (pt):"
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
+msgstr ""
 
 msgid "Spain"
 msgstr "Espanha"
@@ -8655,6 +8688,9 @@ msgstr "{count} de {total} páginas serão impressas"
 
 msgid "{count} of {total} recipients will be merged."
 msgstr "{count} de {total} destinatários serão mesclados."
+
+msgid "{field} must be from {min} to {max}"
+msgstr ""
 
 msgid "{field}, record {n}"
 msgstr "{field}, registro {n}"

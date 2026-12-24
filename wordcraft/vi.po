@@ -37,6 +37,9 @@ msgstr "1. Hạn chế định dạng"
 msgid "1.5 Line Spacing"
 msgstr "Giãn dòng 1,5"
 
+msgid "1.5 lines"
+msgstr ""
+
 msgid "1/4 Em Space"
 msgstr "Khoảng trắng 1/4 em"
 
@@ -375,6 +378,9 @@ msgstr "Tiếng Afrikaans"
 msgid "After"
 msgstr ""
 
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr "Sau:"
 
@@ -634,6 +640,9 @@ msgstr "Trợ lý"
 msgid "Assistant Suggestions"
 msgstr "Gợi ý của trợ lý"
 
+msgid "At"
+msgstr ""
+
 msgid "At least"
 msgstr "Tối thiểu"
 
@@ -806,6 +815,9 @@ msgid "Bayes' rule"
 msgstr "Quy tắc Bayes"
 
 msgid "Before"
+msgstr ""
+
+msgid "Before text"
 msgstr ""
 
 msgid "Before:"
@@ -1023,6 +1035,9 @@ msgstr "Thư viện dấu đầu dòng"
 
 msgid "Bullets"
 msgstr "Dấu đầu dòng"
+
+msgid "By"
+msgstr ""
 
 msgid "By author"
 msgstr "Theo tác giả"
@@ -3248,6 +3263,9 @@ msgstr ""
 msgid "H:"
 msgstr "Cao:"
 
+msgid "Hanging"
+msgstr ""
+
 msgid "Hanging Indent"
 msgstr "Thụt lề treo"
 
@@ -3929,6 +3947,9 @@ msgstr "Căn chỉnh phương trình trên dòng riêng"
 
 msgid "Justified"
 msgstr "Căn đều"
+
+msgid "Justify low"
+msgstr ""
 
 msgid "Kazakhstan"
 msgstr "Kazakhstan"
@@ -4702,6 +4723,9 @@ msgstr "Danh sách đa cấp"
 
 msgid "Multilevel List Library"
 msgstr "Thư viện danh sách đa cấp"
+
+msgid "Multiple"
+msgstr ""
 
 msgid "Multiple Pages"
 msgstr "Nhiều trang"
@@ -6399,6 +6423,9 @@ msgstr "CV"
 msgid "SAMPLE"
 msgstr "BẢN MẪU"
 
+msgid "Sample Text"
+msgstr ""
+
 msgid "Sat:"
 msgstr "Độ bão hòa:"
 
@@ -7181,6 +7208,12 @@ msgstr "Khoảng cách trước: {pt} pt"
 
 msgid "Spacing (pt):"
 msgstr "Khoảng cách (pt):"
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
+msgstr ""
 
 msgid "Spain"
 msgstr "Tây Ban Nha"
@@ -8655,6 +8688,9 @@ msgstr "Sẽ in {count} trong số {total} trang"
 
 msgid "{count} of {total} recipients will be merged."
 msgstr "Sẽ phối {count} trên {total} người nhận."
+
+msgid "{field} must be from {min} to {max}"
+msgstr ""
 
 msgid "{field}, record {n}"
 msgstr ""

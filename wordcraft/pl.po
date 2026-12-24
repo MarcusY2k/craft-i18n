@@ -37,6 +37,9 @@ msgstr "1. Ograniczenia formatowania"
 msgid "1.5 Line Spacing"
 msgstr "Interlinia 1,5"
 
+msgid "1.5 lines"
+msgstr ""
+
 msgid "1/4 Em Space"
 msgstr "Spacja 1/4 firetu"
 
@@ -375,6 +378,9 @@ msgstr "afrikaans"
 msgid "After"
 msgstr ""
 
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr "Po:"
 
@@ -634,6 +640,9 @@ msgstr "Asystent"
 msgid "Assistant Suggestions"
 msgstr "Sugestie asystenta"
 
+msgid "At"
+msgstr ""
+
 msgid "At least"
 msgstr "Co najmniej"
 
@@ -806,6 +815,9 @@ msgid "Bayes' rule"
 msgstr "Twierdzenie Bayesa"
 
 msgid "Before"
+msgstr ""
+
+msgid "Before text"
 msgstr ""
 
 msgid "Before:"
@@ -1023,6 +1035,9 @@ msgstr "Biblioteka punktorów"
 
 msgid "Bullets"
 msgstr "Punktory"
+
+msgid "By"
+msgstr ""
 
 msgid "By author"
 msgstr "Według autora"
@@ -3248,6 +3263,9 @@ msgstr ""
 msgid "H:"
 msgstr "Wys.:"
 
+msgid "Hanging"
+msgstr ""
+
 msgid "Hanging Indent"
 msgstr "Wysunięcie"
 
@@ -3929,6 +3947,9 @@ msgstr "Wyrównanie równania wyświetlanego w osobnym wierszu"
 
 msgid "Justified"
 msgstr "Wyjustowany"
+
+msgid "Justify low"
+msgstr ""
 
 msgid "Kazakhstan"
 msgstr "Kazachstan"
@@ -4702,6 +4723,9 @@ msgstr "Lista wielopoziomowa"
 
 msgid "Multilevel List Library"
 msgstr "Biblioteka list wielopoziomowych"
+
+msgid "Multiple"
+msgstr ""
 
 msgid "Multiple Pages"
 msgstr "Wiele stron"
@@ -6399,6 +6423,9 @@ msgstr "Życiorys"
 msgid "SAMPLE"
 msgstr "WZÓR"
 
+msgid "Sample Text"
+msgstr ""
+
 msgid "Sat:"
 msgstr "Nasycenie:"
 
@@ -7181,6 +7208,12 @@ msgstr "Odstęp przed: {pt} pt"
 
 msgid "Spacing (pt):"
 msgstr "Odstępy (pt):"
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
+msgstr ""
 
 msgid "Spain"
 msgstr "Hiszpania"
@@ -8655,6 +8688,9 @@ msgstr "Zostanie wydrukowanych {count} z {total} stron"
 
 msgid "{count} of {total} recipients will be merged."
 msgstr "Adresaci do scalenia: {count} z {total}."
+
+msgid "{field} must be from {min} to {max}"
+msgstr ""
 
 msgid "{field}, record {n}"
 msgstr ""

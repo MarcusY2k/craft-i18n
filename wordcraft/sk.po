@@ -38,6 +38,9 @@ msgstr "1. Obmedzenia formátovania"
 msgid "1.5 Line Spacing"
 msgstr "Riadkovanie 1,5"
 
+msgid "1.5 lines"
+msgstr ""
+
 msgid "1/4 Em Space"
 msgstr "Štvrtinová medzera em"
 
@@ -391,6 +394,9 @@ msgstr "afrikánčina"
 msgid "After"
 msgstr "Za"
 
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr "Za:"
 
@@ -664,6 +670,9 @@ msgstr "Asistent"
 msgid "Assistant Suggestions"
 msgstr "Návrhy asistenta"
 
+msgid "At"
+msgstr ""
+
 msgid "At least"
 msgstr "Najmenej"
 
@@ -840,6 +849,9 @@ msgstr "Bayesovo pravidlo"
 #, fuzzy
 msgid "Before"
 msgstr "Pred"
+
+msgid "Before text"
+msgstr ""
 
 msgid "Before:"
 msgstr "Pred:"
@@ -1062,6 +1074,9 @@ msgstr "Knižnica odrážok"
 
 msgid "Bullets"
 msgstr "Odrážky"
+
+msgid "By"
+msgstr ""
 
 msgid "By author"
 msgstr "Podľa autora"
@@ -3386,6 +3401,9 @@ msgstr "Gudžarátčina"
 msgid "H:"
 msgstr "V:"
 
+msgid "Hanging"
+msgstr ""
+
 msgid "Hanging Indent"
 msgstr "Predsadenie"
 
@@ -4087,6 +4105,9 @@ msgstr "Zarovnanie zobrazenej rovnice"
 
 msgid "Justified"
 msgstr "Zarovnané do bloku"
+
+msgid "Justify low"
+msgstr ""
 
 msgid "Kazakhstan"
 msgstr "Kazachstan"
@@ -4884,6 +4905,9 @@ msgstr "Viacúrovňový zoznam"
 
 msgid "Multilevel List Library"
 msgstr "Knižnica viacúrovňových zoznamov"
+
+msgid "Multiple"
+msgstr ""
 
 msgid "Multiple Pages"
 msgstr "Viac strán"
@@ -6645,6 +6669,9 @@ msgstr "Životopis"
 msgid "SAMPLE"
 msgstr "UKÁŽKA"
 
+msgid "Sample Text"
+msgstr ""
+
 msgid "Sat:"
 msgstr "So:"
 
@@ -7462,6 +7489,12 @@ msgstr "Medzera pred: {pt} b"
 
 msgid "Spacing (pt):"
 msgstr "Rozostupy (b):"
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
+msgstr ""
 
 msgid "Spain"
 msgstr "Španielsko"
@@ -9014,6 +9047,9 @@ msgstr "Počet strán na tlač: {count} z {total}"
 
 msgid "{count} of {total} recipients will be merged."
 msgstr "Príjemcovia na zlúčenie: {count} z {total}."
+
+msgid "{field} must be from {min} to {max}"
+msgstr ""
 
 #, fuzzy
 msgid "{field}, record {n}"

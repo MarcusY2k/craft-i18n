@@ -37,6 +37,9 @@ msgstr "1. ફૉર્મેટિંગ પર પ્રતિબંધ"
 msgid "1.5 Line Spacing"
 msgstr "1.5 લીટી-અંતર"
 
+msgid "1.5 lines"
+msgstr ""
+
 msgid "1/4 Em Space"
 msgstr "1/4 એમ જગ્યા"
 
@@ -375,6 +378,9 @@ msgstr "આફ્રિકાન્સ"
 msgid "After"
 msgstr "પછી"
 
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr "પછી:"
 
@@ -634,6 +640,9 @@ msgstr ""
 msgid "Assistant Suggestions"
 msgstr ""
 
+msgid "At"
+msgstr ""
+
 msgid "At least"
 msgstr "ઓછામાં ઓછું"
 
@@ -807,6 +816,9 @@ msgstr "બેયસનો નિયમ"
 
 msgid "Before"
 msgstr "પહેલાં"
+
+msgid "Before text"
+msgstr ""
 
 msgid "Before:"
 msgstr "પહેલાં:"
@@ -1023,6 +1035,9 @@ msgstr "બુલેટ લાઇબ્રેરી"
 
 msgid "Bullets"
 msgstr "બુલેટ"
+
+msgid "By"
+msgstr ""
 
 msgid "By author"
 msgstr "લેખક મુજબ"
@@ -3248,6 +3263,9 @@ msgstr "ગુજરાતી"
 msgid "H:"
 msgstr ""
 
+msgid "Hanging"
+msgstr ""
+
 msgid "Hanging Indent"
 msgstr "હેંગિંગ ઇન્ડેન્ટ"
 
@@ -3929,6 +3947,9 @@ msgstr "અલગ લીટીના સમીકરણની ગોઠવણી
 
 msgid "Justified"
 msgstr "બંને બાજુ સરખું"
+
+msgid "Justify low"
+msgstr ""
 
 msgid "Kazakhstan"
 msgstr "કઝાખસ્તાન"
@@ -4701,6 +4722,9 @@ msgstr "બહુસ્તરીય યાદી"
 
 msgid "Multilevel List Library"
 msgstr "બહુસ્તરીય યાદી લાઇબ્રેરી"
+
+msgid "Multiple"
+msgstr ""
 
 msgid "Multiple Pages"
 msgstr "અનેક પાનાં"
@@ -6398,6 +6422,9 @@ msgstr "રિઝ્યુમે"
 msgid "SAMPLE"
 msgstr "નમૂનો"
 
+msgid "Sample Text"
+msgstr ""
+
 msgid "Sat:"
 msgstr ""
 
@@ -7180,6 +7207,12 @@ msgstr "પહેલાં જગ્યા: {pt} pt"
 
 msgid "Spacing (pt):"
 msgstr "અંતર (pt):"
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
+msgstr ""
 
 msgid "Spain"
 msgstr "સ્પેન"
@@ -8654,6 +8687,9 @@ msgstr "{total}માંથી {count} પાનાં છપાશે"
 
 msgid "{count} of {total} recipients will be merged."
 msgstr "{total}માંથી {count} પ્રાપ્તકર્તાઓ મર્જ થશે."
+
+msgid "{field} must be from {min} to {max}"
+msgstr ""
 
 msgid "{field}, record {n}"
 msgstr "{field}, રેકોર્ડ {n}"

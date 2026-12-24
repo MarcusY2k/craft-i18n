@@ -37,6 +37,9 @@ msgstr "1. הגבלות עיצוב"
 msgid "1.5 Line Spacing"
 msgstr "מרווח שורות 1.5"
 
+msgid "1.5 lines"
+msgstr ""
+
 msgid "1/4 Em Space"
 msgstr "רווח של 1/4 Em"
 
@@ -375,6 +378,9 @@ msgstr "אפריקאנס"
 msgid "After"
 msgstr "אחרי"
 
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr "אחרי:"
 
@@ -634,6 +640,9 @@ msgstr "עוזר"
 msgid "Assistant Suggestions"
 msgstr "הצעות העוזר"
 
+msgid "At"
+msgstr ""
+
 msgid "At least"
 msgstr "לפחות"
 
@@ -807,6 +816,9 @@ msgstr "כלל בייס"
 
 msgid "Before"
 msgstr "לפני"
+
+msgid "Before text"
+msgstr ""
 
 msgid "Before:"
 msgstr "לפני:"
@@ -1023,6 +1035,9 @@ msgstr "ספריית תבליטים"
 
 msgid "Bullets"
 msgstr "תבליטים"
+
+msgid "By"
+msgstr ""
 
 msgid "By author"
 msgstr "לפי מחבר"
@@ -3248,6 +3263,9 @@ msgstr ""
 msgid "H:"
 msgstr "ג:"
 
+msgid "Hanging"
+msgstr ""
+
 msgid "Hanging Indent"
 msgstr "כניסה תלויה"
 
@@ -3929,6 +3947,9 @@ msgstr "יישור של משוואת תצוגה"
 
 msgid "Justified"
 msgstr "מיושר לשני הצדדים"
+
+msgid "Justify low"
+msgstr ""
 
 msgid "Kazakhstan"
 msgstr "קזחסטן"
@@ -4702,6 +4723,9 @@ msgstr "רשימה מרובת רמות"
 
 msgid "Multilevel List Library"
 msgstr "ספריית רשימות מרובות רמות"
+
+msgid "Multiple"
+msgstr ""
 
 msgid "Multiple Pages"
 msgstr "עמודים מרובים"
@@ -6399,6 +6423,9 @@ msgstr "קורות חיים"
 msgid "SAMPLE"
 msgstr "דוגמה"
 
+msgid "Sample Text"
+msgstr ""
+
 msgid "Sat:"
 msgstr "ש':"
 
@@ -7181,6 +7208,12 @@ msgstr "ריווח לפני: {pt} נק'"
 
 msgid "Spacing (pt):"
 msgstr "ריווח (נק'):"
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
+msgstr ""
 
 msgid "Spain"
 msgstr "ספרד"
@@ -8655,6 +8688,9 @@ msgstr "יודפסו {count} מתוך {total} עמודים"
 
 msgid "{count} of {total} recipients will be merged."
 msgstr "ימוזגו {count} מתוך {total} נמענים."
+
+msgid "{field} must be from {min} to {max}"
+msgstr ""
 
 msgid "{field}, record {n}"
 msgstr ""

@@ -37,6 +37,9 @@ msgstr "1. 格式設定限制"
 msgid "1.5 Line Spacing"
 msgstr "1.5 倍行距"
 
+msgid "1.5 lines"
+msgstr ""
+
 msgid "1/4 Em Space"
 msgstr "1/4 全形空格"
 
@@ -375,6 +378,9 @@ msgstr "南非荷蘭文"
 msgid "After"
 msgstr ""
 
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr "段落後："
 
@@ -634,6 +640,9 @@ msgstr "助理"
 msgid "Assistant Suggestions"
 msgstr "助理建議"
 
+msgid "At"
+msgstr ""
+
 msgid "At least"
 msgstr "最小"
 
@@ -806,6 +815,9 @@ msgid "Bayes' rule"
 msgstr ""
 
 msgid "Before"
+msgstr ""
+
+msgid "Before text"
 msgstr ""
 
 msgid "Before:"
@@ -1023,6 +1035,9 @@ msgstr "項目符號庫"
 
 msgid "Bullets"
 msgstr "項目符號"
+
+msgid "By"
+msgstr ""
 
 msgid "By author"
 msgstr "依作者"
@@ -3248,6 +3263,9 @@ msgstr ""
 msgid "H:"
 msgstr "高："
 
+msgid "Hanging"
+msgstr ""
+
 msgid "Hanging Indent"
 msgstr "首行凸排"
 
@@ -3929,6 +3947,9 @@ msgstr ""
 
 msgid "Justified"
 msgstr "左右對齊"
+
+msgid "Justify low"
+msgstr ""
 
 msgid "Kazakhstan"
 msgstr "哈薩克"
@@ -4702,6 +4723,9 @@ msgstr "多層次清單"
 
 msgid "Multilevel List Library"
 msgstr "多層次清單庫"
+
+msgid "Multiple"
+msgstr ""
 
 msgid "Multiple Pages"
 msgstr "多頁"
@@ -6399,6 +6423,9 @@ msgstr "履歷"
 msgid "SAMPLE"
 msgstr ""
 
+msgid "Sample Text"
+msgstr ""
+
 msgid "Sat:"
 msgstr "飽和度:"
 
@@ -7181,6 +7208,12 @@ msgstr "段落前間距：{pt} 點"
 
 msgid "Spacing (pt):"
 msgstr "間距（點）："
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
+msgstr ""
 
 msgid "Spain"
 msgstr "西班牙"
@@ -8655,6 +8688,9 @@ msgstr "將列印 {total} 頁中的 {count} 頁"
 
 msgid "{count} of {total} recipients will be merged."
 msgstr "將合併 {total} 位收件者中的 {count} 位。"
+
+msgid "{field} must be from {min} to {max}"
+msgstr ""
 
 msgid "{field}, record {n}"
 msgstr ""

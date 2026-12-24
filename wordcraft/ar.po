@@ -37,6 +37,9 @@ msgstr "1. قيود التنسيق"
 msgid "1.5 Line Spacing"
 msgstr "تباعد أسطر 1.5"
 
+msgid "1.5 lines"
+msgstr ""
+
 msgid "1/4 Em Space"
 msgstr "مسافة ربع Em"
 
@@ -376,6 +379,9 @@ msgstr "الأفريكانية"
 msgid "After"
 msgstr ""
 
+msgid "After text"
+msgstr ""
+
 msgid "After:"
 msgstr "بعد:"
 
@@ -636,6 +642,9 @@ msgstr "المساعد"
 msgid "Assistant Suggestions"
 msgstr "اقتراحات المساعد"
 
+msgid "At"
+msgstr ""
+
 msgid "At least"
 msgstr "على الأقل"
 
@@ -809,6 +818,9 @@ msgid "Bayes' rule"
 msgstr "قاعدة بايز"
 
 msgid "Before"
+msgstr ""
+
+msgid "Before text"
 msgstr ""
 
 msgid "Before:"
@@ -1027,6 +1039,9 @@ msgstr "مكتبة التعداد النقطي"
 
 msgid "Bullets"
 msgstr "تعداد نقطي"
+
+msgid "By"
+msgstr ""
 
 msgid "By author"
 msgstr "حسب المؤلف"
@@ -3267,6 +3282,9 @@ msgstr ""
 msgid "H:"
 msgstr "ع:"
 
+msgid "Hanging"
+msgstr ""
+
 msgid "Hanging Indent"
 msgstr "مسافة بادئة معلّقة"
 
@@ -3955,6 +3973,9 @@ msgstr "محاذاة معادلة العرض"
 
 msgid "Justified"
 msgstr "مضبوط"
+
+msgid "Justify low"
+msgstr ""
 
 msgid "Kazakhstan"
 msgstr "كازاخستان"
@@ -4735,6 +4756,9 @@ msgstr "قائمة متعددة المستويات"
 
 msgid "Multilevel List Library"
 msgstr "مكتبة القوائم متعددة المستويات"
+
+msgid "Multiple"
+msgstr ""
 
 msgid "Multiple Pages"
 msgstr "صفحات متعددة"
@@ -6434,6 +6458,9 @@ msgstr "سيرة ذاتية"
 msgid "SAMPLE"
 msgstr "SAMPLE"
 
+msgid "Sample Text"
+msgstr ""
+
 msgid "Sat:"
 msgstr "التشبع:"
 
@@ -7216,6 +7243,12 @@ msgstr "المسافة قبل: {pt} نقطة"
 
 msgid "Spacing (pt):"
 msgstr "التباعد (نقطة):"
+
+msgid "Spacing after"
+msgstr ""
+
+msgid "Spacing before"
+msgstr ""
 
 msgid "Spain"
 msgstr "إسبانيا"
@@ -8697,6 +8730,9 @@ msgstr "الصفحات التي ستُطبع: {count} من {total}"
 
 msgid "{count} of {total} recipients will be merged."
 msgstr "المستلمون الذين سيُدمجون: {count} من {total}."
+
+msgid "{field} must be from {min} to {max}"
+msgstr ""
 
 msgid "{field}, record {n}"
 msgstr "{field}، السجل {n}"
