@@ -44,6 +44,9 @@ msgstr ""
 msgid "100%"
 msgstr ""
 
+msgid "1×"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr ""
 
@@ -2859,6 +2862,9 @@ msgstr ""
 msgid "Filter Recipients"
 msgstr ""
 
+msgid "Find in list"
+msgstr ""
+
 msgid "Find in list:"
 msgstr ""
 
@@ -4508,6 +4514,9 @@ msgstr ""
 msgid "Mark\nEntry"
 msgstr ""
 
+msgid "Markdown"
+msgstr ""
+
 msgid "Markdown (*.md)"
 msgstr ""
 
@@ -5472,6 +5481,9 @@ msgstr ""
 msgid "Page {page}"
 msgstr ""
 
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
+
 msgid "Page\nBorders"
 msgstr ""
 
@@ -5590,6 +5602,9 @@ msgid "Pastes the clipboard's picture."
 msgstr ""
 
 msgid "Paused"
+msgstr ""
+
+msgid "PDF"
 msgstr ""
 
 msgid "PDF document (*.pdf)"
@@ -8855,6 +8870,9 @@ msgid "{size} pt"
 msgstr ""
 
 msgid "{status} (not compared: {items})"
+msgstr ""
+
+msgid "{version} ({build})"
 msgstr ""
 
 msgid "{width} × {height} mm"

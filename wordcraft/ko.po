@@ -46,6 +46,9 @@ msgstr "1/4 전각 공백"
 msgid "100%"
 msgstr ""
 
+msgid "1×"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr "빈 행렬 1×2"
 
@@ -2861,6 +2864,9 @@ msgstr "거르기와 정렬"
 msgid "Filter Recipients"
 msgstr "받는 사람 필터"
 
+msgid "Find in list"
+msgstr ""
+
 msgid "Find in list:"
 msgstr "목록에서 찾기:"
 
@@ -4511,6 +4517,9 @@ msgstr "인용\n표시"
 msgid "Mark\nEntry"
 msgstr "항목\n표시"
 
+msgid "Markdown"
+msgstr ""
+
 msgid "Markdown (*.md)"
 msgstr "Markdown (*.md)"
 
@@ -5475,6 +5484,9 @@ msgstr "전체 X/Y페이지"
 msgid "Page {page}"
 msgstr "{page}페이지"
 
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
+
 msgid "Page\nBorders"
 msgstr "페이지\n테두리"
 
@@ -5594,6 +5606,9 @@ msgstr "클립보드의 그림을 붙여넣습니다."
 
 msgid "Paused"
 msgstr "일시 정지됨"
+
+msgid "PDF"
+msgstr ""
 
 msgid "PDF document (*.pdf)"
 msgstr "PDF 문서 (*.pdf)"
@@ -8852,6 +8867,9 @@ msgid "{size} pt"
 msgstr "{size} pt"
 
 msgid "{status} (not compared: {items})"
+msgstr ""
+
+msgid "{version} ({build})"
 msgstr ""
 
 msgid "{width} × {height} mm"

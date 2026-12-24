@@ -46,6 +46,9 @@ msgstr "Κενό 1/4 em"
 msgid "100%"
 msgstr ""
 
+msgid "1×"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr "Κενός πίνακας 1×2"
 
@@ -2861,6 +2864,9 @@ msgstr "Φιλτράρισμα και ταξινόμηση"
 msgid "Filter Recipients"
 msgstr "Φιλτράρισμα παραληπτών"
 
+msgid "Find in list"
+msgstr ""
+
 msgid "Find in list:"
 msgstr "Εύρεση στη λίστα:"
 
@@ -4511,6 +4517,9 @@ msgstr "Επισήμανση\nπαραπομπής"
 msgid "Mark\nEntry"
 msgstr "Επισήμανση\nκαταχώρησης"
 
+msgid "Markdown"
+msgstr ""
+
 msgid "Markdown (*.md)"
 msgstr "Markdown (*.md)"
 
@@ -5475,6 +5484,9 @@ msgstr "Σελίδα X από Y"
 msgid "Page {page}"
 msgstr "Σελίδα {page}"
 
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
+
 msgid "Page\nBorders"
 msgstr "Περιγράμματα\nσελίδας"
 
@@ -5594,6 +5606,9 @@ msgstr "Επικολλά την εικόνα του προχείρου."
 
 msgid "Paused"
 msgstr "Σε παύση"
+
+msgid "PDF"
+msgstr ""
 
 msgid "PDF document (*.pdf)"
 msgstr "Έγγραφο PDF (*.pdf)"
@@ -8860,6 +8875,9 @@ msgid "{size} pt"
 msgstr "{size} pt"
 
 msgid "{status} (not compared: {items})"
+msgstr ""
+
+msgid "{version} ({build})"
 msgstr ""
 
 msgid "{width} × {height} mm"

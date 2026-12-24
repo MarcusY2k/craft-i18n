@@ -46,6 +46,9 @@ msgstr "Presledek 1/4 em"
 msgid "100%"
 msgstr ""
 
+msgid "1×"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr "Prazna matrika 1×2"
 
@@ -2861,6 +2864,9 @@ msgstr "Filtriranje in razvrščanje"
 msgid "Filter Recipients"
 msgstr "Filtriraj prejemnike"
 
+msgid "Find in list"
+msgstr ""
+
 msgid "Find in list:"
 msgstr "Find in list:"
 
@@ -4511,6 +4517,9 @@ msgstr "Označi\ncitat"
 msgid "Mark\nEntry"
 msgstr "Označi\nvnos"
 
+msgid "Markdown"
+msgstr ""
+
 msgid "Markdown (*.md)"
 msgstr "Markdown (*.md)"
 
@@ -5475,6 +5484,9 @@ msgstr "Stran X od Y"
 msgid "Page {page}"
 msgstr "Stran {page}"
 
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
+
 msgid "Page\nBorders"
 msgstr "Obrobe\nstrani"
 
@@ -5594,6 +5606,9 @@ msgstr "Prilepi sliko iz odložišča."
 
 msgid "Paused"
 msgstr "Začasno ustavljeno"
+
+msgid "PDF"
+msgstr ""
 
 msgid "PDF document (*.pdf)"
 msgstr "Dokument PDF (*.pdf)"
@@ -8876,6 +8891,9 @@ msgid "{size} pt"
 msgstr "{size} pt"
 
 msgid "{status} (not compared: {items})"
+msgstr ""
+
+msgid "{version} ({build})"
 msgstr ""
 
 msgid "{width} × {height} mm"

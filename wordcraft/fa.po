@@ -46,6 +46,9 @@ msgstr "فاصلهٔ یک‌چهارم Em"
 msgid "100%"
 msgstr ""
 
+msgid "1×"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr "ماتریس خالی ۱×۲"
 
@@ -2861,6 +2864,9 @@ msgstr "پالایش و مرتب‌سازی"
 msgid "Filter Recipients"
 msgstr "پالایش گیرندگان"
 
+msgid "Find in list"
+msgstr ""
+
 msgid "Find in list:"
 msgstr "یافتن در فهرست:"
 
@@ -4511,6 +4517,9 @@ msgstr "علامت‌گذاری\nارجاع"
 msgid "Mark\nEntry"
 msgstr "علامت‌گذاری\nمدخل"
 
+msgid "Markdown"
+msgstr ""
+
 msgid "Markdown (*.md)"
 msgstr "Markdown (*.md)"
 
@@ -5475,6 +5484,9 @@ msgstr "صفحهٔ X از Y"
 msgid "Page {page}"
 msgstr "صفحهٔ {page}"
 
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
+
 msgid "Page\nBorders"
 msgstr "حاشیه‌های\nصفحه"
 
@@ -5594,6 +5606,9 @@ msgstr "تصویر کلیپ‌بورد را می‌چسباند."
 
 msgid "Paused"
 msgstr "مکث‌شده"
+
+msgid "PDF"
+msgstr ""
 
 msgid "PDF document (*.pdf)"
 msgstr "سند PDF (*.pdf)"
@@ -8860,6 +8875,9 @@ msgid "{size} pt"
 msgstr "{size} pt"
 
 msgid "{status} (not compared: {items})"
+msgstr ""
+
+msgid "{version} ({build})"
 msgstr ""
 
 msgid "{width} × {height} mm"

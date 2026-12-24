@@ -46,6 +46,9 @@ msgstr "مسافة ربع Em"
 msgid "100%"
 msgstr "100%"
 
+msgid "1×"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr "مصفوفة فارغة 1×2"
 
@@ -2876,6 +2879,9 @@ msgstr "التصفية والفرز"
 msgid "Filter Recipients"
 msgstr "تصفية المستلمين"
 
+msgid "Find in list"
+msgstr ""
+
 msgid "Find in list:"
 msgstr "البحث في القائمة:"
 
@@ -4543,6 +4549,9 @@ msgstr "وضع علامة على\nالاستشهاد"
 msgid "Mark\nEntry"
 msgstr "وضع علامة على\nإدخال الفهرس"
 
+msgid "Markdown"
+msgstr ""
+
 msgid "Markdown (*.md)"
 msgstr "Markdown (*.md)"
 
@@ -5510,6 +5519,9 @@ msgstr "الصفحة X من Y"
 msgid "Page {page}"
 msgstr "الصفحة {page}"
 
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
+
 msgid "Page\nBorders"
 msgstr "حدود\nالصفحة"
 
@@ -5629,6 +5641,9 @@ msgstr "يلصق صورة الحافظة."
 
 msgid "Paused"
 msgstr "متوقف مؤقتًا"
+
+msgid "PDF"
+msgstr ""
 
 msgid "PDF document (*.pdf)"
 msgstr "مستند PDF (*.pdf)"
@@ -8939,6 +8954,9 @@ msgid "{size} pt"
 msgstr "{size} نقطة"
 
 msgid "{status} (not compared: {items})"
+msgstr ""
+
+msgid "{version} ({build})"
 msgstr ""
 
 msgid "{width} × {height} mm"

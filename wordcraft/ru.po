@@ -46,6 +46,9 @@ msgstr "Узкий пробел"
 msgid "100%"
 msgstr ""
 
+msgid "1×"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr "Пустая матрица 1×2"
 
@@ -2861,6 +2864,9 @@ msgstr "Фильтр и сортировка"
 msgid "Filter Recipients"
 msgstr "Фильтр получателей"
 
+msgid "Find in list"
+msgstr ""
+
 msgid "Find in list:"
 msgstr "Найти в списке:"
 
@@ -4511,6 +4517,9 @@ msgstr "Пометить\nссылку"
 msgid "Mark\nEntry"
 msgstr "Пометить\nэлемент"
 
+msgid "Markdown"
+msgstr ""
+
 msgid "Markdown (*.md)"
 msgstr "Markdown (*.md)"
 
@@ -5475,6 +5484,9 @@ msgstr "Страница X из Y"
 msgid "Page {page}"
 msgstr "Страница {page}"
 
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
+
 msgid "Page\nBorders"
 msgstr "Границы\nстраниц"
 
@@ -5594,6 +5606,9 @@ msgstr "Вставляет рисунок из буфера обмена."
 
 msgid "Paused"
 msgstr "Приостановлено"
+
+msgid "PDF"
+msgstr ""
 
 msgid "PDF document (*.pdf)"
 msgstr "Документ PDF (*.pdf)"
@@ -8868,6 +8883,9 @@ msgid "{size} pt"
 msgstr "{size} пт"
 
 msgid "{status} (not compared: {items})"
+msgstr ""
+
+msgid "{version} ({build})"
 msgstr ""
 
 msgid "{width} × {height} mm"

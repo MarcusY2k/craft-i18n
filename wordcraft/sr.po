@@ -46,6 +46,9 @@ msgstr "Размак од 1/4 em"
 msgid "100%"
 msgstr ""
 
+msgid "1×"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr ""
 
@@ -2861,6 +2864,9 @@ msgstr "Филтрирање и сортирање"
 msgid "Filter Recipients"
 msgstr "Филтрирај примаоце"
 
+msgid "Find in list"
+msgstr ""
+
 msgid "Find in list:"
 msgstr "Пронађи на листи:"
 
@@ -4511,6 +4517,9 @@ msgstr "Означи\nцитат"
 msgid "Mark\nEntry"
 msgstr "Означи\nставку"
 
+msgid "Markdown"
+msgstr ""
+
 msgid "Markdown (*.md)"
 msgstr "Markdown (*.md)"
 
@@ -5475,6 +5484,9 @@ msgstr "Страна X од Y"
 msgid "Page {page}"
 msgstr "Страна {page}"
 
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
+
 msgid "Page\nBorders"
 msgstr "Ивице\nстране"
 
@@ -5594,6 +5606,9 @@ msgstr "Лепи слику из оставе."
 
 msgid "Paused"
 msgstr "Паузирано"
+
+msgid "PDF"
+msgstr ""
 
 msgid "PDF document (*.pdf)"
 msgstr "PDF документ (*.pdf)"
@@ -8868,6 +8883,9 @@ msgid "{size} pt"
 msgstr "{size} пт"
 
 msgid "{status} (not compared: {items})"
+msgstr ""
+
+msgid "{version} ({build})"
 msgstr ""
 
 msgid "{width} × {height} mm"

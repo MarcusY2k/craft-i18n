@@ -46,6 +46,9 @@ msgstr "רווח של 1/4 Em"
 msgid "100%"
 msgstr ""
 
+msgid "1×"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr "מטריצה ריקה 1×2"
 
@@ -2861,6 +2864,9 @@ msgstr "סינון ומיון"
 msgid "Filter Recipients"
 msgstr "סינון נמענים"
 
+msgid "Find in list"
+msgstr ""
+
 msgid "Find in list:"
 msgstr "חיפוש ברשימה:"
 
@@ -4511,6 +4517,9 @@ msgstr "סימון\nציטוט"
 msgid "Mark\nEntry"
 msgstr "סימון\nערך"
 
+msgid "Markdown"
+msgstr ""
+
 msgid "Markdown (*.md)"
 msgstr "Markdown (*.md)"
 
@@ -5475,6 +5484,9 @@ msgstr "עמוד X מתוך Y"
 msgid "Page {page}"
 msgstr "עמוד {page}"
 
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
+
 msgid "Page\nBorders"
 msgstr "גבולות\nעמוד"
 
@@ -5594,6 +5606,9 @@ msgstr "מדביק את התמונה שבלוח העריכה."
 
 msgid "Paused"
 msgstr "מושהה"
+
+msgid "PDF"
+msgstr ""
 
 msgid "PDF document (*.pdf)"
 msgstr "מסמך PDF (*.pdf)"
@@ -8868,6 +8883,9 @@ msgid "{size} pt"
 msgstr "{size} נק'"
 
 msgid "{status} (not compared: {items})"
+msgstr ""
+
+msgid "{version} ({build})"
 msgstr ""
 
 msgid "{width} × {height} mm"

@@ -46,6 +46,9 @@ msgstr "Espaço de 1/4 de eme"
 msgid "100%"
 msgstr ""
 
+msgid "1×"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr "Matriz vazia 1×2"
 
@@ -2861,6 +2864,9 @@ msgstr "Filtrar e classificar"
 msgid "Filter Recipients"
 msgstr "Filtrar destinatários"
 
+msgid "Find in list"
+msgstr ""
+
 msgid "Find in list:"
 msgstr "Localizar na lista:"
 
@@ -4511,6 +4517,9 @@ msgstr "Marcar\ncitação"
 msgid "Mark\nEntry"
 msgstr "Marcar\nentrada"
 
+msgid "Markdown"
+msgstr ""
+
 msgid "Markdown (*.md)"
 msgstr "Markdown (*.md)"
 
@@ -5475,6 +5484,9 @@ msgstr "Página X de Y"
 msgid "Page {page}"
 msgstr "Página {page}"
 
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
+
 msgid "Page\nBorders"
 msgstr "Bordas da\npágina"
 
@@ -5594,6 +5606,9 @@ msgstr "Cola a imagem da área de transferência."
 
 msgid "Paused"
 msgstr "Pausado"
+
+msgid "PDF"
+msgstr ""
 
 msgid "PDF document (*.pdf)"
 msgstr "Documento PDF (*.pdf)"
@@ -8866,6 +8881,9 @@ msgid "{size} pt"
 msgstr "{size} pt"
 
 msgid "{status} (not compared: {items})"
+msgstr ""
+
+msgid "{version} ({build})"
 msgstr ""
 
 msgid "{width} × {height} mm"

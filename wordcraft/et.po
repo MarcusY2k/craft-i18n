@@ -46,6 +46,9 @@ msgstr "1/4 Em-tühik"
 msgid "100%"
 msgstr ""
 
+msgid "1×"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr ""
 
@@ -2861,6 +2864,9 @@ msgstr "Filtreerimine ja sortimine"
 msgid "Filter Recipients"
 msgstr "Filtreeri adressaate"
 
+msgid "Find in list"
+msgstr ""
+
 msgid "Find in list:"
 msgstr "Otsi loendist:"
 
@@ -4511,6 +4517,9 @@ msgstr "Märgi\nõigusallikas"
 msgid "Mark\nEntry"
 msgstr "Märgi\nregistrikirje"
 
+msgid "Markdown"
+msgstr ""
+
 msgid "Markdown (*.md)"
 msgstr "Markdown (*.md)"
 
@@ -5475,6 +5484,9 @@ msgstr "Leht X / Y"
 msgid "Page {page}"
 msgstr "Leht {page}"
 
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
+
 msgid "Page\nBorders"
 msgstr "Lehe\näärised"
 
@@ -5594,6 +5606,9 @@ msgstr "Kleebib lõikelaual oleva pildi."
 
 msgid "Paused"
 msgstr "Peatatud"
+
+msgid "PDF"
+msgstr ""
 
 msgid "PDF document (*.pdf)"
 msgstr "PDF-dokument (*.pdf)"
@@ -8860,6 +8875,9 @@ msgid "{size} pt"
 msgstr "{size} pt"
 
 msgid "{status} (not compared: {items})"
+msgstr ""
+
+msgid "{version} ({build})"
 msgstr ""
 
 msgid "{width} × {height} mm"

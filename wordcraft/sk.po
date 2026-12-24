@@ -48,6 +48,9 @@ msgstr "Štvrtinová medzera em"
 msgid "100%"
 msgstr "100 %"
 
+msgid "1×"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr "Prázdna matica 1 × 2"
 
@@ -2983,6 +2986,9 @@ msgstr "Filtrovať a zoradiť"
 msgid "Filter Recipients"
 msgstr "Filtrovať príjemcov"
 
+msgid "Find in list"
+msgstr ""
+
 msgid "Find in list:"
 msgstr "Nájsť v zozname:"
 
@@ -4686,6 +4692,9 @@ msgstr "Označiť\ncitáciu"
 msgid "Mark\nEntry"
 msgstr "Označiť\npoložku"
 
+msgid "Markdown"
+msgstr ""
+
 msgid "Markdown (*.md)"
 msgstr "Markdown (*.md)"
 
@@ -5684,6 +5693,9 @@ msgstr "Strana X z Y"
 msgid "Page {page}"
 msgstr "Strana {page}"
 
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
+
 msgid "Page\nBorders"
 msgstr "Orámovanie\nstrán"
 
@@ -5809,6 +5821,9 @@ msgstr "Prilepí obrázok zo schránky."
 
 msgid "Paused"
 msgstr "Pozastavené"
+
+msgid "PDF"
+msgstr ""
 
 msgid "PDF document (*.pdf)"
 msgstr "Dokument PDF (*.pdf)"
@@ -9245,6 +9260,9 @@ msgstr "{size} b"
 #, fuzzy
 msgid "{status} (not compared: {items})"
 msgstr "{status} (neporovnané položky: {items})"
+
+msgid "{version} ({build})"
+msgstr ""
 
 msgid "{width} × {height} mm"
 msgstr "{width} × {height} mm"

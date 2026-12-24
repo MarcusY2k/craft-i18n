@@ -46,6 +46,9 @@ msgstr "1/4 全形空格"
 msgid "100%"
 msgstr ""
 
+msgid "1×"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr ""
 
@@ -2861,6 +2864,9 @@ msgstr "篩選與排序"
 msgid "Filter Recipients"
 msgstr "篩選收件者"
 
+msgid "Find in list"
+msgstr ""
+
 msgid "Find in list:"
 msgstr "在清單中尋找："
 
@@ -4511,6 +4517,9 @@ msgstr "標記引文"
 msgid "Mark\nEntry"
 msgstr "標記項目"
 
+msgid "Markdown"
+msgstr ""
+
 msgid "Markdown (*.md)"
 msgstr "Markdown (*.md)"
 
@@ -5475,6 +5484,9 @@ msgstr "第 X 頁，共 Y 頁"
 msgid "Page {page}"
 msgstr "第 {page} 頁"
 
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
+
 msgid "Page\nBorders"
 msgstr "頁面框線"
 
@@ -5594,6 +5606,9 @@ msgstr "貼上剪貼簿中的圖片。"
 
 msgid "Paused"
 msgstr "已暫停"
+
+msgid "PDF"
+msgstr ""
 
 msgid "PDF document (*.pdf)"
 msgstr "PDF 文件 (*.pdf)"
@@ -8852,6 +8867,9 @@ msgid "{size} pt"
 msgstr "{size} 點"
 
 msgid "{status} (not compared: {items})"
+msgstr ""
+
+msgid "{version} ({build})"
 msgstr ""
 
 msgid "{width} × {height} mm"

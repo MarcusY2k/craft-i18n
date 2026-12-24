@@ -46,6 +46,9 @@ msgstr "1/4 एम स्पेस"
 msgid "100%"
 msgstr ""
 
+msgid "1×"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr "1×2 खाली मैट्रिक्स"
 
@@ -2861,6 +2864,9 @@ msgstr "फ़िल्टर और क्रमबद्ध करें"
 msgid "Filter Recipients"
 msgstr "प्राप्तकर्ता फ़िल्टर करें"
 
+msgid "Find in list"
+msgstr ""
+
 msgid "Find in list:"
 msgstr "सूची में खोजें:"
 
@@ -4511,6 +4517,9 @@ msgstr "उद्धरण\nचिह्नित करें"
 msgid "Mark\nEntry"
 msgstr "प्रविष्टि\nचिह्नित करें"
 
+msgid "Markdown"
+msgstr ""
+
 msgid "Markdown (*.md)"
 msgstr ""
 
@@ -5475,6 +5484,9 @@ msgstr "पृष्ठ X / Y"
 msgid "Page {page}"
 msgstr "पृष्ठ {page}"
 
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
+
 msgid "Page\nBorders"
 msgstr "पृष्ठ\nबॉर्डर"
 
@@ -5594,6 +5606,9 @@ msgstr "क्लिपबोर्ड का चित्र पेस्ट �
 
 msgid "Paused"
 msgstr "रुका हुआ"
+
+msgid "PDF"
+msgstr ""
 
 msgid "PDF document (*.pdf)"
 msgstr "PDF दस्तावेज़ (*.pdf)"
@@ -8861,6 +8876,9 @@ msgstr ""
 
 msgid "{status} (not compared: {items})"
 msgstr "{status} (तुलना नहीं की गई: {items})"
+
+msgid "{version} ({build})"
+msgstr ""
 
 msgid "{width} × {height} mm"
 msgstr ""

@@ -46,6 +46,9 @@ msgstr "Čtvrtčtverčíková mezera"
 msgid "100%"
 msgstr ""
 
+msgid "1×"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr "Prázdná matice 1×2"
 
@@ -2861,6 +2864,9 @@ msgstr "Filtrovat a seřadit"
 msgid "Filter Recipients"
 msgstr "Filtrovat příjemce"
 
+msgid "Find in list"
+msgstr ""
+
 msgid "Find in list:"
 msgstr "Najít v seznamu:"
 
@@ -4511,6 +4517,9 @@ msgstr "Označit\ncitaci"
 msgid "Mark\nEntry"
 msgstr "Označit\npoložku"
 
+msgid "Markdown"
+msgstr ""
+
 msgid "Markdown (*.md)"
 msgstr "Markdown (*.md)"
 
@@ -5475,6 +5484,9 @@ msgstr "Stránka X z Y"
 msgid "Page {page}"
 msgstr "Stránka {page}"
 
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
+
 msgid "Page\nBorders"
 msgstr "Ohraničení\nstránky"
 
@@ -5594,6 +5606,9 @@ msgstr "Vloží obrázek ze schránky."
 
 msgid "Paused"
 msgstr "Pozastaveno"
+
+msgid "PDF"
+msgstr ""
 
 msgid "PDF document (*.pdf)"
 msgstr "Dokument PDF (*.pdf)"
@@ -8868,6 +8883,9 @@ msgid "{size} pt"
 msgstr "{size} b."
 
 msgid "{status} (not compared: {items})"
+msgstr ""
+
+msgid "{version} ({build})"
 msgstr ""
 
 msgid "{width} × {height} mm"

@@ -46,6 +46,9 @@ msgstr "1/4 emspatie"
 msgid "100%"
 msgstr ""
 
+msgid "1×"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr "Lege matrix 1×2"
 
@@ -2861,6 +2864,9 @@ msgstr "Filteren en sorteren"
 msgid "Filter Recipients"
 msgstr "Geadresseerden filteren"
 
+msgid "Find in list"
+msgstr ""
+
 msgid "Find in list:"
 msgstr "Zoeken in lijst:"
 
@@ -4511,6 +4517,9 @@ msgstr "Citaat\nmarkeren"
 msgid "Mark\nEntry"
 msgstr "Item\nmarkeren"
 
+msgid "Markdown"
+msgstr ""
+
 msgid "Markdown (*.md)"
 msgstr "Markdown (*.md)"
 
@@ -5475,6 +5484,9 @@ msgstr "Pagina X van Y"
 msgid "Page {page}"
 msgstr "Pagina {page}"
 
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
+
 msgid "Page\nBorders"
 msgstr "Pagina-\nranden"
 
@@ -5594,6 +5606,9 @@ msgstr "Plakt de afbeelding van het klembord."
 
 msgid "Paused"
 msgstr "Gepauzeerd"
+
+msgid "PDF"
+msgstr ""
 
 msgid "PDF document (*.pdf)"
 msgstr "PDF-document (*.pdf)"
@@ -8860,6 +8875,9 @@ msgid "{size} pt"
 msgstr "{size} pt"
 
 msgid "{status} (not compared: {items})"
+msgstr ""
+
+msgid "{version} ({build})"
 msgstr ""
 
 msgid "{width} × {height} mm"

@@ -46,6 +46,9 @@ msgstr "Пробіл 1/4 кегля"
 msgid "100%"
 msgstr ""
 
+msgid "1×"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr ""
 
@@ -2861,6 +2864,9 @@ msgstr "Фільтр і сортування"
 msgid "Filter Recipients"
 msgstr "Фільтр одержувачів"
 
+msgid "Find in list"
+msgstr ""
+
 msgid "Find in list:"
 msgstr "Знайти в списку:"
 
@@ -4511,6 +4517,9 @@ msgstr "Позначити\nцитату"
 msgid "Mark\nEntry"
 msgstr "Позначити\nелемент"
 
+msgid "Markdown"
+msgstr ""
+
 msgid "Markdown (*.md)"
 msgstr "Markdown (*.md)"
 
@@ -5475,6 +5484,9 @@ msgstr "Сторінка X із Y"
 msgid "Page {page}"
 msgstr "Сторінка {page}"
 
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
+
 msgid "Page\nBorders"
 msgstr "Межі\nсторінки"
 
@@ -5594,6 +5606,9 @@ msgstr "Вставляє зображення з буфера обміну."
 
 msgid "Paused"
 msgstr "Призупинено"
+
+msgid "PDF"
+msgstr ""
 
 msgid "PDF document (*.pdf)"
 msgstr "Документ PDF (*.pdf)"
@@ -8868,6 +8883,9 @@ msgid "{size} pt"
 msgstr "{size} пт"
 
 msgid "{status} (not compared: {items})"
+msgstr ""
+
+msgid "{version} ({build})"
 msgstr ""
 
 msgid "{width} × {height} mm"

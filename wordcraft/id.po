@@ -46,6 +46,9 @@ msgstr "Spasi 1/4 Em"
 msgid "100%"
 msgstr ""
 
+msgid "1×"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr "Matriks Kosong 1×2"
 
@@ -2861,6 +2864,9 @@ msgstr "Saring dan Urutkan"
 msgid "Filter Recipients"
 msgstr "Saring Penerima"
 
+msgid "Find in list"
+msgstr ""
+
 msgid "Find in list:"
 msgstr "Cari dalam daftar:"
 
@@ -4511,6 +4517,9 @@ msgstr "Tandai\nSitasi"
 msgid "Mark\nEntry"
 msgstr "Tandai\nEntri"
 
+msgid "Markdown"
+msgstr ""
+
 msgid "Markdown (*.md)"
 msgstr "Markdown (*.md)"
 
@@ -5475,6 +5484,9 @@ msgstr "Halaman X dari Y"
 msgid "Page {page}"
 msgstr "Halaman {page}"
 
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
+
 msgid "Page\nBorders"
 msgstr "Batas\nHalaman"
 
@@ -5594,6 +5606,9 @@ msgstr "Menempelkan gambar dari papan klip."
 
 msgid "Paused"
 msgstr "Dijeda"
+
+msgid "PDF"
+msgstr ""
 
 msgid "PDF document (*.pdf)"
 msgstr "Dokumen PDF (*.pdf)"
@@ -8852,6 +8867,9 @@ msgid "{size} pt"
 msgstr "{size} pt"
 
 msgid "{status} (not compared: {items})"
+msgstr ""
+
+msgid "{version} ({build})"
 msgstr ""
 
 msgid "{width} × {height} mm"

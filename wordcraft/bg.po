@@ -46,6 +46,9 @@ msgstr "1/4 Em интервал"
 msgid "100%"
 msgstr ""
 
+msgid "1×"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr "Празна матрица 1×2"
 
@@ -2861,6 +2864,9 @@ msgstr "Филтриране и сортиране"
 msgid "Filter Recipients"
 msgstr "Филтриране на получателите"
 
+msgid "Find in list"
+msgstr ""
+
 msgid "Find in list:"
 msgstr "Търсене в списъка:"
 
@@ -4511,6 +4517,9 @@ msgstr "Маркиране\nна цитиране"
 msgid "Mark\nEntry"
 msgstr "Маркиране\nна запис"
 
+msgid "Markdown"
+msgstr ""
+
 msgid "Markdown (*.md)"
 msgstr "Markdown (*.md)"
 
@@ -5475,6 +5484,9 @@ msgstr "Страница X от Y"
 msgid "Page {page}"
 msgstr "Страница {page}"
 
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
+
 msgid "Page\nBorders"
 msgstr "Рамки на\nстраницата"
 
@@ -5594,6 +5606,9 @@ msgstr "Поставя картината от клипборда."
 
 msgid "Paused"
 msgstr "На пауза"
+
+msgid "PDF"
+msgstr ""
 
 msgid "PDF document (*.pdf)"
 msgstr "PDF документ (*.pdf)"
@@ -8860,6 +8875,9 @@ msgid "{size} pt"
 msgstr "{size} пт"
 
 msgid "{status} (not compared: {items})"
+msgstr ""
+
+msgid "{version} ({build})"
 msgstr ""
 
 msgid "{width} × {height} mm"

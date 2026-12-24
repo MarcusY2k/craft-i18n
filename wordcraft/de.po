@@ -46,6 +46,9 @@ msgstr "1/4-Geviert-Leerzeichen"
 msgid "100%"
 msgstr ""
 
+msgid "1×"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr ""
 
@@ -2861,6 +2864,9 @@ msgstr "Filtern und Sortieren"
 msgid "Filter Recipients"
 msgstr "Empfänger filtern"
 
+msgid "Find in list"
+msgstr ""
+
 msgid "Find in list:"
 msgstr "In Liste suchen:"
 
@@ -4511,6 +4517,9 @@ msgstr "Zitat\nmarkieren"
 msgid "Mark\nEntry"
 msgstr "Eintrag\nmarkieren"
 
+msgid "Markdown"
+msgstr ""
+
 msgid "Markdown (*.md)"
 msgstr "Markdown (*.md)"
 
@@ -5475,6 +5484,9 @@ msgstr "Seite X von Y"
 msgid "Page {page}"
 msgstr "Seite {page}"
 
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
+
 msgid "Page\nBorders"
 msgstr "Seiten-\nrahmen"
 
@@ -5594,6 +5606,9 @@ msgstr "Fügt das Bild aus der Zwischenablage ein."
 
 msgid "Paused"
 msgstr "Pausiert"
+
+msgid "PDF"
+msgstr ""
 
 msgid "PDF document (*.pdf)"
 msgstr "PDF-Dokument (*.pdf)"
@@ -8860,6 +8875,9 @@ msgid "{size} pt"
 msgstr "{size} pt"
 
 msgid "{status} (not compared: {items})"
+msgstr ""
+
+msgid "{version} ({build})"
 msgstr ""
 
 msgid "{width} × {height} mm"

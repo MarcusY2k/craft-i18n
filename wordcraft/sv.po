@@ -46,6 +46,9 @@ msgstr "Kvartsfyrkant"
 msgid "100%"
 msgstr ""
 
+msgid "1×"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr "Tom 1×2-matris"
 
@@ -2861,6 +2864,9 @@ msgstr "Filtrera och sortera"
 msgid "Filter Recipients"
 msgstr "Filtrera mottagare"
 
+msgid "Find in list"
+msgstr ""
+
 msgid "Find in list:"
 msgstr "Sök i listan:"
 
@@ -4511,6 +4517,9 @@ msgstr "Märk\nkällhänvisning"
 msgid "Mark\nEntry"
 msgstr "Märk\npost"
 
+msgid "Markdown"
+msgstr ""
+
 msgid "Markdown (*.md)"
 msgstr "Markdown (*.md)"
 
@@ -5475,6 +5484,9 @@ msgstr "Sida X av Y"
 msgid "Page {page}"
 msgstr "Sida {page}"
 
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
+
 msgid "Page\nBorders"
 msgstr "Sid-\nkantlinjer"
 
@@ -5594,6 +5606,9 @@ msgstr "Klistrar in bilden från Urklipp."
 
 msgid "Paused"
 msgstr "Pausad"
+
+msgid "PDF"
+msgstr ""
 
 msgid "PDF document (*.pdf)"
 msgstr "PDF-dokument (*.pdf)"
@@ -8860,6 +8875,9 @@ msgid "{size} pt"
 msgstr "{size} pt"
 
 msgid "{status} (not compared: {items})"
+msgstr ""
+
+msgid "{version} ({build})"
 msgstr ""
 
 msgid "{width} × {height} mm"

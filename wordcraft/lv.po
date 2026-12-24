@@ -46,6 +46,9 @@ msgstr "1/4 Em atstarpe"
 msgid "100%"
 msgstr ""
 
+msgid "1×"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr "1×2 tukša matrica"
 
@@ -2861,6 +2864,9 @@ msgstr "Filtrēt un kārtot"
 msgid "Filter Recipients"
 msgstr "Filtrēt adresātus"
 
+msgid "Find in list"
+msgstr ""
+
 msgid "Find in list:"
 msgstr "Atrast sarakstā:"
 
@@ -4511,6 +4517,9 @@ msgstr "Atzīmēt\natsauci"
 msgid "Mark\nEntry"
 msgstr "Atzīmēt\nierakstu"
 
+msgid "Markdown"
+msgstr ""
+
 msgid "Markdown (*.md)"
 msgstr "Markdown (*.md)"
 
@@ -5475,6 +5484,9 @@ msgstr "X. lapa no Y"
 msgid "Page {page}"
 msgstr "{page}. lapa"
 
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
+
 msgid "Page\nBorders"
 msgstr "Lapas\napmales"
 
@@ -5594,6 +5606,9 @@ msgstr "Ielīmē starpliktuves attēlu."
 
 msgid "Paused"
 msgstr "Pauzēts"
+
+msgid "PDF"
+msgstr ""
 
 msgid "PDF document (*.pdf)"
 msgstr "PDF dokuments (*.pdf)"
@@ -8868,6 +8883,9 @@ msgid "{size} pt"
 msgstr "{size} pt"
 
 msgid "{status} (not compared: {items})"
+msgstr ""
+
+msgid "{version} ({build})"
 msgstr ""
 
 msgid "{width} × {height} mm"

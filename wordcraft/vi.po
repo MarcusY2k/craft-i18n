@@ -46,6 +46,9 @@ msgstr "Khoảng trắng 1/4 em"
 msgid "100%"
 msgstr ""
 
+msgid "1×"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr "Ma trận trống 1×2"
 
@@ -2861,6 +2864,9 @@ msgstr "Lọc và sắp xếp"
 msgid "Filter Recipients"
 msgstr "Lọc người nhận"
 
+msgid "Find in list"
+msgstr ""
+
 msgid "Find in list:"
 msgstr "Tìm trong danh sách:"
 
@@ -4511,6 +4517,9 @@ msgstr "Đánh dấu\ntrích dẫn"
 msgid "Mark\nEntry"
 msgstr "Đánh dấu\nmục"
 
+msgid "Markdown"
+msgstr ""
+
 msgid "Markdown (*.md)"
 msgstr "Markdown (*.md)"
 
@@ -5475,6 +5484,9 @@ msgstr "Trang X trên Y"
 msgid "Page {page}"
 msgstr "Trang {page}"
 
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
+
 msgid "Page\nBorders"
 msgstr "Viền\ntrang"
 
@@ -5594,6 +5606,9 @@ msgstr "Dán ảnh từ bảng nhớ tạm."
 
 msgid "Paused"
 msgstr "Đã tạm dừng"
+
+msgid "PDF"
+msgstr ""
 
 msgid "PDF document (*.pdf)"
 msgstr "Tài liệu PDF (*.pdf)"
@@ -8852,6 +8867,9 @@ msgid "{size} pt"
 msgstr "{size} pt"
 
 msgid "{status} (not compared: {items})"
+msgstr ""
+
+msgid "{version} ({build})"
 msgstr ""
 
 msgid "{width} × {height} mm"

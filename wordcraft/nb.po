@@ -46,6 +46,9 @@ msgstr "1/4 em-mellomrom"
 msgid "100%"
 msgstr ""
 
+msgid "1×"
+msgstr ""
+
 msgid "1×2 Empty Matrix"
 msgstr "Tom 1×2-matrise"
 
@@ -2861,6 +2864,9 @@ msgstr "Filtrer og sorter"
 msgid "Filter Recipients"
 msgstr "Filtrer mottakere"
 
+msgid "Find in list"
+msgstr ""
+
 msgid "Find in list:"
 msgstr "Finn i listen:"
 
@@ -4511,6 +4517,9 @@ msgstr "Marker\nhenvisning"
 msgid "Mark\nEntry"
 msgstr "Marker\noppføring"
 
+msgid "Markdown"
+msgstr ""
+
 msgid "Markdown (*.md)"
 msgstr "Markdown (*.md)"
 
@@ -5475,6 +5484,9 @@ msgstr "Side X av Y"
 msgid "Page {page}"
 msgstr "Side {page}"
 
+msgid "PAGE · NUMPAGES · DATE \\@ \"MMMM d, yyyy\" · AUTHOR · TITLE · SEQ Figure"
+msgstr ""
+
 msgid "Page\nBorders"
 msgstr "Side-\nkantlinjer"
 
@@ -5594,6 +5606,9 @@ msgstr "Limer inn bildet på utklippstavlen."
 
 msgid "Paused"
 msgstr "Satt på pause"
+
+msgid "PDF"
+msgstr ""
 
 msgid "PDF document (*.pdf)"
 msgstr "PDF-dokument (*.pdf)"
@@ -8860,6 +8875,9 @@ msgid "{size} pt"
 msgstr "{size} pt"
 
 msgid "{status} (not compared: {items})"
+msgstr ""
+
+msgid "{version} ({build})"
 msgstr ""
 
 msgid "{width} × {height} mm"
