@@ -13671,9 +13671,8 @@ msgstr[1] "{n} గంటల క్రితం"
 msgid "{n} hyphens"
 msgstr "{n} హైఫన్‌లు"
 
-#, fuzzy
 msgid "{n} in"
-msgstr "{n} అంగుళాలు"
+msgstr ""
 
 msgid "{n} KB"
 msgstr ""
