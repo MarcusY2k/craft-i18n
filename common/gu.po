@@ -37,6 +37,30 @@ msgstr "32 બિટ/પિક્સેલ"
 msgid "8 bit"
 msgstr "8 બિટ"
 
+#, fuzzy
+msgid "A font from {installed} is being removed. Try again when that finishes."
+msgstr "{installed}નો એક ફૉન્ટ દૂર થઈ રહ્યો છે. તે પૂરું થાય પછી ફરી પ્રયાસ કરો."
+
+#, fuzzy
+msgid "A font installed outside the font store already has the name of {family} or of one of its styles, and the font store can't replace it. To install the {source} version, first remove that font with your system's font tools."
+msgstr "ફૉન્ટ ભંડારની બહાર ઇન્સ્ટૉલ થયેલા એક ફૉન્ટનું નામ પહેલેથી {family} અથવા તેની કોઈ શૈલીનું જ નામ છે, અને ફૉન્ટ ભંડાર તેને બદલી શકતો નથી. {source}ની આવૃત્તિ ઇન્સ્ટૉલ કરવા માટે પહેલાં તે ફૉન્ટને તમારી સિસ્ટમનાં ફૉન્ટ સાધનો વડે દૂર કરો."
+
+#, fuzzy
+msgid "A font installed outside the font store has this name. Remove it with your system's font tools to install this one."
+msgstr "ફૉન્ટ ભંડારની બહાર ઇન્સ્ટૉલ થયેલા એક ફૉન્ટનું આ જ નામ છે. આ ફૉન્ટ ઇન્સ્ટૉલ કરવા માટે પેલા ફૉન્ટને તમારી સિસ્ટમનાં ફૉન્ટ સાધનો વડે દૂર કરો."
+
+#, fuzzy
+msgid "A newer font list couldn't be used in full, so the list in use stays."
+msgstr "વધુ નવી ફૉન્ટ યાદી પૂરેપૂરી વાપરી શકાઈ નહીં, તેથી હાલની યાદી ચાલુ રહેશે."
+
+#, fuzzy
+msgid "A newer font list failed its check, so it wasn't used."
+msgstr "વધુ નવી ફૉન્ટ યાદી ચકાસણીમાં નિષ્ફળ ગઈ, તેથી તે વપરાઈ નહીં."
+
+#, fuzzy
+msgid "A newer font list needs an app update."
+msgstr "વધુ નવી ફૉન્ટ યાદી માટે ઍપ અપડેટ કરવી જરૂરી છે."
+
 msgid "About"
 msgstr "વિશે"
 
@@ -148,6 +172,14 @@ msgstr "બધાં પાનાં"
 msgid "All Slices"
 msgstr "બધી સ્લાઇસ"
 
+#, fuzzy
+msgid "Allow Downloads"
+msgstr "ડાઉનલોડની મંજૂરી આપો"
+
+#, fuzzy
+msgid "Allow font downloads?"
+msgstr "ફૉન્ટ ડાઉનલોડની મંજૂરી આપવી છે?"
+
 msgid "Alpha"
 msgstr "આલ્ફા"
 
@@ -177,6 +209,10 @@ msgstr "ઍનિમેશન"
 
 msgid "Animation effects"
 msgstr "ઍનિમેશન અસરો"
+
+#, fuzzy
+msgid "Answer the question about downloads first."
+msgstr "પહેલાં ડાઉનલોડ વિશેના પ્રશ્નનો જવાબ આપો."
 
 msgid "Anti-Alias"
 msgstr "ઍન્ટિ-એલિયાસ"
@@ -211,6 +247,14 @@ msgstr "ડેટા સેટ લાગુ કરો"
 
 msgid "Apply to:"
 msgstr "આને લાગુ કરો:"
+
+#, fuzzy
+msgid "Apply {family}"
+msgstr "{family} લાગુ કરો"
+
+#, fuzzy
+msgid "Apply {style}"
+msgstr "{style} લાગુ કરો"
 
 msgid "Arc"
 msgstr "ચાપ"
@@ -455,8 +499,24 @@ msgstr "શણનું કાપડ"
 msgid "Calculate"
 msgstr "ગણતરી કરો"
 
+#, fuzzy
+msgid "Can't open the font list"
+msgstr "ફૉન્ટ યાદી ખોલી શકાતી નથી"
+
 msgid "Cancel"
 msgstr "રદ કરો"
+
+#, fuzzy
+msgid "Cancel the download"
+msgstr "ડાઉનલોડ રદ કરો"
+
+#, fuzzy
+msgid "Cancel the download of {family}"
+msgstr "{family}નું ડાઉનલોડ રદ કરો"
+
+#, fuzzy
+msgid "Cancel the download of {style}"
+msgstr "{style}નું ડાઉનલોડ રદ કરો"
 
 msgid "Canvas"
 msgstr "કૅનવાસ"
@@ -758,6 +818,14 @@ msgstr "ખૂણા"
 msgid "Correction"
 msgstr "સુધારો"
 
+#, fuzzy
+msgid "Couldn't check for a newer font list. Showing the built-in list."
+msgstr "વધુ નવી ફૉન્ટ યાદી છે કે નહીં તે તપાસી શકાયું નહીં. ઍપમાં સમાવેલી યાદી બતાવી રહ્યા છીએ."
+
+#, fuzzy
+msgid "Couldn't check for a newer font list. Showing the list from {date}."
+msgstr "વધુ નવી ફૉન્ટ યાદી છે કે નહીં તે તપાસી શકાયું નહીં. {date}ની યાદી બતાવી રહ્યા છીએ."
+
 msgid "Couldn't open {name}: {e}"
 msgstr "{name} ખોલી શકાયું નહીં: {e}"
 
@@ -765,6 +833,14 @@ msgstr "{name} ખોલી શકાયું નહીં: {e}"
 msgctxt "@msg"
 msgid "Couldn't open {name}: {e}"
 msgstr "{name} ખોલી શકાયું નહીં: {e}"
+
+#, fuzzy
+msgid "Couldn't remove copies from your system's fonts folder: {error}"
+msgstr "તમારી સિસ્ટમના ફૉન્ટ ફોલ્ડરમાંથી નકલો દૂર કરી શકાઈ નહીં: {error}"
+
+#, fuzzy
+msgid "Couldn't save where this family should be available: {error}"
+msgstr "આ ફેમિલી ક્યાં ઉપલબ્ધ રહે તે સેટિંગ સાચવી શકાયું નહીં: {error}"
 
 msgid "Country"
 msgstr "દેશ"
@@ -777,6 +853,10 @@ msgstr "તિરાડની ઊંડાઈ"
 
 msgid "Crack Spacing"
 msgstr "તિરાડો વચ્ચેનું અંતર"
+
+#, fuzzy
+msgid "Craft apps stop using this font. Documents that use it show another font in its place."
+msgstr "Craft ઍપ આ ફૉન્ટ વાપરવાનું બંધ કરશે. તેને વાપરતા દસ્તાવેજોમાં તેની જગ્યાએ બીજો ફૉન્ટ દેખાશે."
 
 msgid "Create"
 msgstr "બનાવો"
@@ -1054,6 +1134,10 @@ msgstr "નીચે"
 msgid "Download"
 msgstr "ડાઉનલોડ કરો"
 
+#, fuzzy
+msgid "Download canceled."
+msgstr "ડાઉનલોડ રદ થયું."
+
 msgid "Draft"
 msgstr "મુસદ્દો"
 
@@ -1315,6 +1399,17 @@ msgstr "ભરણ:"
 msgid "Filter"
 msgstr "ફિલ્ટર"
 
+#, fuzzy
+msgid "Filters are narrowing the list. Clear them to search every font."
+msgstr "ફિલ્ટરને કારણે યાદી ટૂંકી થઈ છે. બધા ફૉન્ટ્સમાં શોધવા માટે તેમને સાફ કરો."
+
+#, fuzzy
+msgctxt "@plural"
+msgid "Filters: {n} on"
+msgid_plural "Filters: {n} on"
+msgstr[0] "ફિલ્ટર: {n} ચાલુ"
+msgstr[1] "ફિલ્ટર: {n} ચાલુ"
+
 msgid "Find"
 msgstr "શોધો"
 
@@ -1374,6 +1469,10 @@ msgstr "ફોલ્ડર"
 
 msgid "Font"
 msgstr "ફૉન્ટ"
+
+#, fuzzy
+msgid "Font list from {date}"
+msgstr "{date}ની ફૉન્ટ યાદી"
 
 msgid "Font Size"
 msgstr "ફૉન્ટનું કદ"
@@ -1603,6 +1702,10 @@ msgstr "બધું છુપાવો"
 msgid "Hide Grid"
 msgstr "ગ્રિડ છુપાવો"
 
+#, fuzzy
+msgid "Hide installed fonts"
+msgstr "ઇન્સ્ટૉલ થયેલા ફૉન્ટ્સ છુપાવો"
+
 msgid "Hide Others"
 msgstr "બીજાને છુપાવો"
 
@@ -1713,6 +1816,10 @@ msgstr "અંદર"
 
 msgid "Inspect Document"
 msgstr "દસ્તાવેજ તપાસો"
+
+#, fuzzy
+msgid "Install All"
+msgstr "બધું ઇન્સ્ટૉલ કરો"
 
 msgid "Install Plug-in"
 msgstr "પ્લગ-ઇન ઇન્સ્ટૉલ કરો"
@@ -1870,6 +1977,10 @@ msgstr "ડાબે"
 msgid "Left Diagonal"
 msgstr "ડાબો વિકર્ણ"
 
+#, fuzzy
+msgid "Left in your system's fonts folder because the copies changed: {files}"
+msgstr "નકલો બદલાઈ હોવાથી આ ફાઇલો તમારી સિસ્ટમના ફૉન્ટ ફોલ્ડરમાં રહેવા દીધી છે: {files}"
+
 msgid "Left to Right"
 msgstr "ડાબેથી જમણે"
 
@@ -1920,6 +2031,10 @@ msgstr "લાઇબ્રેરીઓ"
 
 msgid "Library"
 msgstr "લાઇબ્રેરી"
+
+#, fuzzy
+msgid "License text"
+msgstr "લાઇસન્સનું લખાણ"
 
 msgid "Light"
 msgstr "આછું"
@@ -2182,6 +2297,14 @@ msgstr "એકરંગી"
 msgid "More"
 msgstr "વધુ"
 
+#, fuzzy
+msgid "More Install All options"
+msgstr "“બધું ઇન્સ્ટૉલ કરો”ના વધુ વિકલ્પો"
+
+#, fuzzy
+msgid "More options for {family}"
+msgstr "{family} માટે વધુ વિકલ્પો"
+
 msgid "Mosaic"
 msgstr "મોઝેક"
 
@@ -2302,6 +2425,10 @@ msgstr "કોઈ દસ્તાવેજ નથી"
 msgid "No document open"
 msgstr "કોઈ દસ્તાવેજ ખુલ્લો નથી"
 
+#, fuzzy
+msgid "No fonts match “{text}”"
+msgstr "“{text}” સાથે કોઈ ફૉન્ટ મેળ ખાતો નથી"
+
 msgid "No limit"
 msgstr "કોઈ મર્યાદા નહીં"
 
@@ -2379,6 +2506,10 @@ msgstr "ચાલુ"
 
 msgid "Only Web Colors"
 msgstr "માત્ર વેબ રંગો"
+
+#, fuzzy
+msgid "Only you can make this change, with your own click or key press. An automation client can't."
+msgstr "આ ફેરફાર ફક્ત તમે જ તમારી ક્લિક અથવા કી દબાવીને કરી શકો છો. સ્વચાલન ક્લાયન્ટ તે કરી શકતું નથી."
 
 msgid "Opacity"
 msgstr "અપારદર્શકતા"
@@ -2665,6 +2796,10 @@ msgstr "દબાણ"
 msgid "Preview"
 msgstr "પૂર્વાવલોકન"
 
+#, fuzzy
+msgid "Preview of {family} unavailable"
+msgstr "{family}નું પૂર્વાવલોકન ઉપલબ્ધ નથી"
+
 msgid "Previous"
 msgstr "પાછળ"
 
@@ -2836,6 +2971,10 @@ msgstr "પૃષ્ઠભૂમિ દૂર કરો"
 msgid "Remove from favorites"
 msgstr "મનપસંદમાંથી દૂર કરો"
 
+#, fuzzy
+msgid "Remove {family}?"
+msgstr "{family} દૂર કરવું છે?"
+
 msgid "Rename"
 msgstr "નામ બદલો"
 
@@ -2853,6 +2992,10 @@ msgstr "પુનરાવર્તન કરો"
 
 msgid "Replace"
 msgstr "બદલો"
+
+#, fuzzy
+msgid "Replace {family}?"
+msgstr "{family} બદલવું છે?"
 
 msgid "Replace:"
 msgstr "બદલો:"
@@ -2968,8 +3111,16 @@ msgstr "માપપટ્ટીઓ અને ગ્રિડ"
 msgid "Russian"
 msgstr "રશિયન"
 
+#, fuzzy
+msgid "Same name installed"
+msgstr "આ જ નામનો ફૉન્ટ ઇન્સ્ટૉલ થયેલો છે"
+
 msgid "Sample Size"
 msgstr "નમૂનાનું કદ"
+
+#, fuzzy
+msgid "Samples load when you reconnect."
+msgstr "ફરી કનેક્ટ થશો ત્યારે નમૂના લોડ થશે."
 
 msgid "Sandstone"
 msgstr "રેતિયો પથ્થર"
@@ -3051,6 +3202,10 @@ msgstr "ખંડો"
 
 msgid "Select"
 msgstr "પસંદ કરો"
+
+#, fuzzy
+msgid "Select a font to see its styles."
+msgstr "શૈલીઓ જોવા માટે ફૉન્ટ પસંદ કરો."
 
 msgid "Select All"
 msgstr "બધું પસંદ કરો"
@@ -3163,11 +3318,23 @@ msgstr "ગાઇડ બતાવો"
 msgid "Show in Folder"
 msgstr "ફોલ્ડરમાં બતાવો"
 
+#, fuzzy
+msgid "Show Installed"
+msgstr "ઇન્સ્ટૉલ થયેલા બતાવો"
+
+#, fuzzy
+msgid "Show License Text"
+msgstr "લાઇસન્સનું લખાણ બતાવો"
+
 msgid "Show Mask"
 msgstr "માસ્ક બતાવો"
 
 msgid "Show Mesh"
 msgstr "મેશ બતાવો"
+
+#, fuzzy
+msgid "Show Notice"
+msgstr "કાનૂની નોંધ બતાવો"
 
 msgid "Show Rulers"
 msgstr "માપપટ્ટીઓ બતાવો"
@@ -3252,6 +3419,10 @@ msgstr "નરમાશ"
 
 msgid "Solarize"
 msgstr "સોલરાઇઝ કરો"
+
+#, fuzzy
+msgid "Some styles haven't been copied to your system's fonts folder yet"
+msgstr "કેટલીક શૈલીઓની નકલ હજી તમારી સિસ્ટમના ફૉન્ટ ફોલ્ડરમાં થઈ નથી"
 
 msgid "Sort"
 msgstr "ક્રમમાં ગોઠવો"
@@ -3475,17 +3646,41 @@ msgstr "લખાણ:"
 msgid "Texture"
 msgstr "ટેક્સ્ચર"
 
+#, fuzzy
+msgid "The font list offered is older than the one in use, so it wasn't used."
+msgstr "મળેલી ફૉન્ટ યાદી હાલની યાદી કરતાં જૂની છે, તેથી તે વપરાઈ નહીં."
+
+#, fuzzy
+msgid "The fonts for {families} couldn't be updated in your system's fonts folder. Open a family to see why."
+msgstr "તમારી સિસ્ટમના ફૉન્ટ ફોલ્ડરમાં {families}ના ફૉન્ટ્સ અપડેટ થઈ શક્યા નહીં. કારણ જોવા માટે કોઈ ફેમિલી ખોલો."
+
+#, fuzzy
+msgid "The list on this computer is damaged. Your installed fonts still work."
+msgstr "આ કમ્પ્યુટર પરની યાદીને નુકસાન થયું છે. તમારા ઇન્સ્ટૉલ થયેલા ફૉન્ટ્સ હજી કામ કરે છે."
+
 msgid "The passwords don't match."
 msgstr "પાસવર્ડ મેળ ખાતા નથી."
 
+#, fuzzy
+msgid "The {source} family of this name is installed. Install offers to replace it."
+msgstr "આ નામની {source}ની ફેમિલી ઇન્સ્ટૉલ થયેલી છે. “ઇન્સ્ટૉલ કરો” તેને બદલવાનો વિકલ્પ આપે છે."
+
 msgid "Theme"
 msgstr "થીમ"
+
+#, fuzzy
+msgid "There are no font files to remove."
+msgstr "દૂર કરવા માટે કોઈ ફૉન્ટ ફાઇલ નથી."
 
 msgid "Thickness"
 msgstr "જાડાઈ"
 
 msgid "This document has no bookmarks."
 msgstr "આ દસ્તાવેજમાં કોઈ બુકમાર્ક નથી."
+
+#, fuzzy
+msgid "This family comes from a source you added ({url}). Craft doesn't review its fonts or their licenses."
+msgstr "આ ફેમિલી તમે ઉમેરેલા સ્રોત ({url})માંથી આવે છે. Craft તેના ફૉન્ટ્સ કે તેમનાં લાઇસન્સની સમીક્ષા કરતું નથી."
 
 msgid "Threshold"
 msgstr "થ્રેશોલ્ડ"
@@ -3576,6 +3771,10 @@ msgstr "ટ્રૅપ…"
 
 msgid "Triangle"
 msgstr "ત્રિકોણ"
+
+#, fuzzy
+msgid "Try {family} again"
+msgstr "{family} માટે ફરી પ્રયાસ કરો"
 
 msgid "Turbulent"
 msgstr "તોફાની"
@@ -3799,6 +3998,10 @@ msgstr "હા"
 msgid "yesterday"
 msgstr "ગઈકાલે"
 
+#, fuzzy
+msgid "You're offline"
+msgstr "તમે ઑફલાઇન છો"
+
 msgid "Your changes will be lost if you don't save them."
 msgstr "જો તમે ફેરફારો નહીં સાચવો, તો તે ગુમ થઈ જશે."
 
@@ -3819,6 +4022,34 @@ msgstr "નાનું કરો"
 
 msgid "Zoom Tool"
 msgstr "ઝૂમ સાધન"
+
+#, fuzzy
+msgid "{family} can't be installed"
+msgstr "{family} ઇન્સ્ટૉલ થઈ શકતું નથી"
+
+#, fuzzy
+msgid "{family} couldn't be removed: {error}"
+msgstr "{family} દૂર કરી શકાયું નહીં: {error}"
+
+#, fuzzy
+msgid "{family} from {installed} is being installed. When that is done, you can replace it with the {source} version."
+msgstr "{installed}માંથી {family} ઇન્સ્ટૉલ થઈ રહ્યું છે. તે પૂરું થાય પછી તમે તેને {source}ની આવૃત્તિથી બદલી શકો છો."
+
+#, fuzzy
+msgid "{family} is already installed from {installed}. Replace it with the {source} version?"
+msgstr "{family} પહેલેથી {installed}માંથી ઇન્સ્ટૉલ થયેલું છે. તેને {source}ની આવૃત્તિથી બદલવું છે?"
+
+#, fuzzy
+msgid "{family} is installed."
+msgstr "{family} ઇન્સ્ટૉલ થઈ ગયું છે."
+
+#, fuzzy
+msgid "{family} is {size} from {host}, the server of {source}, a source you added. Your answer applies to every ArtCraft app."
+msgstr "{family} ({size}) તમે ઉમેરેલા સ્રોત {source}ના સર્વર {host} પરથી ડાઉનલોડ થશે. તમારો જવાબ દરેક ArtCraft ઍપને લાગુ પડશે."
+
+#, fuzzy
+msgid "{family} is {size} from {source}. Your answer applies to every ArtCraft app."
+msgstr "{family} ({size}) {source}માંથી ડાઉનલોડ થશે. તમારો જવાબ દરેક ArtCraft ઍપને લાગુ પડશે."
 
 msgctxt "unit"
 msgid "{n} B"
@@ -3894,6 +4125,22 @@ msgstr ""
 msgctxt "unit"
 msgid "{n} TiB"
 msgstr ""
+
+#, fuzzy
+msgid "{shown} of {total} families"
+msgstr "{total}માંથી {shown} ફેમિલી"
+
+#, fuzzy
+msgid "{styles}, {size}"
+msgstr "{styles}, {size}"
+
+#, fuzzy
+msgid "{what}, {percent}% of {size}"
+msgstr "{what}, {size}ના {percent}%"
+
+#, fuzzy
+msgid "{what}: {error}"
+msgstr "{what}: {error}"
 
 msgid "−Bin"
 msgstr ""

@@ -44,6 +44,24 @@ msgstr "32 బిట్‌లు/పిక్సెల్"
 msgid "8 bit"
 msgstr "8 బిట్"
 
+msgid "A font from {installed} is being removed. Try again when that finishes."
+msgstr ""
+
+msgid "A font installed outside the font store already has the name of {family} or of one of its styles, and the font store can't replace it. To install the {source} version, first remove that font with your system's font tools."
+msgstr ""
+
+msgid "A font installed outside the font store has this name. Remove it with your system's font tools to install this one."
+msgstr ""
+
+msgid "A newer font list couldn't be used in full, so the list in use stays."
+msgstr ""
+
+msgid "A newer font list failed its check, so it wasn't used."
+msgstr ""
+
+msgid "A newer font list needs an app update."
+msgstr ""
+
 msgid "About"
 msgstr "పరిచయం"
 
@@ -178,6 +196,12 @@ msgstr "అన్ని పేజీలు"
 msgid "All Slices"
 msgstr "అన్ని స్లైస్‌లు"
 
+msgid "Allow Downloads"
+msgstr ""
+
+msgid "Allow font downloads?"
+msgstr ""
+
 #, fuzzy
 msgid "Alpha"
 msgstr "ఆల్ఫా"
@@ -214,6 +238,9 @@ msgstr "యానిమేషన్"
 
 msgid "Animation effects"
 msgstr "యానిమేషన్ ప్రభావాలు"
+
+msgid "Answer the question about downloads first."
+msgstr ""
 
 #, fuzzy
 msgid "Anti-Alias"
@@ -255,6 +282,12 @@ msgstr "డేటా సమితిని వర్తింపజేయి"
 #, fuzzy
 msgid "Apply to:"
 msgstr "దీనికి వర్తింపజేయి:"
+
+msgid "Apply {family}"
+msgstr ""
+
+msgid "Apply {style}"
+msgstr ""
 
 #, fuzzy
 msgid "Arc"
@@ -558,8 +591,20 @@ msgstr "గోనె గుడ్డ"
 msgid "Calculate"
 msgstr "గణన"
 
+msgid "Can't open the font list"
+msgstr ""
+
 msgid "Cancel"
 msgstr "రద్దు చేయి"
+
+msgid "Cancel the download"
+msgstr ""
+
+msgid "Cancel the download of {family}"
+msgstr ""
+
+msgid "Cancel the download of {style}"
+msgstr ""
 
 #, fuzzy
 msgid "Canvas"
@@ -931,6 +976,12 @@ msgstr "మూలలు"
 msgid "Correction"
 msgstr "దిద్దుబాటు"
 
+msgid "Couldn't check for a newer font list. Showing the built-in list."
+msgstr ""
+
+msgid "Couldn't check for a newer font list. Showing the list from {date}."
+msgstr ""
+
 msgid "Couldn't open {name}: {e}"
 msgstr "{name}ను తెరవడం సాధ్యం కాలేదు: {e}"
 
@@ -939,6 +990,12 @@ msgstr "{name}ను తెరవడం సాధ్యం కాలేదు: {
 msgctxt "@msg"
 msgid "Couldn't open {name}: {e}"
 msgstr "{name}ను తెరవడం సాధ్యం కాలేదు: {e}"
+
+msgid "Couldn't remove copies from your system's fonts folder: {error}"
+msgstr ""
+
+msgid "Couldn't save where this family should be available: {error}"
+msgstr ""
 
 #, fuzzy
 msgid "Country"
@@ -955,6 +1012,9 @@ msgstr "పగుళ్ల లోతు"
 #, fuzzy
 msgid "Crack Spacing"
 msgstr "పగుళ్ల అంతరం"
+
+msgid "Craft apps stop using this font. Documents that use it show another font in its place."
+msgstr ""
 
 msgid "Create"
 msgstr "సృష్టించు"
@@ -1292,6 +1352,9 @@ msgstr "కిందికి"
 msgid "Download"
 msgstr "డౌన్‌లోడ్ చేయి"
 
+msgid "Download canceled."
+msgstr ""
+
 #, fuzzy
 msgid "Draft"
 msgstr "చిత్తుప్రతి"
@@ -1616,6 +1679,15 @@ msgstr "నింపడం:"
 msgid "Filter"
 msgstr "ఫిల్టర్"
 
+msgid "Filters are narrowing the list. Clear them to search every font."
+msgstr ""
+
+msgctxt "@plural"
+msgid "Filters: {n} on"
+msgid_plural "Filters: {n} on"
+msgstr[0] ""
+msgstr[1] ""
+
 #, fuzzy
 msgid "Find"
 msgstr "కనుగొను"
@@ -1688,6 +1760,9 @@ msgstr "ఫోల్డర్"
 #, fuzzy
 msgid "Font"
 msgstr "ఫాంట్"
+
+msgid "Font list from {date}"
+msgstr ""
 
 #, fuzzy
 msgid "Font Size"
@@ -1974,6 +2049,9 @@ msgstr "అన్నీ దాచు"
 msgid "Hide Grid"
 msgstr "గ్రిడ్‌ను దాచు"
 
+msgid "Hide installed fonts"
+msgstr ""
+
 #, fuzzy
 msgid "Hide Others"
 msgstr "ఇతర వాటిని దాచు"
@@ -2109,6 +2187,9 @@ msgstr "లోపల"
 #, fuzzy
 msgid "Inspect Document"
 msgstr "పత్రాన్ని పరిశీలించు"
+
+msgid "Install All"
+msgstr ""
 
 #, fuzzy
 msgid "Install Plug-in"
@@ -2299,6 +2380,9 @@ msgstr "ఎడమ"
 msgid "Left Diagonal"
 msgstr "ఎడమ వికర్ణం"
 
+msgid "Left in your system's fonts folder because the copies changed: {files}"
+msgstr ""
+
 #, fuzzy
 msgid "Left to Right"
 msgstr "ఎడమ నుండి కుడికి"
@@ -2365,6 +2449,9 @@ msgstr "లైబ్రరీలు"
 #, fuzzy
 msgid "Library"
 msgstr "లైబ్రరీ"
+
+msgid "License text"
+msgstr ""
 
 msgid "Light"
 msgstr "లైట్"
@@ -2684,6 +2771,12 @@ msgstr "ఏకవర్ణం"
 msgid "More"
 msgstr "మరిన్ని"
 
+msgid "More Install All options"
+msgstr ""
+
+msgid "More options for {family}"
+msgstr ""
+
 #, fuzzy
 msgid "Mosaic"
 msgstr "మొజాయిక్"
@@ -2839,6 +2932,9 @@ msgstr "పత్రం లేదు"
 msgid "No document open"
 msgstr "ఏ పత్రం తెరిచి లేదు"
 
+msgid "No fonts match “{text}”"
+msgstr ""
+
 msgid "No limit"
 msgstr "పరిమితి లేదు"
 
@@ -2934,6 +3030,9 @@ msgstr "ఆన్"
 #, fuzzy
 msgid "Only Web Colors"
 msgstr "వెబ్ రంగులు మాత్రమే"
+
+msgid "Only you can make this change, with your own click or key press. An automation client can't."
+msgstr ""
 
 msgid "Opacity"
 msgstr "అపారదర్శకత"
@@ -3279,6 +3378,9 @@ msgstr "ఒత్తిడి"
 msgid "Preview"
 msgstr "ప్రివ్యూ"
 
+msgid "Preview of {family} unavailable"
+msgstr ""
+
 #, fuzzy
 msgid "Previous"
 msgstr "మునుపటి"
@@ -3489,6 +3591,9 @@ msgstr "నేపథ్యాన్ని తీసివేయి"
 msgid "Remove from favorites"
 msgstr "ఇష్టమైనవాటి నుండి తీసివేయి"
 
+msgid "Remove {family}?"
+msgstr ""
+
 msgid "Rename"
 msgstr "పేరు మార్చు"
 
@@ -3510,6 +3615,9 @@ msgstr "పునరావృతం చేయి"
 
 msgid "Replace"
 msgstr "భర్తీ చేయి"
+
+msgid "Replace {family}?"
+msgstr ""
 
 #, fuzzy
 msgid "Replace:"
@@ -3644,9 +3752,15 @@ msgstr "రూలర్‌లు & గ్రిడ్‌లు"
 msgid "Russian"
 msgstr "రష్యన్"
 
+msgid "Same name installed"
+msgstr ""
+
 #, fuzzy
 msgid "Sample Size"
 msgstr "నమూనా పరిమాణం"
+
+msgid "Samples load when you reconnect."
+msgstr ""
 
 #, fuzzy
 msgid "Sandstone"
@@ -3750,6 +3864,9 @@ msgstr "ఖండాలు"
 #, fuzzy
 msgid "Select"
 msgstr "ఎంచుకో"
+
+msgid "Select a font to see its styles."
+msgstr ""
 
 msgid "Select All"
 msgstr "అన్నీ ఎంచుకో"
@@ -3891,6 +4008,12 @@ msgstr "గైడ్‌లను చూపు"
 msgid "Show in Folder"
 msgstr "ఫోల్డర్‌లో చూపు"
 
+msgid "Show Installed"
+msgstr ""
+
+msgid "Show License Text"
+msgstr ""
+
 #, fuzzy
 msgid "Show Mask"
 msgstr "మాస్క్‌ను చూపు"
@@ -3898,6 +4021,9 @@ msgstr "మాస్క్‌ను చూపు"
 #, fuzzy
 msgid "Show Mesh"
 msgstr "మెష్‌ను చూపు"
+
+msgid "Show Notice"
+msgstr ""
 
 #, fuzzy
 msgid "Show Rulers"
@@ -4008,6 +4134,9 @@ msgstr "మృదుత్వం"
 #, fuzzy
 msgid "Solarize"
 msgstr "సోలరైజ్ చేయి"
+
+msgid "Some styles haven't been copied to your system's fonts folder yet"
+msgstr ""
 
 msgid "Sort"
 msgstr "క్రమపరిచే విధానం"
@@ -4286,18 +4415,36 @@ msgstr "టెక్స్ట్:"
 msgid "Texture"
 msgstr "ఆకృతి ఉపరితలం"
 
+msgid "The font list offered is older than the one in use, so it wasn't used."
+msgstr ""
+
+msgid "The fonts for {families} couldn't be updated in your system's fonts folder. Open a family to see why."
+msgstr ""
+
+msgid "The list on this computer is damaged. Your installed fonts still work."
+msgstr ""
+
 msgid "The passwords don't match."
 msgstr "పాస్‌వర్డ్‌లు సరిపోలడం లేదు."
+
+msgid "The {source} family of this name is installed. Install offers to replace it."
+msgstr ""
 
 #, fuzzy
 msgid "Theme"
 msgstr "థీమ్"
+
+msgid "There are no font files to remove."
+msgstr ""
 
 msgid "Thickness"
 msgstr "మందం"
 
 msgid "This document has no bookmarks."
 msgstr "ఈ పత్రంలో బుక్‌మార్క్‌లు లేవు."
+
+msgid "This family comes from a source you added ({url}). Craft doesn't review its fonts or their licenses."
+msgstr ""
 
 #, fuzzy
 msgid "Threshold"
@@ -4410,6 +4557,9 @@ msgstr "ట్రాప్…"
 #, fuzzy
 msgid "Triangle"
 msgstr "త్రిభుజం"
+
+msgid "Try {family} again"
+msgstr ""
 
 #, fuzzy
 msgid "Turbulent"
@@ -4680,6 +4830,9 @@ msgstr "అవును"
 msgid "yesterday"
 msgstr "నిన్న"
 
+msgid "You're offline"
+msgstr ""
+
 msgid "Your changes will be lost if you don't save them."
 msgstr "మీరు సేవ్ చేయకపోతే మీ మార్పులు పోతాయి."
 
@@ -4703,6 +4856,27 @@ msgstr "జూమ్ తగ్గించు"
 #, fuzzy
 msgid "Zoom Tool"
 msgstr "జూమ్ సాధనం"
+
+msgid "{family} can't be installed"
+msgstr ""
+
+msgid "{family} couldn't be removed: {error}"
+msgstr ""
+
+msgid "{family} from {installed} is being installed. When that is done, you can replace it with the {source} version."
+msgstr ""
+
+msgid "{family} is already installed from {installed}. Replace it with the {source} version?"
+msgstr ""
+
+msgid "{family} is installed."
+msgstr ""
+
+msgid "{family} is {size} from {host}, the server of {source}, a source you added. Your answer applies to every ArtCraft app."
+msgstr ""
+
+msgid "{family} is {size} from {source}. Your answer applies to every ArtCraft app."
+msgstr ""
 
 msgctxt "unit"
 msgid "{n} B"
@@ -4782,6 +4956,18 @@ msgstr ""
 
 msgctxt "unit"
 msgid "{n} TiB"
+msgstr ""
+
+msgid "{shown} of {total} families"
+msgstr ""
+
+msgid "{styles}, {size}"
+msgstr ""
+
+msgid "{what}, {percent}% of {size}"
+msgstr ""
+
+msgid "{what}: {error}"
 msgstr ""
 
 msgid "−Bin"

@@ -47,6 +47,24 @@ msgstr "32 ബിറ്റ്/പിക്സൽ"
 msgid "8 bit"
 msgstr "8 ബിറ്റ്"
 
+msgid "A font from {installed} is being removed. Try again when that finishes."
+msgstr ""
+
+msgid "A font installed outside the font store already has the name of {family} or of one of its styles, and the font store can't replace it. To install the {source} version, first remove that font with your system's font tools."
+msgstr ""
+
+msgid "A font installed outside the font store has this name. Remove it with your system's font tools to install this one."
+msgstr ""
+
+msgid "A newer font list couldn't be used in full, so the list in use stays."
+msgstr ""
+
+msgid "A newer font list failed its check, so it wasn't used."
+msgstr ""
+
+msgid "A newer font list needs an app update."
+msgstr ""
+
 #, fuzzy
 msgid "About"
 msgstr "വിവരം"
@@ -195,6 +213,12 @@ msgstr "എല്ലാ പേജുകളും"
 msgid "All Slices"
 msgstr "എല്ലാ സ്ലൈസുകളും"
 
+msgid "Allow Downloads"
+msgstr ""
+
+msgid "Allow font downloads?"
+msgstr ""
+
 #, fuzzy
 msgid "Alpha"
 msgstr "ആൽഫ"
@@ -233,6 +257,9 @@ msgstr "ആനിമേഷൻ"
 #, fuzzy
 msgid "Animation effects"
 msgstr "ആനിമേഷൻ ഇഫക്റ്റുകൾ"
+
+msgid "Answer the question about downloads first."
+msgstr ""
 
 #, fuzzy
 msgid "Anti-Alias"
@@ -278,6 +305,12 @@ msgstr "ഡാറ്റ സെറ്റ് പ്രയോഗിക്കുക"
 #, fuzzy
 msgid "Apply to:"
 msgstr "പ്രയോഗിക്കേണ്ടത്:"
+
+msgid "Apply {family}"
+msgstr ""
+
+msgid "Apply {style}"
+msgstr ""
 
 #, fuzzy
 msgid "Arc"
@@ -602,9 +635,21 @@ msgstr "ചണത്തുണി"
 msgid "Calculate"
 msgstr "കണക്കാക്കുക"
 
+msgid "Can't open the font list"
+msgstr ""
+
 #, fuzzy
 msgid "Cancel"
 msgstr "റദ്ദാക്കുക"
+
+msgid "Cancel the download"
+msgstr ""
+
+msgid "Cancel the download of {family}"
+msgstr ""
+
+msgid "Cancel the download of {style}"
+msgstr ""
 
 #, fuzzy
 msgid "Canvas"
@@ -1004,6 +1049,12 @@ msgstr "മൂലകൾ"
 msgid "Correction"
 msgstr "തിരുത്തൽ"
 
+msgid "Couldn't check for a newer font list. Showing the built-in list."
+msgstr ""
+
+msgid "Couldn't check for a newer font list. Showing the list from {date}."
+msgstr ""
+
 #, fuzzy
 msgid "Couldn't open {name}: {e}"
 msgstr "{name} തുറക്കാനായില്ല: {e}"
@@ -1013,6 +1064,12 @@ msgstr "{name} തുറക്കാനായില്ല: {e}"
 msgctxt "@msg"
 msgid "Couldn't open {name}: {e}"
 msgstr "{name} തുറക്കാനായില്ല: {e}"
+
+msgid "Couldn't remove copies from your system's fonts folder: {error}"
+msgstr ""
+
+msgid "Couldn't save where this family should be available: {error}"
+msgstr ""
 
 #, fuzzy
 msgid "Country"
@@ -1029,6 +1086,9 @@ msgstr "വിള്ളലിന്റെ ആഴം"
 #, fuzzy
 msgid "Crack Spacing"
 msgstr "വിള്ളലുകളുടെ അകലം"
+
+msgid "Craft apps stop using this font. Documents that use it show another font in its place."
+msgstr ""
 
 #, fuzzy
 msgid "Create"
@@ -1396,6 +1456,9 @@ msgstr "താഴേക്ക്"
 msgid "Download"
 msgstr "ഡൗൺലോഡ് ചെയ്യുക"
 
+msgid "Download canceled."
+msgstr ""
+
 #, fuzzy
 msgid "Draft"
 msgstr "ഡ്രാഫ്റ്റ്"
@@ -1744,6 +1807,15 @@ msgstr "നിറയ്ക്കൽ:"
 msgid "Filter"
 msgstr "ഫിൽട്ടർ"
 
+msgid "Filters are narrowing the list. Clear them to search every font."
+msgstr ""
+
+msgctxt "@plural"
+msgid "Filters: {n} on"
+msgid_plural "Filters: {n} on"
+msgstr[0] ""
+msgstr[1] ""
+
 #, fuzzy
 msgid "Find"
 msgstr "കണ്ടെത്തുക"
@@ -1823,6 +1895,9 @@ msgstr "ഫോൾഡർ"
 #, fuzzy
 msgid "Font"
 msgstr "അക്ഷരരൂപം"
+
+msgid "Font list from {date}"
+msgstr ""
 
 #, fuzzy
 msgid "Font Size"
@@ -2127,6 +2202,9 @@ msgstr "എല്ലാം മറയ്ക്കുക"
 msgid "Hide Grid"
 msgstr "ഗ്രിഡ് മറയ്ക്കുക"
 
+msgid "Hide installed fonts"
+msgstr ""
+
 #, fuzzy
 msgid "Hide Others"
 msgstr "മറ്റുള്ളവ മറയ്ക്കുക"
@@ -2274,6 +2352,9 @@ msgstr "അകത്ത്"
 #, fuzzy
 msgid "Inspect Document"
 msgstr "ഡോക്യുമെന്റ് പരിശോധിക്കുക"
+
+msgid "Install All"
+msgstr ""
 
 #, fuzzy
 msgid "Install Plug-in"
@@ -2482,6 +2563,9 @@ msgstr "ഇടത്"
 msgid "Left Diagonal"
 msgstr "ഇടത് കോണോടുകോൺ"
 
+msgid "Left in your system's fonts folder because the copies changed: {files}"
+msgstr ""
+
 #, fuzzy
 msgid "Left to Right"
 msgstr "ഇടത്തുനിന്ന് വലത്തോട്ട്"
@@ -2549,6 +2633,9 @@ msgstr "ലൈബ്രറികൾ"
 #, fuzzy
 msgid "Library"
 msgstr "ലൈബ്രറി"
+
+msgid "License text"
+msgstr ""
 
 #, fuzzy
 msgid "Light"
@@ -2898,6 +2985,12 @@ msgstr "ഏകവർണ്ണം"
 msgid "More"
 msgstr "കൂടുതൽ"
 
+msgid "More Install All options"
+msgstr ""
+
+msgid "More options for {family}"
+msgstr ""
+
 #, fuzzy
 msgid "Mosaic"
 msgstr "മൊസൈക്"
@@ -3058,6 +3151,9 @@ msgstr "ഡോക്യുമെന്റ് ഇല്ല"
 msgid "No document open"
 msgstr "ഡോക്യുമെന്റൊന്നും തുറന്നിട്ടില്ല"
 
+msgid "No fonts match “{text}”"
+msgstr ""
+
 #, fuzzy
 msgid "No limit"
 msgstr "പരിധിയില്ല"
@@ -3161,6 +3257,9 @@ msgstr "ഓൺ"
 #, fuzzy
 msgid "Only Web Colors"
 msgstr "വെബ് നിറങ്ങൾ മാത്രം"
+
+msgid "Only you can make this change, with your own click or key press. An automation client can't."
+msgstr ""
 
 #, fuzzy
 msgid "Opacity"
@@ -3541,6 +3640,9 @@ msgstr "മർദ്ദം"
 msgid "Preview"
 msgstr "പ്രിവ്യൂ"
 
+msgid "Preview of {family} unavailable"
+msgstr ""
+
 #, fuzzy
 msgid "Previous"
 msgstr "മുമ്പത്തേത്"
@@ -3769,6 +3871,9 @@ msgstr "പശ്ചാത്തലം നീക്കം ചെയ്യുക"
 msgid "Remove from favorites"
 msgstr "പ്രിയപ്പെട്ടവയിൽ നിന്ന് നീക്കം ചെയ്യുക"
 
+msgid "Remove {family}?"
+msgstr ""
+
 #, fuzzy
 msgid "Rename"
 msgstr "പേര് മാറ്റുക"
@@ -3792,6 +3897,9 @@ msgstr "ആവർത്തിക്കുക"
 #, fuzzy
 msgid "Replace"
 msgstr "മാറ്റിസ്ഥാപിക്കുക"
+
+msgid "Replace {family}?"
+msgstr ""
 
 #, fuzzy
 msgid "Replace:"
@@ -3943,9 +4051,15 @@ msgstr "റൂളറുകളും ഗ്രിഡുകളും"
 msgid "Russian"
 msgstr "റഷ്യൻ"
 
+msgid "Same name installed"
+msgstr ""
+
 #, fuzzy
 msgid "Sample Size"
 msgstr "സാമ്പിൾ വലുപ്പം"
+
+msgid "Samples load when you reconnect."
+msgstr ""
 
 #, fuzzy
 msgid "Sandstone"
@@ -4054,6 +4168,9 @@ msgstr "ഖണ്ഡങ്ങൾ"
 #, fuzzy
 msgid "Select"
 msgstr "തിരഞ്ഞെടുക്കുക"
+
+msgid "Select a font to see its styles."
+msgstr ""
 
 #, fuzzy
 msgid "Select All"
@@ -4202,6 +4319,12 @@ msgstr "ഗൈഡുകൾ കാണിക്കുക"
 msgid "Show in Folder"
 msgstr "ഫോൾഡറിൽ കാണിക്കുക"
 
+msgid "Show Installed"
+msgstr ""
+
+msgid "Show License Text"
+msgstr ""
+
 #, fuzzy
 msgid "Show Mask"
 msgstr "മാസ്ക് കാണിക്കുക"
@@ -4209,6 +4332,9 @@ msgstr "മാസ്ക് കാണിക്കുക"
 #, fuzzy
 msgid "Show Mesh"
 msgstr "മെഷ് കാണിക്കുക"
+
+msgid "Show Notice"
+msgstr ""
 
 #, fuzzy
 msgid "Show Rulers"
@@ -4321,6 +4447,9 @@ msgstr "മൃദുത്വം"
 #, fuzzy
 msgid "Solarize"
 msgstr "സോളറൈസ് ചെയ്യുക"
+
+msgid "Some styles haven't been copied to your system's fonts folder yet"
+msgstr ""
 
 #, fuzzy
 msgid "Sort"
@@ -4617,13 +4746,28 @@ msgstr "എഴുത്ത്:"
 msgid "Texture"
 msgstr "ടെക്സ്ചർ"
 
+msgid "The font list offered is older than the one in use, so it wasn't used."
+msgstr ""
+
+msgid "The fonts for {families} couldn't be updated in your system's fonts folder. Open a family to see why."
+msgstr ""
+
+msgid "The list on this computer is damaged. Your installed fonts still work."
+msgstr ""
+
 #, fuzzy
 msgid "The passwords don't match."
 msgstr "പാസ്‌വേഡുകൾ പൊരുത്തപ്പെടുന്നില്ല."
 
+msgid "The {source} family of this name is installed. Install offers to replace it."
+msgstr ""
+
 #, fuzzy
 msgid "Theme"
 msgstr "തീം"
+
+msgid "There are no font files to remove."
+msgstr ""
 
 #, fuzzy
 msgid "Thickness"
@@ -4632,6 +4776,9 @@ msgstr "കനം"
 #, fuzzy
 msgid "This document has no bookmarks."
 msgstr "ഈ ഡോക്യുമെന്റിൽ ബുക്ക്‌മാർക്കുകളില്ല."
+
+msgid "This family comes from a source you added ({url}). Craft doesn't review its fonts or their licenses."
+msgstr ""
 
 #, fuzzy
 msgid "Threshold"
@@ -4752,6 +4899,9 @@ msgstr "ട്രാപ്പ്…"
 #, fuzzy
 msgid "Triangle"
 msgstr "ത്രികോണം"
+
+msgid "Try {family} again"
+msgstr ""
 
 #, fuzzy
 msgid "Turbulent"
@@ -5047,6 +5197,9 @@ msgstr "അതെ"
 msgid "yesterday"
 msgstr "ഇന്നലെ"
 
+msgid "You're offline"
+msgstr ""
+
 #, fuzzy
 msgid "Your changes will be lost if you don't save them."
 msgstr "സംരക്ഷിച്ചില്ലെങ്കിൽ നിങ്ങളുടെ മാറ്റങ്ങൾ നഷ്ടപ്പെടും."
@@ -5074,6 +5227,27 @@ msgstr "സൂം കുറയ്ക്കുക"
 #, fuzzy
 msgid "Zoom Tool"
 msgstr "സൂം ഉപകരണം"
+
+msgid "{family} can't be installed"
+msgstr ""
+
+msgid "{family} couldn't be removed: {error}"
+msgstr ""
+
+msgid "{family} from {installed} is being installed. When that is done, you can replace it with the {source} version."
+msgstr ""
+
+msgid "{family} is already installed from {installed}. Replace it with the {source} version?"
+msgstr ""
+
+msgid "{family} is installed."
+msgstr ""
+
+msgid "{family} is {size} from {host}, the server of {source}, a source you added. Your answer applies to every ArtCraft app."
+msgstr ""
+
+msgid "{family} is {size} from {source}. Your answer applies to every ArtCraft app."
+msgstr ""
 
 msgctxt "unit"
 msgid "{n} B"
@@ -5156,6 +5330,18 @@ msgstr ""
 
 msgctxt "unit"
 msgid "{n} TiB"
+msgstr ""
+
+msgid "{shown} of {total} families"
+msgstr ""
+
+msgid "{styles}, {size}"
+msgstr ""
+
+msgid "{what}, {percent}% of {size}"
+msgstr ""
+
+msgid "{what}: {error}"
 msgstr ""
 
 msgid "−Bin"
