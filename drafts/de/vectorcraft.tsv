@@ -116,3 +116,5 @@ page-box	Trim
 	{what} {percent}
 	{what} {percent} %
 	{what}…
+@msg	Pasted with {n} note: {first}
+@msg	Pasted with {n} notes: {first}
