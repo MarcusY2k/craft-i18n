@@ -463,10 +463,10 @@ page-box	Art	ஓவியம்
 	Black and White Logo	கருப்பு-வெள்ளை லோகோ
 	Black Outline	கருப்பு வெளிரேகை
 	BLANK DOCUMENT PRESETS	வெற்று ஆவண முன்னமைவுகள்
-	Bleed	வெட்டு விளிம்பு
-page-box	Bleed	வெட்டு விளிம்பு
-	Bleed:	வெட்டு விளிம்பு:
-	Bleeds	வெட்டு விளிம்புகள்
+	Bleed	வெட்டுக்கு வெளிப் பகுதி
+page-box	Bleed	வெட்டுக்கு வெளிப் பகுதி
+	Bleed:	வெட்டுக்கு வெளிப் பகுதி:
+	Bleeds	வெட்டுக்கு வெளிப் பகுதிகள்
 	Blend	கலப்பு
 @msg	Blend colors: select at least three objects with filled colours	நிறங்களைக் கலக்க: நிற நிரப்பு கொண்ட குறைந்தது மூன்று பொருட்களைத் தேர்ந்தெடுக்கவும்
 	Blend Front to Back	முன்னிருந்து பின்னுக்குக் கலக்கு
@@ -1651,7 +1651,7 @@ file-filter	Flattener presets	தட்டையாக்கி முன்ன�
 	In VectorCraft	VectorCraft இல்
 	Include all profiles	அனைத்து சுயவிவரங்களையும் சேர்
 	Include Blacks with CMY:	CMY உடன் கறுப்புகளைச் சேர்:
-	Include Bleed	வெட்டு விளிம்பைச் சேர்
+	Include Bleed	வெட்டுக்கு வெளிப் பகுதியைச் சேர்
 	Include Cmy Blacks	CMY கறுப்புகளைச் சேர்
 	Include CMYK PostScript in RGB Files	RGB கோப்புகளில் CMYK PostScript ஐச் சேர்
 	Include destination profile	இலக்கு சுயவிவரத்தைச் சேர்
@@ -1936,7 +1936,7 @@ lighting	Light	ஒளி
 	Maintain Envelope Shape	உறை வடிவத்தைப் பராமரி
 	Make	உருவாக்கு
 	Make a theme on Create and save it.	Create இல் ஒரு கருப்பொருளை உருவாக்கி அதைச் சேமிக்கவும்.
-	Make all bleed settings the same	அனைத்து வெட்டு விளிம்பு அமைப்புகளையும் ஒரே மதிப்பாக்கு
+	Make all bleed settings the same	வெட்டுக்கு வெளிப் பகுதி அமைப்புகள் அனைத்தையும் ஒரே மதிப்பாக்கு
 	Make and Expand	உருவாக்கி விரிவாக்கு
 	Make Blend	கலப்பை உருவாக்கு
 	Make Clipping Mask	வெட்டி எடுத்தல் முகமூடியை உருவாக்கு
@@ -1958,7 +1958,7 @@ lighting	Light	ஒளி
 	Make Slice	துண்டை உருவாக்கு
 	Make Text Dynamic	உரையை மாறக்கூடியதாக்கு
 	Make Text Wrap	உரை சுற்றலை உருவாக்கு
-	Make the bleed values differ	வெட்டு விளிம்பு மதிப்புகளை வேறுபடுத்து
+	Make the bleed values differ	வெட்டுக்கு வெளிப் பகுதி மதிப்புகளை வேறுபடுத்து
 	Make Visibility Dynamic	தெரிவுநிலையை மாறக்கூடியதாக்கு
 	Make Visible	தெரியச் செய்
 	Make with Mesh…	வலையுடன் உருவாக்கு…
@@ -1972,8 +1972,8 @@ lighting	Light	ஒளி
 	Mark Older Files as [Converted] When Opened	திறக்கும்போது பழைய கோப்புகளை [மாற்றப்பட்டது] எனக் குறி
 	Marker…	குறியீடு…
 	Marks	குறிகள்
-	Marks and Bleed	குறிகளும் வெட்டு விளிம்பும்
-	Marks and Bleeds	குறிகளும் வெட்டு விளிம்புகளும்
+	Marks and Bleed	குறிகளும் வெட்டுக்கு வெளிப் பகுதியும்
+	Marks and Bleeds	குறிகளும் வெட்டுக்கு வெளிப் பகுதிகளும்
 @msg	mask art ends outside a mask dictionary	முகமூடி ஓவியம் முகமூடி அகராதிக்கு வெளியே முடிகிறது
 	Match User Interface Brightness	பயனர் இடைமுகப் பிரகாசத்துடன் பொருத்து
 	Materials…	பொருட்கள்…
@@ -3968,7 +3968,7 @@ diagnostics	ui	இடைமுகம்
 	Use Artboards	கலைப்பலகைகளைப் பயன்படுத்து
 	Use Black Point Compensation	கருப்புப் புள்ளி ஈடுசெய்தலைப் பயன்படுத்து
 	Use Compression	அழுத்தத்தைப் பயன்படுத்து
-	Use document bleed settings	ஆவணத்தின் வெட்டு விளிம்பு அமைப்புகளைப் பயன்படுத்து
+	Use document bleed settings	ஆவணத்தின் வெட்டுக்கு வெளிப் பகுதி அமைப்புகளைப் பயன்படுத்து
 	Use Document Raster Effects Resolution	ஆவணத்தின் ராஸ்டர் விளைவுகளின் தெளிவுத்திறனைப் பயன்படுத்து
 	Use Even-Odd Fill Rule	இரட்டை-ஒற்றை நிரப்பு விதியைப் பயன்படுத்து
 	Use Japanese Crop Marks	ஜப்பானிய வெட்டிச் சுருக்குக் குறிகளைப் பயன்படுத்து

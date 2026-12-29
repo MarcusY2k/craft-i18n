@@ -2076,7 +2076,7 @@ swatch	Magenta	Magenta
 	Marker…	Markør…
 	Marks	Mærker
 	Marks and Bleed	Mærker og beskæring
-	Marks and Bleeds	Mærker og udløb
+	Marks and Bleeds	Mærker og beskæring
 	Match User Interface Brightness	Match lysstyrken i brugergrænsefladen
 	Materials…	Materialer…
 	Matte:	Mat:
@@ -4150,7 +4150,7 @@ diagnostics	ui	Brugerflade
 	Use Artboards	Brug tegnebrætter
 	Use Black Point Compensation	Brug sortpunktskompensation
 	Use Compression	Anvend komprimering
-	Use document bleed settings	Brug dokumentets udløbsindstillinger
+	Use document bleed settings	Brug dokumentets beskæringsindstillinger
 	Use Document Raster Effects Resolution	Brug opløsningen fra indstillingerne for dokumentets rasteriseringseffekter
 	Use Even-Odd Fill Rule	Brug fyldreglen lige-ulige
 	Use Japanese Crop Marks	Anvend japanske beskæringsmærker
