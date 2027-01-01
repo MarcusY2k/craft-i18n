@@ -60,6 +60,7 @@ page-box	Crop
 	Loading…
 	Looking for installed fonts…
 	Make available to all apps
+	Marks and Bleeds
 page-box	Media
 	Monospace
 	No fonts match
@@ -106,6 +107,7 @@ page-box	Trim
 	Update sources
 	Updating system fonts
 	Upstream: {url}
+	Use document bleed settings
 	Your system's fonts folder couldn't be updated: {error}
 	Your text
 	{list} and {n} more

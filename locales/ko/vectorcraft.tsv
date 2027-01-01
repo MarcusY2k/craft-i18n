@@ -1707,7 +1707,7 @@ effect	Horizontal	가로
 	Include all profiles	모든 프로파일 포함
 	Include All Subdirectories	모든 하위 폴더 포함
 	Include Blacks with CMY:	CMY와 함께 검정 포함:
-	Include Bleed	블리드 포함
+	Include Bleed	도련 포함
 	Include Cmy Blacks	CMY 검정 포함
 	Include CMYK PostScript in RGB Files	RGB 파일에 CMYK PostScript 포함
 	Include destination profile	대상 프로파일 포함

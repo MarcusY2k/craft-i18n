@@ -1580,6 +1580,16 @@ catalogs. `Marks and Bleeds` in `nl` also said a plug instead of printer's marks
 native speaker has reviewed the rows. All 33 are listed as Drafts in
 `drafts/<locale>/`.
 
+## Print bleed in Danish, Korean and Tamil (2026-12-29)
+
+20 corrected rows by @dotCooCoo, AI-assisted: in `vectorcraft.tsv`, two in `da`, one
+in `ko` and 10 in `ta`; in `pdfcraft.tsv`, one in `ko` and five in `ta`; and one in
+`stencilcraft.tsv` of `ta`. `da` and `ko` each had more than one word for the bleed
+and now say `beskæring` and `도련` in every row about it. In `ta` the old words can also be read as the
+edge of the cut, so the rows now say `வெட்டுக்கு வெளிப் பகுதி`, the area outside the cut.
+No native speaker has reviewed the rows. All 20 are listed as Drafts in
+`drafts/<locale>/`.
+
 ## PhotoCraft: Brazilian Portuguese rows, part 3 of 3 (2026-12-25)
 
 511 rows of `locales/pt-br/photocraft.tsv`, from `Remove tool` to `“{name}” was not exported: its replaceme…`.
