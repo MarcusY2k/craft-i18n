@@ -650,7 +650,7 @@ page-box	Bounding Box	எல்லைப்பெட்டி
 	Close Gaps With Paths	பாதைகளுடன் இடைவெளிகளை மூடு
 	Close Library	நூலகத்தை மூடு
 	Close Path	பாதையை மூடு
-	Close paths when ends are within:	முனைகள் இதற்குள் இருக்கும்போது பாதைகளை மூடு:
+	Close paths when ends are within	முனைகள் இதற்குள் இருக்கும்போது பாதைகளை மூடு
 	Close the circular ends of open profiles. Partial sweeps keep their cut sides open.	திறந்த சுயவிவரங்களின் வட்ட முனைகளை மூடும். பகுதி துடைப்புகள் வெட்டப்பட்ட பக்கங்களைத் திறந்து வைக்கும்.
 	Closing bracket with no opening one	திறக்கும் அடைப்புக்குறி இல்லாத மூடும் அடைப்புக்குறி
 @msg	closing needs three anchors	மூடுவதற்கு மூன்று நங்கூரப் புள்ளிகள் தேவை
@@ -1136,7 +1136,7 @@ page-box	Bounding Box	எல்லைப்பெட்டி
 	Edit PDF Preset	PDF முன்னமைவைத் திருத்து
 	Edit Perspective Grid	முன்னோக்குக் கட்டத்தைத் திருத்து
 	Edit Print Preset	அச்சு முன்னமைவைத் திருத்து
-	Edit selected paths within:	தேர்ந்த பாதைகளை இதற்குள் திருத்து:
+	Edit selected paths within	தேர்ந்த பாதைகளை இதற்குள் திருத்து
 	Edit Selection	தேர்வைத் திருத்து
 	Edit Selection…	தேர்வைத் திருத்து…
 	Edit Symbol	சின்னத்தைத் திருத்து
@@ -4611,6 +4611,7 @@ page-box	Crop	வெட்டிச் சுருக்கல்
 	Downloading the sources…	மூலங்களைப் பதிவிறக்குகிறது…
 	Downloads are off	பதிவிறக்கங்கள் முடக்கப்பட்டுள்ளன
 	Downloads stay allowed until you turn them off.	நீங்கள் முடக்கும் வரை பதிவிறக்கங்கள் அனுமதிக்கப்பட்டிருக்கும்.
+	Edit selected paths	தேர்ந்த பாதைகளைத் திருத்து
 	Every Craft app uses the fonts in the font store. System fonts are added and removed with your system's own font tools.	எல்லா Craft செயலிகளும் எழுத்துருச் சேமிப்பகத்தில் உள்ள எழுத்துருக்களைப் பயன்படுத்துகின்றன. கணினி எழுத்துருக்கள் உங்கள் கணினியின் சொந்த எழுத்துருக் கருவிகளால் சேர்க்கப்பட்டு அகற்றப்படும்.
 	Families	குடும்பங்கள்
 	Font previews are unavailable	எழுத்துரு முன்காட்சிகள் கிடைக்கவில்லை
@@ -4686,6 +4687,7 @@ page-box	Crop	வெட்டிச் சுருக்கல்
 	Update sources	மூலங்களைப் புதுப்பி
 	Updating system fonts	கணினி எழுத்துருக்களைப் புதுப்பிக்கிறது
 	Upstream: {url}	மூலத் திட்டம்: {url}
+	Within:	இதற்குள்:
 	Your system's fonts folder couldn't be updated: {error}	உங்கள் கணினியின் எழுத்துருக் கோப்புறையைப் புதுப்பிக்க இயலவில்லை: {error}
 	Your text	உங்கள் உரை
 	{list} and {n} more	{list} மற்றும் மேலும் {n}

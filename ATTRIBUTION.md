@@ -1590,6 +1590,18 @@ edge of the cut, so the rows now say `வெட்டுக்கு வெள�
 No native speaker has reviewed the rows. All 20 are listed as Drafts in
 `drafts/<locale>/`.
 
+## VectorCraft: reworded labels of the Pencil options and of the vertical text alignment (2026-12-31)
+
+VectorCraft changed the English text of these labels, and the app looks a translation up by
+that text. In the `vectorcraft.tsv` catalogs of 33 languages, 102 rows now have the new English text,
+changed by @dotCooCoo. Their wording is that of the translators named above, with two
+exceptions. The labels of the two distances in the Pencil options no longer end in a colon, as in the
+English. `Center Text Vertically`, earlier `Align Center`, now says that the alignment is vertical in
+`ar`, `fa`, `he`, `pa` and `sk`. 66 rows are new, two in each language, by @dotCooCoo, AI-assisted:
+`Edit selected paths` and `Within:`, taken from the words of the translated `Edit selected paths within`.
+No native speaker has reviewed the 66 rows and the five reworded ones. They are listed as Drafts in
+`drafts/<locale>/vectorcraft.tsv`.
+
 ## PhotoCraft: Brazilian Portuguese rows, part 3 of 3 (2026-12-25)
 
 511 rows of `locales/pt-br/photocraft.tsv`, from `Remove tool` to `“{name}” was not exported: its replaceme…`.

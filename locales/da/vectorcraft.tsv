@@ -695,7 +695,7 @@ swatch	Chocolate	Chokolade
 	Close Gaps With Paths	Luk huller med stier
 	Close Library	Luk bibliotek
 	Close Path	Luk sti
-	Close paths when ends are within:	Luk stier, når enderne er inden for:
+	Close paths when ends are within	Luk stier, når enderne er inden for
 	Close the circular ends of open profiles. Partial sweeps keep their cut sides open.	Luk de runde ender af åbne profiler. Delvise omdrejninger beholder deres skårne sider åbne.
 	Closing bracket with no opening one	Lukkende klamme uden åbnende klamme
 @msg	closing needs three anchors	lukning kræver tre ankerpunkter
@@ -1203,7 +1203,8 @@ swatch	Cyan Green	Cyangrøn
 	Edit PDF Preset	Redigér PDF-forudindstilling
 	Edit Perspective Grid	Redigér perspektivgitter
 	Edit Print Preset	Redigér udskriftsforudindstilling
-	Edit selected paths within:	Redigér markerede stier inden for:
+	Edit selected paths	Redigér markerede stier
+	Edit selected paths within	Redigér markerede stier inden for
 	Edit Selection	Redigér markering
 	Edit Selection…	Redigér markering…
 	Edit Symbol	Redigér symbol
@@ -4297,6 +4298,7 @@ swatch	White, Black	Hvid, sort
 	Width Profile	Breddeprofil
 	Width Profiles	Breddeprofiler
 	Width Tool	Breddeværktøj
+	Within:	Inden for:
 	Word Spacing:	Ordafstand:
 	Words Longer Than:	Ord længere end:
 	Working CMYK (don't tag)	Arbejds-CMYK (mærk ikke)
