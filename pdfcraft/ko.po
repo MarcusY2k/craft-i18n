@@ -1555,8 +1555,9 @@ msgstr "빈 페이지"
 msgid "Bleed"
 msgstr ""
 
+#, fuzzy
 msgid "Bleed marks"
-msgstr "재단 여유 표시"
+msgstr "도련 표시"
 
 msgid "Blend with page content"
 msgstr "페이지 내용과 혼합"
