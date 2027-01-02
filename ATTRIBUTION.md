@@ -2427,7 +2427,8 @@ review has been recorded, so the row is listed as a Draft.
 
 ## VectorCraft paste note summary
 
-OpenAI Codex drafted the singular and plural paste note messages for German, Spanish,
-French and Japanese from the English source in `storytold/vectorcraft@50c4d0ad392`. The
-wording follows the corresponding open-note messages in these catalogs. No native speaker
-has reviewed the eight additions, which are listed as Drafts.
+Eight rows by @dotCooCoo, AI-assisted: the singular and plural paste note messages for
+German, Spanish, French and Japanese, drafted from the English source in
+`storytold/vectorcraft@50c4d0ad392`. The wording follows the corresponding open-note
+messages in these catalogs. No native speaker has reviewed the eight additions, which are
+listed as Drafts.
