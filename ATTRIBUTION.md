@@ -2446,3 +2446,11 @@ The rasterize prompt for type layers (storytold/photocraft#15695) called the lay
 uses 文字レイヤー and 文字, the words of the catalog's other rows, such as Type Layer and Rasterize Type.
 Corrected by @haranishi with AI assistance, from the plain meaning of the English. No native-speaker
 review has been recorded, so the row is listed as a Draft.
+
+## VectorCraft paste note summary
+
+Eight rows by @dotCooCoo, AI-assisted: the singular and plural paste note messages for
+German, Spanish, French and Japanese, drafted from the English source in
+`storytold/vectorcraft@50c4d0ad392`. The wording follows the corresponding open-note
+messages in these catalogs. No native speaker has reviewed the eight additions, which are
+listed as Drafts.

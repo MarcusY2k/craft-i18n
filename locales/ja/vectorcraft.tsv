@@ -2425,6 +2425,8 @@ swatch	Ocean	オーシャン
 	Open Swatch Library	スウォッチライブラリを開く
 	Open the URL in the web browser	URL を Web ブラウザーで開く
 @msg	Opened with {_1} note(s): {_2}	ドキュメントを開きました (注意 {_1} 件): {_2}
+@msg	Pasted with {n} note: {first}	貼り付けました（注意 {n} 件）：{first}
+@msg	Pasted with {n} notes: {first}	貼り付けました（注意 {n} 件）：{first}
 	Opened with {} note(s): {}	開きました (注意 {} 件)：{}
 @msg	Opened {url}	{url} を開きました
 	Opening it left out what VectorCraft can't read yet ({what}), so replacing it loses that for good. Save under another name to keep it.	開いたときに VectorCraft がまだ読み込めない内容（{what}）が除外されたため、置き換えるとそれは完全に失われます。保持するには別の名前で保存してください。
